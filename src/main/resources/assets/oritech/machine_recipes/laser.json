@@ -1,0 +1,19 @@
+[
+ {
+  "name": "laser_plutoniumdust",
+  "inputs": [
+   {
+    "item": "oritech:uranium_crystal",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:plutonium_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 1
+ }
+]

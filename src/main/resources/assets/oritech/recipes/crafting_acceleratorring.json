@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " a ",
+  "aea",
+  "mss"
+ ],
+ "key": {
+  "a": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  },
+  "e": {
+   "item": "minecraft:redstone_torch",
+   "data": 0
+  },
+  "m": {
+   "item": "oritech:superconductor",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:industrial_glass_block",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:accelerator_ring",
+  "data": 0,
+  "count": 1
+ }
+}

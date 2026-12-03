@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " t ",
+  "rrr",
+  "oio"
+ ],
+ "key": {
+  "i": {
+   "item": "minecraft:cauldron",
+   "data": 0
+  },
+  "o": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  },
+  "r": {
+   "item": "oritech:refinery_module_block",
+   "data": 0
+  },
+  "t": {
+   "item": "oritech:motor",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:refinery_block",
+  "data": 0,
+  "count": 1
+ }
+}

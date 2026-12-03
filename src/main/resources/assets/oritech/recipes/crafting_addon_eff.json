@@ -1,0 +1,45 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fff",
+  "fcf",
+  "sbs"
+ ],
+ "key": {
+  "b": [
+   {
+    "item": "oritech:machine_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:iron_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:carbon_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:nickel_plating_block",
+    "data": 0
+   }
+  ],
+  "c": {
+   "type": "forge:ore_dict",
+   "ore": "ingotElectrum"
+  },
+  "f": {
+   "type": "forge:ore_dict",
+   "ore": "platePlastic"
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "fiberCarbon"
+  }
+ },
+ "result": {
+  "item": "oritech:machine_efficiency_addon",
+  "data": 0,
+  "count": 1
+ }
+}

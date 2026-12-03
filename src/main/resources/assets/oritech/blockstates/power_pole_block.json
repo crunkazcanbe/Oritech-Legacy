@@ -1,0 +1,34 @@
+{
+ "variants": {
+  "assembled=false,facing=south": {
+   "model": "oritech:large_storage_block_packaged",
+   "y": 270
+  },
+  "assembled=false,facing=east": {
+   "model": "oritech:large_storage_block_packaged",
+   "y": 180
+  },
+  "assembled=false,facing=north": {
+   "model": "oritech:large_storage_block_packaged",
+   "y": 90
+  },
+  "assembled=false,facing=west": {
+   "model": "oritech:large_storage_block_packaged"
+  },
+  "assembled=true,facing=south": {
+   "model": "oritech:power_pole_block",
+   "y": 270
+  },
+  "assembled=true,facing=east": {
+   "model": "oritech:power_pole_block",
+   "y": 180
+  },
+  "assembled=true,facing=north": {
+   "model": "oritech:power_pole_block",
+   "y": 90
+  },
+  "assembled=true,facing=west": {
+   "model": "oritech:power_pole_block"
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "   ",
+  "rcr",
+  "   "
+ ],
+ "key": {
+  "c": {
+   "item": "oritech:reactor_reflector",
+   "data": 0
+  },
+  "r": {
+   "item": "oritech:reactor_rod",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:reactor_double_rod",
+  "data": 0,
+  "count": 1
+ }
+}

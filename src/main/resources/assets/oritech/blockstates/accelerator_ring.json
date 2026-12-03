@@ -1,0 +1,176 @@
+{
+ "variants": {
+  "bent=0,facing=east,redstone_state=3": {
+   "model": "oritech:accelerator_ring_straight",
+   "y": 180
+  },
+  "bent=0,facing=north,redstone_state=3": {
+   "model": "oritech:accelerator_ring_straight",
+   "y": 90
+  },
+  "bent=0,facing=south,redstone_state=3": {
+   "model": "oritech:accelerator_ring_straight",
+   "y": 270
+  },
+  "bent=0,facing=west,redstone_state=3": {
+   "model": "oritech:accelerator_ring_straight",
+   "y": 0
+  },
+  "bent=0,facing=east,redstone_state=1": {
+   "model": "oritech:accelerator_ring_straight_redstone_1",
+   "y": 180
+  },
+  "bent=0,facing=north,redstone_state=1": {
+   "model": "oritech:accelerator_ring_straight_redstone_1",
+   "y": 90
+  },
+  "bent=0,facing=south,redstone_state=1": {
+   "model": "oritech:accelerator_ring_straight_redstone_1",
+   "y": 270
+  },
+  "bent=0,facing=west,redstone_state=1": {
+   "model": "oritech:accelerator_ring_straight_redstone_1",
+   "y": 0
+  },
+  "bent=0,facing=east,redstone_state=2": {
+   "model": "oritech:accelerator_ring_straight_redstone_2",
+   "y": 180
+  },
+  "bent=0,facing=north,redstone_state=2": {
+   "model": "oritech:accelerator_ring_straight_redstone_2",
+   "y": 90
+  },
+  "bent=0,facing=south,redstone_state=2": {
+   "model": "oritech:accelerator_ring_straight_redstone_2",
+   "y": 270
+  },
+  "bent=0,facing=west,redstone_state=2": {
+   "model": "oritech:accelerator_ring_straight_redstone_2",
+   "y": 0
+  },
+  "bent=1,facing=east,redstone_state=3": {
+   "model": "oritech:accelerator_ring_bent",
+   "y": 180
+  },
+  "bent=1,facing=north,redstone_state=3": {
+   "model": "oritech:accelerator_ring_bent",
+   "y": 90
+  },
+  "bent=1,facing=south,redstone_state=3": {
+   "model": "oritech:accelerator_ring_bent",
+   "y": 270
+  },
+  "bent=1,facing=west,redstone_state=3": {
+   "model": "oritech:accelerator_ring_bent",
+   "y": 0
+  },
+  "bent=1,facing=east,redstone_state=0": {
+   "model": "oritech:accelerator_ring_bent_redstone",
+   "y": 180
+  },
+  "bent=1,facing=north,redstone_state=0": {
+   "model": "oritech:accelerator_ring_bent_redstone",
+   "y": 90
+  },
+  "bent=1,facing=south,redstone_state=0": {
+   "model": "oritech:accelerator_ring_bent_redstone",
+   "y": 270
+  },
+  "bent=1,facing=west,redstone_state=0": {
+   "model": "oritech:accelerator_ring_bent_redstone",
+   "y": 0
+  },
+  "bent=2,facing=east,redstone_state=3": {
+   "model": "oritech:accelerator_ring_bent_inverse",
+   "y": 180
+  },
+  "bent=2,facing=north,redstone_state=3": {
+   "model": "oritech:accelerator_ring_bent_inverse",
+   "y": 90
+  },
+  "bent=2,facing=south,redstone_state=3": {
+   "model": "oritech:accelerator_ring_bent_inverse",
+   "y": 270
+  },
+  "bent=2,facing=west,redstone_state=3": {
+   "model": "oritech:accelerator_ring_bent_inverse",
+   "y": 0
+  },
+  "bent=2,facing=east,redstone_state=0": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone",
+   "y": 180
+  },
+  "bent=2,facing=north,redstone_state=0": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone",
+   "y": 90
+  },
+  "bent=2,facing=south,redstone_state=0": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone",
+   "y": 270
+  },
+  "bent=2,facing=west,redstone_state=0": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone",
+   "y": 0
+  },
+  "bent=1,facing=west,redstone_state=1": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=1,facing=west,redstone_state=2": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=2,facing=west,redstone_state=1": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=2,facing=west,redstone_state=2": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=1,facing=south,redstone_state=1": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=1,facing=south,redstone_state=2": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=2,facing=south,redstone_state=1": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=2,facing=south,redstone_state=2": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=1,facing=north,redstone_state=1": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=1,facing=north,redstone_state=2": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=2,facing=north,redstone_state=1": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=2,facing=north,redstone_state=2": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=1,facing=east,redstone_state=1": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=1,facing=east,redstone_state=2": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=2,facing=east,redstone_state=1": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=2,facing=east,redstone_state=2": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=0,facing=west,redstone_state=0": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=0,facing=south,redstone_state=0": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=0,facing=north,redstone_state=0": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  },
+  "bent=0,facing=east,redstone_state=0": {
+   "model": "oritech:accelerator_ring_bent_inverse_redstone"
+  }
+ }
+}

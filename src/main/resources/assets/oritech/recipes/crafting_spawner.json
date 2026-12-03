@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "ppp",
+  "scs",
+  "ppp"
+ ],
+ "key": {
+  "c": {
+   "item": "minecraft:end_crystal",
+   "data": 0
+  },
+  "p": {
+   "item": "oritech:spawner_cage_block",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:enchantment_catalyst_block",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:spawner_controller_block",
+  "data": 0,
+  "count": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "oritech:biosteel_ingot",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:biosteel_block",
+  "data": 0,
+  "count": 1
+ }
+}

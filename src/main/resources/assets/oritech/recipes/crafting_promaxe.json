@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "pp ",
+  "pc ",
+  " c "
+ ],
+ "key": {
+  "c": {
+   "item": "oritech:destroyer_block",
+   "data": 0
+  },
+  "p": {
+   "item": "oritech:prometheum_ingot",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:promethium_axe",
+  "data": 0,
+  "count": 1
+ }
+}

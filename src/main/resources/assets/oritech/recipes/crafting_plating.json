@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "eae",
+  "aca",
+  "eae"
+ ],
+ "key": {
+  "a": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  },
+  "c": {
+   "type": "forge:ore_dict",
+   "ore": "ingotCopper"
+  },
+  "e": {
+   "item": "minecraft:stone",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:machine_plating_block",
+  "data": 0,
+  "count": 2
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "sss",
+  "scs",
+  "sss"
+ ],
+ "key": {
+  "c": {
+   "item": "oritech:advanced_computing_engine",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:adamant_ingot",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:machine_core_5",
+  "data": 0,
+  "count": 1
+ }
+}

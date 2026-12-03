@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " t ",
+  "fcf",
+  "fcf"
+ ],
+ "key": {
+  "c": {
+   "item": "minecraft:ice",
+   "data": 0
+  },
+  "f": {
+   "type": "forge:ore_dict",
+   "ore": "blockGlass"
+  },
+  "t": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  }
+ },
+ "result": {
+  "item": "oritech:reactor_condenser",
+  "data": 0,
+  "count": 1
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "ppp",
+  "scs",
+  "ppp"
+ ],
+ "key": {
+  "c": {
+   "type": "minecraft:item_nbt",
+   "item": "forge:bucketfilled",
+   "nbt": "{FluidName:\"strange_matter\",Amount:1000}"
+  },
+  "p": {
+   "item": "oritech:dubios_container",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:superconductor",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:shrinker_block",
+  "data": 0,
+  "count": 1
+ }
+}

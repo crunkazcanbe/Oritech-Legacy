@@ -1,0 +1,53 @@
+{
+ "variants": {
+  "assembled=false,facing=south": {
+   "model": "oritech:large_storage_block_packaged",
+   "y": 180
+  },
+  "assembled=false,facing=east": {
+   "model": "oritech:large_storage_block_packaged",
+   "y": 270
+  },
+  "assembled=false,facing=north": {
+   "model": "oritech:large_storage_block_packaged"
+  },
+  "assembled=false,facing=west": {
+   "model": "oritech:large_storage_block_packaged",
+   "y": 90
+  },
+  "assembled=true,facing=south": {
+   "model": "oritech:arcane_augment_station",
+   "y": 180,
+   "x": 90
+  },
+  "assembled=true,facing=east": {
+   "model": "oritech:arcane_augment_station",
+   "y": 90,
+   "x": 90
+  },
+  "assembled=true,facing=north": {
+   "model": "oritech:arcane_augment_station",
+   "x": 90
+  },
+  "assembled=true,facing=west": {
+   "model": "oritech:arcane_augment_station",
+   "y": 270,
+   "x": 90
+  },
+  "assembled=false,facing=up": {
+   "model": "oritech:large_storage_block_packaged"
+  },
+  "assembled=true,facing=up": {
+   "model": "oritech:arcane_augment_station",
+   "y": 270
+  },
+  "assembled=false,facing=down": {
+   "model": "oritech:large_storage_block_packaged",
+   "x": 180
+  },
+  "assembled=true,facing=down": {
+   "model": "oritech:arcane_augment_station",
+   "x": 180
+  }
+ }
+}

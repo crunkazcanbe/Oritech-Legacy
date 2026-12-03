@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " s ",
+  "csc",
+  " s "
+ ],
+ "key": {
+  "c": {
+   "type": "forge:ore_dict",
+   "ore": "ingotNickel"
+  },
+  "s": {
+   "item": "minecraft:iron_bars",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:machine_frame_block",
+  "data": 0,
+  "count": 16
+ }
+}

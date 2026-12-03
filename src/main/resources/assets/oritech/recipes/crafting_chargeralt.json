@@ -1,0 +1,35 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fsf",
+  "mcm",
+  "bbb"
+ ],
+ "key": {
+  "b": {
+   "type": "forge:ore_dict",
+   "ore": "chestWood"
+  },
+  "c": {
+   "item": "oritech:processing_unit",
+   "data": 0
+  },
+  "f": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  },
+  "m": {
+   "item": "oritech:energy_pipe",
+   "data": 0
+  },
+  "s": {
+   "item": "minecraft:dispenser",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:charger_block",
+  "data": 0,
+  "count": 1
+ }
+}

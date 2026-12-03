@@ -1,0 +1,8 @@
+{
+ "variants": {
+  "normal": {
+   "model": "oritech:frame_gantry_arm",
+   "y": 90
+  }
+ }
+}

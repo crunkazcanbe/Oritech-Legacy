@@ -1,0 +1,37 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "ppp",
+  "pcp",
+  "   "
+ ],
+ "key": {
+  "c": {
+   "item": "oritech:enderic_lens",
+   "data": 0
+  },
+  "p": [
+   {
+    "item": "oritech:machine_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:iron_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:carbon_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:nickel_plating_block",
+    "data": 0
+   }
+  ]
+ },
+ "result": {
+  "item": "oritech:exo_helmet",
+  "data": 0,
+  "count": 1
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "oritech:fluxite",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:fluxite_block",
+  "data": 0,
+  "count": 1
+ }
+}

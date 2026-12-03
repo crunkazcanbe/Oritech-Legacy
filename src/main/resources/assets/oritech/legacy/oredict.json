@@ -1,0 +1,380 @@
+{
+ "blockAdamant": [
+  [
+   "oritech:adamant_block",
+   0
+  ]
+ ],
+ "blockBiomass": [
+  [
+   "oritech:biomass_block",
+   0
+  ]
+ ],
+ "blockBiosteel": [
+  [
+   "oritech:biosteel_block",
+   0
+  ]
+ ],
+ "blockCopper": [
+  [
+   "oritech:copper_block",
+   0
+  ]
+ ],
+ "blockDuratium": [
+  [
+   "oritech:duratium_block",
+   0
+  ]
+ ],
+ "blockElectrum": [
+  [
+   "oritech:electrum_block",
+   0
+  ]
+ ],
+ "blockEnergite": [
+  [
+   "oritech:energite_block",
+   0
+  ]
+ ],
+ "blockFluxite": [
+  [
+   "oritech:fluxite_block",
+   0
+  ]
+ ],
+ "blockFuelBio": [
+  [
+   "oritech:biomass_block",
+   0
+  ]
+ ],
+ "blockNickel": [
+  [
+   "oritech:nickel_block",
+   0
+  ]
+ ],
+ "blockPlastic": [
+  [
+   "oritech:plastic_block",
+   0
+  ]
+ ],
+ "blockPlatinum": [
+  [
+   "oritech:platinum_block",
+   0
+  ]
+ ],
+ "blockRawNickel": [
+  [
+   "oritech:raw_nickel_block",
+   0
+  ]
+ ],
+ "blockRawPlatinum": [
+  [
+   "oritech:raw_platinum_block",
+   0
+  ]
+ ],
+ "blockRawUranium": [
+  [
+   "oritech:raw_uranium_block",
+   0
+  ]
+ ],
+ "blockSilicon": [
+  [
+   "oritech:silicon_block",
+   0
+  ]
+ ],
+ "blockSteel": [
+  [
+   "oritech:steel_block",
+   0
+  ]
+ ],
+ "blockUraniumDust": [
+  [
+   "oritech:uranium_dust_block",
+   0
+  ]
+ ],
+ "clumpCopper": [
+  [
+   "oritech:copper_clump",
+   0
+  ]
+ ],
+ "clumpGold": [
+  [
+   "oritech:gold_clump",
+   0
+  ]
+ ],
+ "clumpIron": [
+  [
+   "oritech:iron_clump",
+   0
+  ]
+ ],
+ "clumpNickel": [
+  [
+   "oritech:nickel_clump",
+   0
+  ]
+ ],
+ "clumpPlatinum": [
+  [
+   "oritech:platinum_clump",
+   0
+  ]
+ ],
+ "dustAdamant": [
+  [
+   "oritech:adamant_dust",
+   0
+  ]
+ ],
+ "dustBiosteel": [
+  [
+   "oritech:biosteel_dust",
+   0
+  ]
+ ],
+ "dustCoal": [
+  [
+   "oritech:coal_dust",
+   0
+  ]
+ ],
+ "dustCopper": [
+  [
+   "oritech:copper_dust",
+   0
+  ]
+ ],
+ "dustDuratium": [
+  [
+   "oritech:duratium_dust",
+   0
+  ]
+ ],
+ "dustElectrum": [
+  [
+   "oritech:electrum_dust",
+   0
+  ]
+ ],
+ "dustEnergite": [
+  [
+   "oritech:energite_dust",
+   0
+  ]
+ ],
+ "dustGold": [
+  [
+   "oritech:gold_dust",
+   0
+  ]
+ ],
+ "dustIron": [
+  [
+   "oritech:iron_dust",
+   0
+  ]
+ ],
+ "dustNickel": [
+  [
+   "oritech:nickel_dust",
+   0
+  ]
+ ],
+ "dustPlatinum": [
+  [
+   "oritech:platinum_dust",
+   0
+  ]
+ ],
+ "dustPlutonium": [
+  [
+   "oritech:plutonium_dust",
+   0
+  ]
+ ],
+ "dustQuartz": [
+  [
+   "oritech:quartz_dust",
+   0
+  ]
+ ],
+ "dustSteel": [
+  [
+   "oritech:steel_dust",
+   0
+  ]
+ ],
+ "dustUranium": [
+  [
+   "oritech:uranium_dust",
+   0
+  ]
+ ],
+ "fiberCarbon": [
+  [
+   "oritech:carbon_fibre_strands",
+   0
+  ]
+ ],
+ "fuelBio": [
+  [
+   "oritech:biomass",
+   0
+  ]
+ ],
+ "gemFluxite": [
+  [
+   "oritech:fluxite",
+   0
+  ]
+ ],
+ "ingotAdamant": [
+  [
+   "oritech:adamant_ingot",
+   0
+  ]
+ ],
+ "ingotBiosteel": [
+  [
+   "oritech:biosteel_ingot",
+   0
+  ]
+ ],
+ "ingotCopper": [
+  [
+   "oritech:copper_ingot",
+   0
+  ]
+ ],
+ "ingotDuratium": [
+  [
+   "oritech:duratium_ingot",
+   0
+  ]
+ ],
+ "ingotElectrum": [
+  [
+   "oritech:electrum_ingot",
+   0
+  ]
+ ],
+ "ingotEnergite": [
+  [
+   "oritech:energite_ingot",
+   0
+  ]
+ ],
+ "ingotNickel": [
+  [
+   "oritech:nickel_ingot",
+   0
+  ]
+ ],
+ "ingotPlatinum": [
+  [
+   "oritech:platinum_ingot",
+   0
+  ]
+ ],
+ "ingotPrometheum": [
+  [
+   "oritech:prometheum_ingot",
+   0
+  ]
+ ],
+ "ingotSteel": [
+  [
+   "oritech:biosteel_ingot",
+   0
+  ],
+  [
+   "oritech:steel_ingot",
+   0
+  ]
+ ],
+ "itemPlastic": [
+  [
+   "oritech:plastic_sheet",
+   0
+  ]
+ ],
+ "itemSilicon": [
+  [
+   "oritech:silicon",
+   0
+  ]
+ ],
+ "nuggetCopper": [
+  [
+   "oritech:copper_nugget",
+   0
+  ]
+ ],
+ "nuggetNickel": [
+  [
+   "oritech:nickel_nugget",
+   0
+  ]
+ ],
+ "nuggetPlatinum": [
+  [
+   "oritech:platinum_nugget",
+   0
+  ]
+ ],
+ "oreCopper": [
+  [
+   "oritech:copper_ore",
+   0
+  ]
+ ],
+ "oreNickel": [
+  [
+   "oritech:deepslate_nickel_ore",
+   0
+  ],
+  [
+   "oritech:nickel_ore",
+   0
+  ]
+ ],
+ "orePlatinum": [
+  [
+   "oritech:deepslate_platinum_ore",
+   0
+  ],
+  [
+   "oritech:endstone_platinum_ore",
+   0
+  ]
+ ],
+ "oreUranium": [
+  [
+   "oritech:deepslate_uranium_ore",
+   0
+  ]
+ ],
+ "platePlastic": [
+  [
+   "oritech:plastic_sheet",
+   0
+  ]
+ ]
+}

@@ -1,0 +1,57 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net/' }
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'net.minecraftforge.gradle:ForgeGradle:3.+'
+    }
+}
+apply plugin: 'net.minecraftforge.gradle'
+
+version = '0.4.0'
+group = 'com.pride.oritech'
+archivesBaseName = 'Oritech-Legacy'
+
+sourceCompatibility = targetCompatibility = compileJava.sourceCompatibility = compileJava.targetCompatibility = '1.8'
+compileJava.options.encoding = 'UTF-8'
+
+minecraft {
+    mappings channel: 'snapshot', version: '20171003-1.12'
+}
+
+repositories {
+    maven { url = "https://maven.minecraftforge.net/" }
+    flatDir { dirs 'libs' }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.12.2-14.23.5.2859'
+    // GeckoLib 3 for 1.12.2 (required at runtime) and JEI (optional) - compile only, never packed
+    compileOnly fg.deobf("blank:geckolib-forge-1.12.2:3.0.30")
+    compileOnly fg.deobf("blank:jei_1.12.2:4.16.1.1013")
+    // Mixin (bundled by Cleanroom / MixinBooter) for the elytra jetpacks; optional at runtime
+    compileOnly files('libs/sponge-mixin.jar')
+}
+
+processResources {
+    inputs.property 'version', project.version
+    from(sourceSets.main.resources.srcDirs) {
+        include 'mcmod.info'
+        expand 'version': project.version
+    }
+    from(sourceSets.main.resources.srcDirs) { exclude 'mcmod.info' }
+}
+
+jar {
+    manifest {
+        attributes([
+            'FMLCorePlugin'              : 'com.pride.oritech.core.OriCore',
+            'FMLCorePluginContainsFMLMod': 'true'
+        ])
+    }
+    from('LICENSE') { into 'META-INF' }
+    from('NOTICE.md') { into 'META-INF' }
+}
+jar.finalizedBy('reobfJar')

@@ -1,0 +1,46 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "oritech:small_copper_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_copper_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_copper_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_copper_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_copper_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_copper_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_copper_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_copper_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_copper_clump",
+   "data": 0
+  }
+ ],
+ "result": {
+  "item": "oritech:copper_clump",
+  "data": 0,
+  "count": 1
+ }
+}

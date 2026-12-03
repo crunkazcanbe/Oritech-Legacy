@@ -1,0 +1,41 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "eae",
+  "aca",
+  "eae"
+ ],
+ "key": {
+  "a": [
+   {
+    "item": "oritech:machine_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:iron_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:carbon_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:nickel_plating_block",
+    "data": 0
+   }
+  ],
+  "c": {
+   "item": "oritech:duratium_ingot",
+   "data": 0
+  },
+  "e": {
+   "item": "oritech:machine_core_2",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:machine_extender",
+  "data": 0,
+  "count": 1
+ }
+}

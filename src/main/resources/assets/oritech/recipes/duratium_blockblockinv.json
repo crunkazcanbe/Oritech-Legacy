@@ -1,0 +1,14 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "type": "forge:ore_dict",
+   "ore": "blockDuratium"
+  }
+ ],
+ "result": {
+  "item": "oritech:duratium_ingot",
+  "data": 0,
+  "count": 9
+ }
+}

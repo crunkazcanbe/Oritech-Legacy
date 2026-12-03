@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "sss",
+  "scs",
+  "sss"
+ ],
+ "key": {
+  "c": {
+   "item": "oritech:superconductor",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:prometheum_ingot",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:machine_core_7",
+  "data": 0,
+  "count": 1
+ }
+}

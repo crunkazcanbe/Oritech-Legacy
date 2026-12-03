@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " c ",
+  " r ",
+  " r "
+ ],
+ "key": {
+  "c": {
+   "type": "forge:ore_dict",
+   "ore": "platePlastic"
+  },
+  "r": {
+   "item": "oritech:energite_ingot",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:reactor_rod",
+  "data": 0,
+  "count": 1
+ }
+}

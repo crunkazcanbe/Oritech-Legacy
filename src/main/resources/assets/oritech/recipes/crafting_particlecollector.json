@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "ppp",
+  "scs",
+  "ppp"
+ ],
+ "key": {
+  "c": {
+   "item": "oritech:big_solar_panel_block",
+   "data": 0
+  },
+  "p": {
+   "item": "oritech:superconductor",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:heisenberg_compensator",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:particle_collector_block",
+  "data": 0,
+  "count": 1
+ }
+}

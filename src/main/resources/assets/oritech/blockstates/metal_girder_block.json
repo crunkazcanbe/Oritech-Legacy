@@ -1,0 +1,33 @@
+{
+ "variants": {
+  "facing=north,heading=true": {
+   "model": "oritech:metal_girder_block",
+   "y": 90
+  },
+  "facing=east,heading=true": {
+   "model": "oritech:metal_girder_block",
+   "y": 180
+  },
+  "facing=south,heading=true": {
+   "model": "oritech:metal_girder_block",
+   "y": 270
+  },
+  "facing=west,heading=true": {
+   "model": "oritech:metal_girder_block"
+  },
+  "facing=north,heading=false": {
+   "model": "oritech:metal_girder_block_straight",
+   "y": 90
+  },
+  "facing=east,heading=false": {
+   "model": "oritech:metal_girder_block_straight"
+  },
+  "facing=south,heading=false": {
+   "model": "oritech:metal_girder_block_straight",
+   "y": 90
+  },
+  "facing=west,heading=false": {
+   "model": "oritech:metal_girder_block_straight"
+  }
+ }
+}

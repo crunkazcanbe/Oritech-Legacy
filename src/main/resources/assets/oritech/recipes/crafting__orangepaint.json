@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " s ",
+  "pbp",
+  " s "
+ ],
+ "key": {
+  "b": {
+   "type": "forge:ore_dict",
+   "ore": "dustElectrum"
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "platePlastic"
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "dustCopper"
+  }
+ },
+ "result": {
+  "item": "oritech:orange_paint",
+  "data": 0,
+  "count": 4
+ }
+}

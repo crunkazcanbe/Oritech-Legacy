@@ -1,0 +1,22 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "sb",
+  "bs"
+ ],
+ "key": {
+  "b": {
+   "type": "forge:ore_dict",
+   "ore": "fuelBio"
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "sand"
+  }
+ },
+ "result": {
+  "item": "minecraft:dirt",
+  "data": 0,
+  "count": 2
+ }
+}

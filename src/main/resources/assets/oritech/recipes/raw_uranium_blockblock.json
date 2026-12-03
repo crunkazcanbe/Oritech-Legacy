@@ -1,0 +1,25 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "oreUranium"
+   },
+   {
+    "item": "oritech:raw_uranium",
+    "data": 0
+   }
+  ]
+ },
+ "result": {
+  "item": "oritech:raw_uranium_block",
+  "data": 0,
+  "count": 1
+ }
+}

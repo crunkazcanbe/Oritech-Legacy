@@ -1,0 +1,49 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fff",
+  "mcm",
+  "sbs"
+ ],
+ "key": {
+  "b": [
+   {
+    "item": "oritech:machine_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:iron_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:carbon_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:nickel_plating_block",
+    "data": 0
+   }
+  ],
+  "c": {
+   "item": "oritech:adamant_ingot",
+   "data": 0
+  },
+  "f": {
+   "type": "forge:ore_dict",
+   "ore": "ingotCopper"
+  },
+  "m": {
+   "item": "minecraft:crafting_table",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:motor",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:assembler_block",
+  "data": 0,
+  "count": 1
+ }
+}

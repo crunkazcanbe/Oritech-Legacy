@@ -1,0 +1,21 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "ab "
+ ],
+ "key": {
+  "a": {
+   "item": "oritech:machine_extender",
+   "data": 0
+  },
+  "b": {
+   "item": "oritech:machine_capacitor_addon",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:capacitor_addon_extender",
+  "data": 0,
+  "count": 1
+ }
+}

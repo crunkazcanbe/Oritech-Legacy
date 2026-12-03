@@ -1,0 +1,22 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "aa ",
+  "bb "
+ ],
+ "key": {
+  "a": {
+   "type": "forge:ore_dict",
+   "ore": "ingotGold"
+  },
+  "b": {
+   "type": "forge:ore_dict",
+   "ore": "dustRedstone"
+  }
+ },
+ "result": {
+  "item": "oritech:electrum_ingot",
+  "data": 0,
+  "count": 1
+ }
+}

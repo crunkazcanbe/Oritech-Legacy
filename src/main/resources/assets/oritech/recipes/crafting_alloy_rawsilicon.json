@@ -1,0 +1,22 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "aa ",
+  "bb "
+ ],
+ "key": {
+  "a": {
+   "type": "forge:ore_dict",
+   "ore": "dustQuartz"
+  },
+  "b": {
+   "type": "forge:ore_dict",
+   "ore": "sand"
+  }
+ },
+ "result": {
+  "item": "oritech:raw_silicon",
+  "data": 0,
+  "count": 3
+ }
+}

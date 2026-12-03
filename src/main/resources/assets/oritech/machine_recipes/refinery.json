@@ -1,0 +1,369 @@
+[
+ {
+  "name": "refinery_biodiesel",
+  "inputs": [
+   {
+    "item": "oritech:clay_catalyst_beads",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 80,
+  "fluidInput": {
+   "fluid": "biofuel",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "diesel",
+    "amount": 500
+   },
+   {
+    "fluid": "naphtha",
+    "amount": 200
+   }
+  ]
+ },
+ {
+  "name": "refinery_carbonsheet",
+  "inputs": [
+   {
+    "item": "oritech:carbon_fibre_strands",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:reinforced_carbon_sheet",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 240,
+  "fluidInput": {
+   "fluid": "naphtha",
+   "amount": 500
+  }
+ },
+ {
+  "name": "refinery_heavyoil",
+  "inputs": [
+   {
+    "ore": "sand"
+   }
+  ],
+  "outputs": [],
+  "time": 80,
+  "fluidInput": {
+   "fluid": "heavy_oil",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "diesel",
+    "amount": 1000
+   },
+   {
+    "fluid": "naphtha",
+    "amount": 250
+   },
+   {
+    "fluid": "sulfuric_acid",
+    "amount": 250
+   }
+  ]
+ },
+ {
+  "name": "refinery_lava",
+  "inputs": [],
+  "outputs": [],
+  "time": 80,
+  "fluidInput": {
+   "fluid": "lava",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "steam",
+    "amount": 4000
+   },
+   {
+    "fluid": "sulfuric_acid",
+    "amount": 100
+   },
+   {
+    "fluid": "sheol_fire",
+    "amount": 200
+   }
+  ]
+ },
+ {
+  "name": "refinery_lavaalt",
+  "inputs": [
+   {
+    "item": "oritech:enderic_compound",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 128,
+  "fluidInput": {
+   "fluid": "lava",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "sulfuric_acid",
+    "amount": 1000
+   },
+   {
+    "fluid": "sheol_fire",
+    "amount": 250
+   },
+   {
+    "fluid": "strange_matter",
+    "amount": 100
+   }
+  ]
+ },
+ {
+  "name": "refinery_oilalt",
+  "inputs": [
+   {
+    "item": "oritech:clay_catalyst_beads",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 128,
+  "fluidInput": {
+   "fluid": "oil",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "diesel",
+    "amount": 500
+   },
+   {
+    "fluid": "naphtha",
+    "amount": 500
+   },
+   {
+    "fluid": "sulfuric_acid",
+    "amount": 500
+   }
+  ]
+ },
+ {
+  "name": "refinery_oilbase",
+  "inputs": [],
+  "outputs": [],
+  "time": 80,
+  "fluidInput": {
+   "fluid": "oil",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "heavy_oil",
+    "amount": 500
+   },
+   {
+    "fluid": "naphtha",
+    "amount": 250
+   },
+   {
+    "fluid": "sulfuric_acid",
+    "amount": 250
+   }
+  ]
+ },
+ {
+  "name": "refinery_quartz",
+  "inputs": [
+   {
+    "item": "oritech:clay_catalyst_beads",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:quartz",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 160,
+  "fluidInput": {
+   "fluid": "mineral_slurry",
+   "amount": 250
+  }
+ },
+ {
+  "name": "refinery_rawsheol_copper",
+  "inputs": [
+   {
+    "ore": "oreCopper"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:copper_clump",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 80,
+  "fluidInput": {
+   "fluid": "sheol_fire",
+   "amount": 250
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "lava",
+    "amount": 100
+   }
+  ]
+ },
+ {
+  "name": "refinery_rawsheol_gold",
+  "inputs": [
+   {
+    "ore": "oreGold"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:gold_clump",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 80,
+  "fluidInput": {
+   "fluid": "sheol_fire",
+   "amount": 250
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "lava",
+    "amount": 100
+   }
+  ]
+ },
+ {
+  "name": "refinery_rawsheol_iron",
+  "inputs": [
+   {
+    "ore": "oreIron"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:iron_clump",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 80,
+  "fluidInput": {
+   "fluid": "sheol_fire",
+   "amount": 250
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "lava",
+    "amount": 100
+   }
+  ]
+ },
+ {
+  "name": "refinery_rawsheol_nickel",
+  "inputs": [
+   {
+    "any": [
+     {
+      "ore": "oreNickel"
+     },
+     {
+      "item": "oritech:raw_nickel",
+      "data": 0
+     }
+    ]
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:nickel_clump",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 80,
+  "fluidInput": {
+   "fluid": "sheol_fire",
+   "amount": 250
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "lava",
+    "amount": 100
+   }
+  ]
+ },
+ {
+  "name": "refinery_rawsheol_platinum",
+  "inputs": [
+   {
+    "any": [
+     {
+      "ore": "orePlatinum"
+     },
+     {
+      "item": "oritech:raw_platinum",
+      "data": 0
+     }
+    ]
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:platinum_clump",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 120,
+  "fluidInput": {
+   "fluid": "sheol_fire",
+   "amount": 250
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "lava",
+    "amount": 100
+   }
+  ]
+ },
+ {
+  "name": "refinery_siliconwashing",
+  "inputs": [
+   {
+    "ore": "sand"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:silicon",
+    "data": 0,
+    "count": 4
+   }
+  ],
+  "time": 160,
+  "fluidInput": {
+   "fluid": "silicon_wash",
+   "amount": 1000
+  }
+ }
+]

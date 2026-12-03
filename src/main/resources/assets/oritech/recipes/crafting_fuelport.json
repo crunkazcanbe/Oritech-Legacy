@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " t ",
+  "rrr",
+  "oio"
+ ],
+ "key": {
+  "i": {
+   "item": "oritech:reactor_wall",
+   "data": 0
+  },
+  "o": {
+   "type": "forge:ore_dict",
+   "ore": "chest"
+  },
+  "r": {
+   "item": "oritech:item_pipe",
+   "data": 0
+  },
+  "t": {
+   "item": "minecraft:hopper",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:reactor_fuel_port",
+  "data": 0,
+  "count": 1
+ }
+}

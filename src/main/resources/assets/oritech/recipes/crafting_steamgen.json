@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fff",
+  "fcf",
+  "sbs"
+ ],
+ "key": {
+  "b": {
+   "item": "oritech:basic_generator_block",
+   "data": 0
+  },
+  "c": {
+   "item": "oritech:magnetic_coil",
+   "data": 0
+  },
+  "f": {
+   "type": "forge:ore_dict",
+   "ore": "ingotElectrum"
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "ingotCopper"
+  }
+ },
+ "result": {
+  "item": "oritech:steam_engine_block",
+  "data": 0,
+  "count": 1
+ }
+}

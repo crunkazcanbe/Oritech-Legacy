@@ -1,0 +1,22 @@
+[
+ {
+  "name": "lavagen_lava",
+  "inputs": [],
+  "outputs": [],
+  "time": 120,
+  "fluidInput": {
+   "fluid": "lava",
+   "amount": 100
+  }
+ },
+ {
+  "name": "lavagen_sheolfire",
+  "inputs": [],
+  "outputs": [],
+  "time": 800,
+  "fluidInput": {
+   "fluid": "sheol_fire",
+   "amount": 100
+  }
+ }
+]

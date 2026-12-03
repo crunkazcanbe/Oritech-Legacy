@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " s ",
+  "pbp",
+  " s "
+ ],
+ "key": {
+  "b": {
+   "item": "oritech:industrial_glass_block",
+   "data": 0
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "platePlastic"
+  },
+  "s": {
+   "item": "minecraft:dye",
+   "data": 11
+  }
+ },
+ "result": {
+  "item": "oritech:industrial_paint",
+  "data": 0,
+  "count": 4
+ }
+}

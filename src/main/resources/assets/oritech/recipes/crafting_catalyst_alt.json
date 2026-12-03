@@ -1,0 +1,35 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fff",
+  "mcm",
+  "sbs"
+ ],
+ "key": {
+  "b": {
+   "item": "minecraft:enchanting_table",
+   "data": 0
+  },
+  "c": {
+   "item": "oritech:super_ai_chip",
+   "data": 0
+  },
+  "f": {
+   "item": "oritech:fluxite",
+   "data": 0
+  },
+  "m": {
+   "type": "forge:ore_dict",
+   "ore": "obsidian"
+  },
+  "s": {
+   "item": "oritech:adamant_ingot",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:enchantment_catalyst_block",
+  "data": 0,
+  "count": 1
+ }
+}

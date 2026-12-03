@@ -1,0 +1,45 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fff",
+  "fcf",
+  "sbs"
+ ],
+ "key": {
+  "b": [
+   {
+    "item": "oritech:machine_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:iron_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:carbon_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:nickel_plating_block",
+    "data": 0
+   }
+  ],
+  "c": {
+   "type": "forge:ore_dict",
+   "ore": "ingotNickel"
+  },
+  "f": {
+   "item": "minecraft:iron_ingot",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:motor",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:pulverizer_block",
+  "data": 0,
+  "count": 1
+ }
+}

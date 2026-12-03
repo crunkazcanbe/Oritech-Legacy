@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " a ",
+  "aea",
+  "mss"
+ ],
+ "key": {
+  "a": {
+   "item": "oritech:adamant_ingot",
+   "data": 0
+  },
+  "e": {
+   "item": "minecraft:anvil",
+   "data": 0
+  },
+  "m": {
+   "item": "oritech:carbon_fibre_strands",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:advanced_battery",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:electric_mace",
+  "data": 0,
+  "count": 1
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fsf",
+  "mcm",
+  "bbb"
+ ],
+ "key": {
+  "b": [
+   {
+    "item": "oritech:machine_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:iron_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:carbon_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:nickel_plating_block",
+    "data": 0
+   }
+  ],
+  "c": {
+   "item": "oritech:machine_speed_addon",
+   "data": 0
+  },
+  "f": {
+   "item": "oritech:overcharged_crystal",
+   "data": 0
+  },
+  "m": {
+   "item": "oritech:heisenberg_compensator",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:machine_efficiency_addon",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:machine_ultimate_addon",
+  "data": 0,
+  "count": 1
+ }
+}

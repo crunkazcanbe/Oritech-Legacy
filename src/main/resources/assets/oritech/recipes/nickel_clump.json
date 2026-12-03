@@ -1,0 +1,46 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "oritech:small_nickel_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_nickel_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_nickel_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_nickel_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_nickel_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_nickel_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_nickel_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_nickel_clump",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_nickel_clump",
+   "data": 0
+  }
+ ],
+ "result": {
+  "item": "oritech:nickel_clump",
+  "data": 0,
+  "count": 1
+ }
+}

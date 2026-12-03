@@ -1,0 +1,358 @@
+[
+ {
+  "name": "atomicforge_advcomputer",
+  "inputs": [
+   {
+    "item": "oritech:processing_unit",
+    "data": 0
+   },
+   {
+    "item": "oritech:silicon_wafer",
+    "data": 0
+   },
+   {
+    "item": "oritech:silicon_wafer",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:advanced_computing_engine",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 5
+ },
+ {
+  "name": "atomicforge_aicomputer",
+  "inputs": [
+   {
+    "item": "oritech:duratium_ingot",
+    "data": 0
+   },
+   {
+    "item": "oritech:advanced_computing_engine",
+    "data": 0
+   },
+   {
+    "item": "oritech:advanced_computing_engine",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:super_ai_chip",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 50
+ },
+ {
+  "name": "atomicforge_compensator",
+  "inputs": [
+   {
+    "item": "oritech:super_ai_chip",
+    "data": 0
+   },
+   {
+    "item": "oritech:adamant_ingot",
+    "data": 0
+   },
+   {
+    "item": "oritech:adamant_ingot",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:heisenberg_compensator",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 60
+ },
+ {
+  "name": "atomicforge_compensatoralt",
+  "inputs": [
+   {
+    "item": "oritech:unholy_intelligence",
+    "data": 0
+   },
+   {
+    "item": "oritech:adamant_ingot",
+    "data": 0
+   },
+   {
+    "item": "oritech:adamant_ingot",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:heisenberg_compensator",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 60
+ },
+ {
+  "name": "atomicforge_duratium",
+  "inputs": [
+   {
+    "ore": "ingotPlatinum"
+   },
+   {
+    "item": "oritech:reinforced_carbon_sheet",
+    "data": 0
+   },
+   {
+    "item": "oritech:reinforced_carbon_sheet",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:duratium_ingot",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 200
+ },
+ {
+  "name": "atomicforge_dust_copper",
+  "inputs": [
+   {
+    "item": "oritech:copper_gem",
+    "data": 0
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:copper_dust",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 20
+ },
+ {
+  "name": "atomicforge_dust_gold",
+  "inputs": [
+   {
+    "item": "oritech:gold_gem",
+    "data": 0
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:gold_dust",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 20
+ },
+ {
+  "name": "atomicforge_dust_iron",
+  "inputs": [
+   {
+    "item": "oritech:iron_gem",
+    "data": 0
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:iron_dust",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 20
+ },
+ {
+  "name": "atomicforge_dust_nickel",
+  "inputs": [
+   {
+    "item": "oritech:nickel_gem",
+    "data": 0
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:nickel_dust",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 20
+ },
+ {
+  "name": "atomicforge_dust_platinum",
+  "inputs": [
+   {
+    "item": "oritech:platinum_gem",
+    "data": 0
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:platinum_dust",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 20
+ },
+ {
+  "name": "atomicforge_prometheum",
+  "inputs": [
+   {
+    "item": "oritech:heisenberg_compensator",
+    "data": 0
+   },
+   {
+    "item": "oritech:overcharged_crystal",
+    "data": 0
+   },
+   {
+    "item": "oritech:overcharged_crystal",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:prometheum_ingot",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 240
+ },
+ {
+  "name": "atomicforge_urandust",
+  "inputs": [
+   {
+    "ore": "dustCopper"
+   },
+   {
+    "any": [
+     {
+      "ore": "oreUranium"
+     },
+     {
+      "item": "oritech:raw_uranium",
+      "data": 0
+     }
+    ]
+   },
+   {
+    "any": [
+     {
+      "ore": "oreUranium"
+     },
+     {
+      "item": "oritech:raw_uranium",
+      "data": 0
+     }
+    ]
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:uranium_gem",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 5
+ },
+ {
+  "name": "atomicforge_urandustgem",
+  "inputs": [
+   {
+    "ore": "dustCopper"
+   },
+   {
+    "ore": "dustUranium"
+   },
+   {
+    "ore": "dustUranium"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:uranium_gem",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 5
+ },
+ {
+  "name": "atomicforge_wafer",
+  "inputs": [
+   {
+    "ore": "fiberCarbon"
+   },
+   {
+    "ore": "itemSilicon"
+   },
+   {
+    "ore": "itemSilicon"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:silicon_wafer",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 5
+ }
+]

@@ -1,0 +1,12 @@
+[
+ {
+  "name": "steamgen_steameng",
+  "inputs": [],
+  "outputs": [],
+  "time": 1,
+  "fluidInput": {
+   "fluid": "steam",
+   "amount": 32
+  }
+ }
+]

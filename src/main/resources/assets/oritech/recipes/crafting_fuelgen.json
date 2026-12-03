@@ -1,0 +1,45 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fff",
+  "fcf",
+  "sbs"
+ ],
+ "key": {
+  "b": [
+   {
+    "item": "oritech:machine_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:iron_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:carbon_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:nickel_plating_block",
+    "data": 0
+   }
+  ],
+  "c": {
+   "item": "oritech:enderic_lens",
+   "data": 0
+  },
+  "f": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  },
+  "s": {
+   "item": "oritech:basic_generator_block",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:fuel_generator_block",
+  "data": 0,
+  "count": 1
+ }
+}

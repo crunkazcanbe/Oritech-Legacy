@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fff",
+  "fcf",
+  "sbs"
+ ],
+ "key": {
+  "b": {
+   "item": "oritech:jetpack",
+   "data": 0
+  },
+  "c": {
+   "item": "oritech:exo_chestplate",
+   "data": 0
+  },
+  "f": {
+   "item": "oritech:ion_thruster",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:small_tank_block",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:exo_jetpack",
+  "data": 0,
+  "count": 1
+ }
+}

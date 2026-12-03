@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fff",
+  "fcf",
+  "sbs"
+ ],
+ "key": {
+  "b": {
+   "type": "forge:ore_dict",
+   "ore": "blockCopper"
+  },
+  "c": {
+   "type": "forge:ore_dict",
+   "ore": "ingotNickel"
+  },
+  "f": {
+   "item": "minecraft:iron_ingot",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:motor",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:pulverizer_block",
+  "data": 0,
+  "count": 1
+ }
+}

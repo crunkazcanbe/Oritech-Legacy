@@ -1,0 +1,27 @@
+{
+ "variants": {
+  "target_dir=north": {
+   "model": "oritech:small_storage_block"
+  },
+  "target_dir=south": {
+   "model": "oritech:small_storage_block",
+   "y": 180
+  },
+  "target_dir=east": {
+   "model": "oritech:small_storage_block",
+   "y": 90
+  },
+  "target_dir=west": {
+   "model": "oritech:small_storage_block",
+   "y": 270
+  },
+  "target_dir=up": {
+   "model": "oritech:small_storage_block",
+   "x": 270
+  },
+  "target_dir=down": {
+   "model": "oritech:small_storage_block",
+   "x": 90
+  }
+ }
+}

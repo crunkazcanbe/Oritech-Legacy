@@ -1,0 +1,12 @@
+[{
+  "modid": "oritech",
+  "name": "Oritech Legacy",
+  "description": "Unofficial 1.12.2 port of Oritech by Rearth: animated tech machines, generators, pipes. Not for sale (contains CC BY-NC 4.0 art from ArtOfTecharium). See NOTICE.md.",
+  "version": "${version}",
+  "mcversion": "1.12.2",
+  "url": "https://github.com/Rearth/Oritech",
+  "authorList": ["Rearth (Oritech)", "Pride port: crunkazcanbe"],
+  "credits": "Oritech by Rearth and contributors (CC0). ArtOfTecharium art by Ycar & Gecko (CC BY-NC 4.0). malcolmriley unused-textures (CC BY 4.0). GowlerMusic sound (CC BY 4.0).",
+  "logoFile": "oritech_logo.png",
+  "dependencies": ["geckolib3"]
+}]

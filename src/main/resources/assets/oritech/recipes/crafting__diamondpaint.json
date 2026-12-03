@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " s ",
+  "pbp",
+  " s "
+ ],
+ "key": {
+  "b": {
+   "item": "oritech:adamant_dust",
+   "data": 0
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "platePlastic"
+  },
+  "s": {
+   "item": "minecraft:dye",
+   "data": 6
+  }
+ },
+ "result": {
+  "item": "oritech:diamond_paint",
+  "data": 0,
+  "count": 4
+ }
+}

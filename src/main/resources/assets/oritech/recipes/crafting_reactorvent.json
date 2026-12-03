@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " o ",
+  "oco",
+  " o "
+ ],
+ "key": {
+  "c": {
+   "item": "oritech:motor",
+   "data": 0
+  },
+  "o": {
+   "type": "forge:ore_dict",
+   "ore": "fiberCarbon"
+  }
+ },
+ "result": {
+  "item": "oritech:reactor_vent",
+  "data": 0,
+  "count": 1
+ }
+}

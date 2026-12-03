@@ -1,0 +1,14 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "oritech:plutonium_pellet",
+   "data": 0
+  }
+ ],
+ "result": {
+  "item": "oritech:small_plutonium_pellet",
+  "data": 0,
+  "count": 9
+ }
+}

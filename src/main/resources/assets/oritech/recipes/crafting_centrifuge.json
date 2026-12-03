@@ -1,0 +1,49 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fff",
+  "mcm",
+  "sbs"
+ ],
+ "key": {
+  "b": [
+   {
+    "item": "oritech:machine_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:iron_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:carbon_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:nickel_plating_block",
+    "data": 0
+   }
+  ],
+  "c": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  },
+  "f": {
+   "item": "minecraft:glass_bottle",
+   "data": 0
+  },
+  "m": {
+   "item": "oritech:motor",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:processing_unit",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:centrifuge_block",
+  "data": 0,
+  "count": 1
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "type": "forge:ore_dict",
+   "ore": "blockBiosteel"
+  }
+ ],
+ "result": {
+  "item": "oritech:biosteel_ingot",
+  "data": 0,
+  "count": 9
+ }
+}

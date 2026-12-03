@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " s ",
+  "pbp",
+  " s "
+ ],
+ "key": {
+  "b": {
+   "item": "oritech:fluxite",
+   "data": 0
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "platePlastic"
+  },
+  "s": {
+   "item": "minecraft:dye",
+   "data": 13
+  }
+ },
+ "result": {
+  "item": "oritech:fluxite_paint",
+  "data": 0,
+  "count": 4
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " a ",
+  "aea",
+  "mss"
+ ],
+ "key": {
+  "a": {
+   "item": "oritech:processing_unit",
+   "data": 0
+  },
+  "e": {
+   "type": "forge:ore_dict",
+   "ore": "platePlastic"
+  },
+  "m": {
+   "type": "forge:ore_dict",
+   "ore": "ingotElectrum"
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  }
+ },
+ "result": {
+  "item": "oritech:target_designator",
+  "data": 0,
+  "count": 1
+ }
+}

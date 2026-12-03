@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "bb ",
+  "cf ",
+  "   "
+ ],
+ "key": {
+  "b": {
+   "type": "forge:ore_dict",
+   "ore": "sand"
+  },
+  "c": {
+   "item": "minecraft:redstone",
+   "data": 0
+  },
+  "f": {
+   "item": "minecraft:clay_ball",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:clay_catalyst_beads",
+  "data": 0,
+  "count": 8
+ }
+}

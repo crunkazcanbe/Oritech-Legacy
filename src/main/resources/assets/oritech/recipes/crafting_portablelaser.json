@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "aa ",
+  "ae ",
+  "mss"
+ ],
+ "key": {
+  "a": {
+   "item": "oritech:adamant_ingot",
+   "data": 0
+  },
+  "e": {
+   "item": "oritech:laser_arm_block",
+   "data": 0
+  },
+  "m": {
+   "item": "oritech:accelerator_motor",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:advanced_battery",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:portable_laser",
+  "data": 0,
+  "count": 1
+ }
+}

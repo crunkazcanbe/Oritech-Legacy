@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "sss",
+  "scs",
+  "sss"
+ ],
+ "key": {
+  "c": {
+   "item": "minecraft:crafting_table",
+   "data": 0
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "plankWood"
+  }
+ },
+ "result": {
+  "item": "oritech:machine_core_1",
+  "data": 0,
+  "count": 1
+ }
+}

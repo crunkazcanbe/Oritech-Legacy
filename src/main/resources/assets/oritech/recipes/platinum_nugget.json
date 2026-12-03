@@ -1,0 +1,14 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "oritech:platinum_ingot",
+   "data": 0
+  }
+ ],
+ "result": {
+  "item": "oritech:platinum_nugget",
+  "data": 0,
+  "count": 9
+ }
+}

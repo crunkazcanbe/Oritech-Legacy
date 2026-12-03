@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " s ",
+  "wcw",
+  "wcw"
+ ],
+ "key": {
+  "c": {
+   "type": "forge:ore_dict",
+   "ore": "ingotElectrum"
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  },
+  "w": {
+   "type": "forge:ore_dict",
+   "ore": "platePlastic"
+  }
+ },
+ "result": {
+  "item": "oritech:basic_battery",
+  "data": 0,
+  "count": 1
+ }
+}

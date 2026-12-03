@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " o ",
+  "oco",
+  " o "
+ ],
+ "key": {
+  "c": {
+   "type": "forge:ore_dict",
+   "ore": "ingotElectrum"
+  },
+  "o": {
+   "type": "forge:ore_dict",
+   "ore": "ingotGold"
+  }
+ },
+ "result": {
+  "item": "oritech:reactor_heat_pipe",
+  "data": 0,
+  "count": 1
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "ab "
+ ],
+ "key": {
+  "a": {
+   "item": "oritech:accelerator_ring",
+   "data": 0
+  },
+  "b": {
+   "item": "minecraft:observer",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:accelerator_sensor",
+  "data": 0,
+  "count": 1
+ }
+}

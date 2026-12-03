@@ -1,0 +1,7 @@
+{
+ "variants": {
+  "normal": {
+   "model": "oritech:tank_item_model"
+  }
+ }
+}

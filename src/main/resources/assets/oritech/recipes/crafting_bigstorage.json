@@ -1,0 +1,35 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fsf",
+  "mcm",
+  "bbb"
+ ],
+ "key": {
+  "b": {
+   "item": "oritech:advanced_battery",
+   "data": 0
+  },
+  "c": {
+   "item": "oritech:dubios_container",
+   "data": 0
+  },
+  "f": {
+   "item": "oritech:magnetic_coil",
+   "data": 0
+  },
+  "m": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  },
+  "s": {
+   "item": "oritech:flux_gate",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:large_storage_block",
+  "data": 0,
+  "count": 1
+ }
+}

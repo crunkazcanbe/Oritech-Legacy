@@ -1,0 +1,22 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "aa ",
+  "bb "
+ ],
+ "key": {
+  "a": {
+   "type": "forge:ore_dict",
+   "ore": "ingotNickel"
+  },
+  "b": {
+   "type": "forge:ore_dict",
+   "ore": "gemDiamond"
+  }
+ },
+ "result": {
+  "item": "oritech:adamant_ingot",
+  "data": 0,
+  "count": 1
+ }
+}

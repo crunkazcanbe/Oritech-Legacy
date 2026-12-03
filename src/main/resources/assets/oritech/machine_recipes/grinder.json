@@ -1,0 +1,1054 @@
+[
+ {
+  "name": "grinder_adamant",
+  "inputs": [
+   {
+    "item": "oritech:adamant_ingot",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:adamant_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_biobasic",
+  "inputs": [
+   {
+    "any": [
+     {
+      "item": "oritech:banana",
+      "data": 0
+     },
+     {
+      "item": "minecraft:wheat",
+      "data": 0
+     },
+     {
+      "item": "minecraft:tallgrass",
+      "data": 1
+     },
+     {
+      "item": "minecraft:double_plant",
+      "data": 2
+     },
+     {
+      "item": "minecraft:vine",
+      "data": 0
+     },
+     {
+      "item": "minecraft:waterlily",
+      "data": 0
+     },
+     {
+      "item": "minecraft:brown_mushroom",
+      "data": 0
+     },
+     {
+      "item": "minecraft:red_mushroom",
+      "data": 0
+     },
+     {
+      "item": "minecraft:nether_wart",
+      "data": 0
+     },
+     {
+      "item": "minecraft:glowstone",
+      "data": 0
+     },
+     {
+      "item": "minecraft:tallgrass",
+      "data": 2
+     },
+     {
+      "item": "minecraft:double_plant",
+      "data": 3
+     },
+     {
+      "item": "minecraft:brown_mushroom_block",
+      "data": 0
+     },
+     {
+      "item": "minecraft:red_mushroom_block",
+      "data": 0
+     },
+     {
+      "item": "minecraft:nether_wart_block",
+      "data": 0
+     }
+    ]
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:biomass",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 120
+ },
+ {
+  "name": "grinder_biosteel",
+  "inputs": [
+   {
+    "item": "oritech:biosteel_ingot",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:biosteel_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_blaze",
+  "inputs": [
+   {
+    "item": "minecraft:blaze_rod",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:blaze_powder",
+    "data": 0,
+    "count": 4
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_bone",
+  "inputs": [
+   {
+    "item": "minecraft:bone",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 8
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_coal",
+  "inputs": [
+   {
+    "any": [
+     {
+      "item": "minecraft:coal",
+      "data": 0
+     },
+     {
+      "item": "minecraft:coal",
+      "data": 1
+     }
+    ]
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:coal_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_coalore",
+  "inputs": [
+   {
+    "item": "minecraft:coal_ore",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:coal",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_diamondore",
+  "inputs": [
+   {
+    "item": "minecraft:diamond_ore",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:diamond",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_duratium",
+  "inputs": [
+   {
+    "item": "oritech:duratium_ingot",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:duratium_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_dust_copper",
+  "inputs": [
+   {
+    "ore": "ingotCopper"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:copper_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_dust_gold",
+  "inputs": [
+   {
+    "ore": "ingotGold"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:gold_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_dust_iron",
+  "inputs": [
+   {
+    "ore": "ingotIron"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:iron_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_dust_nickel",
+  "inputs": [
+   {
+    "ore": "ingotNickel"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:nickel_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_dust_platinum",
+  "inputs": [
+   {
+    "ore": "ingotPlatinum"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:platinum_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_dyes_black",
+  "inputs": [
+   {
+    "any": [
+     {
+      "item": "minecraft:dye",
+      "data": 0
+     },
+     {
+      "item": "minecraft:red_flower",
+      "data": 0
+     }
+    ]
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 120
+ },
+ {
+  "name": "grinder_dyes_blue",
+  "inputs": [
+   {
+    "item": "minecraft:dye",
+    "data": 4
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:dye",
+    "data": 4,
+    "count": 1
+   }
+  ],
+  "time": 120
+ },
+ {
+  "name": "grinder_dyes_white",
+  "inputs": [
+   {
+    "item": "minecraft:dye",
+    "data": 15
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ],
+  "time": 120
+ },
+ {
+  "name": "grinder_electrum",
+  "inputs": [
+   {
+    "ore": "ingotElectrum"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:electrum_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_energite",
+  "inputs": [
+   {
+    "item": "oritech:energite_ingot",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:energite_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_glowstoneore",
+  "inputs": [
+   {
+    "item": "minecraft:glowstone",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:glowstone_dust",
+    "data": 0,
+    "count": 4
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_gravel",
+  "inputs": [
+   {
+    "ore": "cobblestone"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:gravel",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 120
+ },
+ {
+  "name": "grinder_hay_block",
+  "inputs": [
+   {
+    "ore": "blockWheat"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:biomass",
+    "data": 0,
+    "count": 16
+   }
+  ],
+  "time": 120
+ },
+ {
+  "name": "grinder_lapisore",
+  "inputs": [
+   {
+    "item": "minecraft:lapis_ore",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:dye",
+    "data": 4,
+    "count": 8
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_ore_nickel",
+  "inputs": [
+   {
+    "ore": "oreNickel"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:raw_nickel",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "oritech:raw_platinum",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_ore_platinum",
+  "inputs": [
+   {
+    "ore": "orePlatinum"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:raw_platinum",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 60
+ },
+ {
+  "name": "grinder_packagedwheatbio",
+  "inputs": [
+   {
+    "item": "oritech:packed_wheat",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:biomass",
+    "data": 0,
+    "count": 16
+   }
+  ],
+  "time": 120
+ },
+ {
+  "name": "grinder_pearl_enderic",
+  "inputs": [
+   {
+    "ore": "enderpearl"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:enderic_compound",
+    "data": 0,
+    "count": 12
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_prismarine",
+  "inputs": [
+   {
+    "item": "minecraft:prismarine_shard",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:prismarine_crystals",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 120
+ },
+ {
+  "name": "grinder_quartz",
+  "inputs": [
+   {
+    "ore": "gemQuartz"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:quartz_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_quartzore",
+  "inputs": [
+   {
+    "item": "minecraft:quartz_ore",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:quartz",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_raw_copper",
+  "inputs": [
+   {
+    "ore": "oreCopper"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:copper_clump",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "oritech:small_copper_clump",
+    "data": 0,
+    "count": 3
+   },
+   {
+    "item": "oritech:small_gold_clump",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_raw_gold",
+  "inputs": [
+   {
+    "ore": "oreGold"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:gold_clump",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "oritech:small_gold_clump",
+    "data": 0,
+    "count": 3
+   },
+   {
+    "item": "oritech:small_copper_clump",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_raw_iron",
+  "inputs": [
+   {
+    "ore": "oreIron"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:iron_clump",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "oritech:small_iron_clump",
+    "data": 0,
+    "count": 3
+   },
+   {
+    "item": "oritech:small_nickel_clump",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_raw_nickel",
+  "inputs": [
+   {
+    "any": [
+     {
+      "ore": "oreNickel"
+     },
+     {
+      "item": "oritech:raw_nickel",
+      "data": 0
+     }
+    ]
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:nickel_clump",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "oritech:small_nickel_clump",
+    "data": 0,
+    "count": 3
+   },
+   {
+    "item": "oritech:small_platinum_clump",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_raw_platinum",
+  "inputs": [
+   {
+    "any": [
+     {
+      "ore": "orePlatinum"
+     },
+     {
+      "item": "oritech:raw_platinum",
+      "data": 0
+     }
+    ]
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:platinum_clump",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "oritech:small_platinum_clump",
+    "data": 0,
+    "count": 3
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 60
+ },
+ {
+  "name": "grinder_recycle_diamond",
+  "inputs": [
+   {
+    "item": "minecraft:diamond_pickaxe",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:diamond",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 120
+ },
+ {
+  "name": "grinder_recycle_iron_dust",
+  "inputs": [
+   {
+    "any": [
+     {
+      "item": "minecraft:bucket",
+      "data": 0
+     },
+     {
+      "item": "minecraft:cauldron",
+      "data": 0
+     },
+     {
+      "item": "minecraft:hopper",
+      "data": 0
+     },
+     {
+      "item": "minecraft:iron_axe",
+      "data": 0
+     },
+     {
+      "item": "minecraft:iron_sword",
+      "data": 0
+     }
+    ]
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:iron_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 120
+ },
+ {
+  "name": "grinder_red_sand",
+  "inputs": [
+   {
+    "ore": "sandstone"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:sand",
+    "data": 1,
+    "count": 1
+   }
+  ],
+  "time": 120
+ },
+ {
+  "name": "grinder_redstoneore",
+  "inputs": [
+   {
+    "item": "minecraft:redstone_ore",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:redstone",
+    "data": 0,
+    "count": 12
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_sand",
+  "inputs": [
+   {
+    "item": "minecraft:gravel",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:sand",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 120
+ },
+ {
+  "name": "grinder_sand_from_sandstone",
+  "inputs": [
+   {
+    "ore": "sandstone"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:sand",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 120
+ },
+ {
+  "name": "grinder_smalldust_copper",
+  "inputs": [
+   {
+    "ore": "nuggetCopper"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:small_copper_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_smalldust_gold",
+  "inputs": [
+   {
+    "ore": "nuggetGold"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:small_gold_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_smalldust_iron",
+  "inputs": [
+   {
+    "ore": "nuggetIron"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:small_iron_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_smalldust_nickel",
+  "inputs": [
+   {
+    "ore": "nuggetNickel"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:small_nickel_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_smalldust_platinum",
+  "inputs": [
+   {
+    "ore": "nuggetPlatinum"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:small_platinum_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_steel",
+  "inputs": [
+   {
+    "ore": "ingotSteel"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:steel_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_stone_enderic",
+  "inputs": [
+   {
+    "item": "minecraft:end_stone",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:enderic_compound",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_string",
+  "inputs": [
+   {
+    "ore": "wool"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:string",
+    "data": 0,
+    "count": 4
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_uranium",
+  "inputs": [
+   {
+    "any": [
+     {
+      "ore": "oreUranium"
+     },
+     {
+      "item": "oritech:raw_uranium",
+      "data": 0
+     }
+    ]
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:uranium_dust",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "oritech:small_plutonium_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_uraniumcrystal",
+  "inputs": [
+   {
+    "item": "oritech:uranium_crystal",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:raw_uranium",
+    "data": 0,
+    "count": 5
+   },
+   {
+    "item": "oritech:small_plutonium_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ },
+ {
+  "name": "grinder_uraniumore",
+  "inputs": [
+   {
+    "item": "oritech:deepslate_uranium_ore",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:raw_uranium",
+    "data": 0,
+    "count": 3
+   },
+   {
+    "item": "oritech:small_plutonium_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 40
+ }
+]

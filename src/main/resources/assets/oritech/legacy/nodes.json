@@ -1,0 +1,13 @@
+[
+ "resource_node_coal",
+ "resource_node_copper",
+ "resource_node_diamond",
+ "resource_node_emerald",
+ "resource_node_gold",
+ "resource_node_iron",
+ "resource_node_lapis",
+ "resource_node_nickel",
+ "resource_node_platinum",
+ "resource_node_redstone",
+ "resource_node_uranium"
+]

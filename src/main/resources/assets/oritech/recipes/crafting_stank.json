@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "ppp",
+  "scs",
+  "ppp"
+ ],
+ "key": {
+  "c": {
+   "type": "forge:ore_dict",
+   "ore": "blockGlass"
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "ingotCopper"
+  },
+  "s": {
+   "item": "oritech:fluid_pipe",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:small_tank_block",
+  "data": 0,
+  "count": 1
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " t ",
+  "rrr",
+  "oio"
+ ],
+ "key": {
+  "i": {
+   "item": "oritech:duratium_ingot",
+   "data": 0
+  },
+  "o": {
+   "item": "oritech:ion_thruster",
+   "data": 0
+  },
+  "r": {
+   "type": "forge:ore_dict",
+   "ore": "ingotElectrum"
+  },
+  "t": {
+   "item": "oritech:superconductor",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:accelerator_motor",
+  "data": 0,
+  "count": 1
+ }
+}

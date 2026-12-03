@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "sss",
+  "scs",
+  "sss"
+ ],
+ "key": {
+  "c": {
+   "type": "forge:ore_dict",
+   "ore": "gemLapis"
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "ingotIron"
+  }
+ },
+ "result": {
+  "item": "oritech:machine_core_2",
+  "data": 0,
+  "count": 1
+ }
+}

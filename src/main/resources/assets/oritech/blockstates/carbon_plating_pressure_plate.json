@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "powered=false": {
+   "model": "oritech:carbon_plating_pressure_plate"
+  },
+  "powered=true": {
+   "model": "oritech:carbon_plating_pressure_plate_down"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "oritech:biomass",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:biomass_block",
+  "data": 0,
+  "count": 1
+ }
+}

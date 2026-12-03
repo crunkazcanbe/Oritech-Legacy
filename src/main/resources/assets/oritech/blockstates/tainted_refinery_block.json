@@ -1,0 +1,7 @@
+{
+ "variants": {
+  "normal": {
+   "model": "oritech:machine_speed_addon"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "variants": {
+  "facing=down": {
+   "model": "oritech:uranium_crystal",
+   "x": 180
+  },
+  "facing=east": {
+   "model": "oritech:uranium_crystal",
+   "x": 90,
+   "y": 90
+  },
+  "facing=north": {
+   "model": "oritech:uranium_crystal",
+   "x": 90
+  },
+  "facing=south": {
+   "model": "oritech:uranium_crystal",
+   "x": 90,
+   "y": 180
+  },
+  "facing=up": {
+   "model": "oritech:uranium_crystal"
+  },
+  "facing=west": {
+   "model": "oritech:uranium_crystal",
+   "x": 90,
+   "y": 270
+  }
+ }
+}

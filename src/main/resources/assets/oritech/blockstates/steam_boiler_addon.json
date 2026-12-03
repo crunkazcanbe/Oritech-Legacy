@@ -1,0 +1,112 @@
+{
+ "variants": {
+  "addon_used=true,face=wall,facing=north": {
+   "model": "oritech:steam_boiler_addon_on",
+   "x": 90,
+   "y": 0
+  },
+  "addon_used=false,face=wall,facing=north": {
+   "model": "oritech:steam_boiler_addon",
+   "x": 90,
+   "y": 0
+  },
+  "addon_used=true,face=wall,facing=south": {
+   "model": "oritech:steam_boiler_addon_on",
+   "x": 90,
+   "y": 180
+  },
+  "addon_used=false,face=wall,facing=south": {
+   "model": "oritech:steam_boiler_addon",
+   "x": 90,
+   "y": 180
+  },
+  "addon_used=true,face=wall,facing=west": {
+   "model": "oritech:steam_boiler_addon_on",
+   "x": 90,
+   "y": 270
+  },
+  "addon_used=false,face=wall,facing=west": {
+   "model": "oritech:steam_boiler_addon",
+   "x": 90,
+   "y": 270
+  },
+  "addon_used=true,face=wall,facing=east": {
+   "model": "oritech:steam_boiler_addon_on",
+   "x": 90,
+   "y": 90
+  },
+  "addon_used=false,face=wall,facing=east": {
+   "model": "oritech:steam_boiler_addon",
+   "x": 90,
+   "y": 90
+  },
+  "addon_used=true,face=floor,facing=north": {
+   "model": "oritech:steam_boiler_addon_on"
+  },
+  "addon_used=false,face=floor,facing=north": {
+   "model": "oritech:steam_boiler_addon"
+  },
+  "addon_used=true,face=floor,facing=south": {
+   "model": "oritech:steam_boiler_addon_on",
+   "y": 180
+  },
+  "addon_used=false,face=floor,facing=south": {
+   "model": "oritech:steam_boiler_addon",
+   "y": 180
+  },
+  "addon_used=true,face=floor,facing=west": {
+   "model": "oritech:steam_boiler_addon_on",
+   "y": 270
+  },
+  "addon_used=false,face=floor,facing=west": {
+   "model": "oritech:steam_boiler_addon",
+   "y": 270
+  },
+  "addon_used=true,face=floor,facing=east": {
+   "model": "oritech:steam_boiler_addon_on",
+   "y": 90
+  },
+  "addon_used=false,face=floor,facing=east": {
+   "model": "oritech:steam_boiler_addon",
+   "y": 90
+  },
+  "addon_used=true,face=ceiling,facing=north": {
+   "model": "oritech:steam_boiler_addon_on",
+   "x": 180,
+   "y": 180
+  },
+  "addon_used=false,face=ceiling,facing=north": {
+   "model": "oritech:steam_boiler_addon",
+   "x": 180,
+   "y": 180
+  },
+  "addon_used=true,face=ceiling,facing=south": {
+   "model": "oritech:steam_boiler_addon_on",
+   "x": 180
+  },
+  "addon_used=false,face=ceiling,facing=south": {
+   "model": "oritech:steam_boiler_addon",
+   "x": 180
+  },
+  "addon_used=true,face=ceiling,facing=west": {
+   "model": "oritech:steam_boiler_addon_on",
+   "x": 180,
+   "y": 90
+  },
+  "addon_used=false,face=ceiling,facing=west": {
+   "model": "oritech:steam_boiler_addon",
+   "x": 180,
+   "y": 90
+  },
+  "addon_used=true,face=ceiling,facing=east": {
+   "model": "oritech:steam_boiler_addon_on",
+   "x": 180,
+   "y": 270
+  },
+  "addon_used=false,face=ceiling,facing=east": {
+   "model": "oritech:steam_boiler_addon",
+   "x": 180,
+   "y": 270
+  }
+ }
+}

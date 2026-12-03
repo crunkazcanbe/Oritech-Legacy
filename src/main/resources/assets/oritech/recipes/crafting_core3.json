@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "sss",
+  "scs",
+  "sss"
+ ],
+ "key": {
+  "c": {
+   "type": "forge:ore_dict",
+   "ore": "dustRedstone"
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "fiberCarbon"
+  }
+ },
+ "result": {
+  "item": "oritech:machine_core_3",
+  "data": 0,
+  "count": 1
+ }
+}

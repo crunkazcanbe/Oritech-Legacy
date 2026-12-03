@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "sss",
+  "scs",
+  "sss"
+ ],
+ "key": {
+  "c": {
+   "item": "oritech:dubios_container",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:duratium_ingot",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:machine_core_6",
+  "data": 0,
+  "count": 1
+ }
+}

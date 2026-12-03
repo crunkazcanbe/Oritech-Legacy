@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "aa ",
+  "ae ",
+  "mss"
+ ],
+ "key": {
+  "a": {
+   "item": "oritech:enderic_compound",
+   "data": 0
+  },
+  "e": {
+   "item": "oritech:adamant_ingot",
+   "data": 0
+  },
+  "m": {
+   "item": "oritech:motor",
+   "data": 0
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  }
+ },
+ "result": {
+  "item": "oritech:chainsaw",
+  "data": 0,
+  "count": 1
+ }
+}

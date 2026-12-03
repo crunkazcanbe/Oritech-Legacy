@@ -1,0 +1,223 @@
+[
+ {
+  "name": "foundry_alloy_adamant",
+  "inputs": [
+   {
+    "ore": "gemDiamond"
+   },
+   {
+    "ore": "ingotNickel"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:adamant_ingot",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 80
+ },
+ {
+  "name": "foundry_alloy_biosteel",
+  "inputs": [
+   {
+    "item": "oritech:raw_biopolymer",
+    "data": 0
+   },
+   {
+    "ore": "ingotIron"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:biosteel_ingot",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 80
+ },
+ {
+  "name": "foundry_alloy_duratium",
+  "inputs": [
+   {
+    "ore": "ingotPlatinum"
+   },
+   {
+    "ore": "ingotNetherite"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:duratium_ingot",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 80
+ },
+ {
+  "name": "foundry_alloy_electrum",
+  "inputs": [
+   {
+    "ore": "ingotGold"
+   },
+   {
+    "ore": "dustRedstone"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:electrum_ingot",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 80
+ },
+ {
+  "name": "foundry_alloy_energite",
+  "inputs": [
+   {
+    "ore": "ingotNickel"
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:energite_ingot",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 80
+ },
+ {
+  "name": "foundry_alloy_gem_copper",
+  "inputs": [
+   {
+    "item": "oritech:copper_gem",
+    "data": 0
+   },
+   {
+    "item": "oritech:copper_gem",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:copper_ingot",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 80
+ },
+ {
+  "name": "foundry_alloy_gem_gold",
+  "inputs": [
+   {
+    "item": "oritech:gold_gem",
+    "data": 0
+   },
+   {
+    "item": "oritech:gold_gem",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:gold_ingot",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 80
+ },
+ {
+  "name": "foundry_alloy_gem_iron",
+  "inputs": [
+   {
+    "item": "oritech:iron_gem",
+    "data": 0
+   },
+   {
+    "item": "oritech:iron_gem",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:iron_ingot",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 80
+ },
+ {
+  "name": "foundry_alloy_gem_nickel",
+  "inputs": [
+   {
+    "item": "oritech:nickel_gem",
+    "data": 0
+   },
+   {
+    "item": "oritech:nickel_gem",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:nickel_ingot",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 80
+ },
+ {
+  "name": "foundry_alloy_gem_platinum",
+  "inputs": [
+   {
+    "item": "oritech:platinum_gem",
+    "data": 0
+   },
+   {
+    "item": "oritech:platinum_gem",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:platinum_ingot",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 80
+ },
+ {
+  "name": "foundry_alloy_steel",
+  "inputs": [
+   {
+    "ore": "ingotIron"
+   },
+   {
+    "ore": "dustCoal"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:steel_ingot",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 26
+ }
+]

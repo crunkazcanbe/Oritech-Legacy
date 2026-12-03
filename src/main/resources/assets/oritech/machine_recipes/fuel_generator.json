@@ -1,0 +1,112 @@
+[
+ {
+  "name": "fuelgen_compat_actuallyadditions_crystallizedoil",
+  "inputs": [],
+  "outputs": [],
+  "time": 60,
+  "fluidInput": {
+   "fluid": "crystallized_oil",
+   "amount": 100
+  }
+ },
+ {
+  "name": "fuelgen_compat_actuallyadditions_empoweredoil",
+  "inputs": [],
+  "outputs": [],
+  "time": 240,
+  "fluidInput": {
+   "fluid": "empowered_oil",
+   "amount": 100
+  }
+ },
+ {
+  "name": "fuelgen_compat_immersiveengineering_biodiesel",
+  "inputs": [],
+  "outputs": [],
+  "time": 60,
+  "fluidInput": {
+   "fluid": "biofuel",
+   "amount": 100
+  }
+ },
+ {
+  "name": "fuelgen_compat_immersiveengineering_highpowerbiodiesel",
+  "inputs": [],
+  "outputs": [],
+  "time": 240,
+  "fluidInput": {
+   "fluid": "turbofuel",
+   "amount": 100
+  }
+ },
+ {
+  "name": "fuelgen_compat_industrialforegoing_biofuel",
+  "inputs": [],
+  "outputs": [],
+  "time": 60,
+  "fluidInput": {
+   "fluid": "biofuel",
+   "amount": 100
+  }
+ },
+ {
+  "name": "fuelgen_compat_mekanism_bioethanol",
+  "inputs": [],
+  "outputs": [],
+  "time": 60,
+  "fluidInput": {
+   "fluid": "bioethanol",
+   "amount": 100
+  }
+ },
+ {
+  "name": "fuelgen_crude",
+  "inputs": [],
+  "outputs": [],
+  "time": 20,
+  "fluidInput": {
+   "fluid": "oil",
+   "amount": 100
+  }
+ },
+ {
+  "name": "fuelgen_diesel",
+  "inputs": [],
+  "outputs": [],
+  "time": 80,
+  "fluidInput": {
+   "fluid": "diesel",
+   "amount": 100
+  }
+ },
+ {
+  "name": "fuelgen_fuel",
+  "inputs": [],
+  "outputs": [],
+  "time": 320,
+  "fluidInput": {
+   "fluid": "turbofuel",
+   "amount": 100
+  }
+ },
+ {
+  "name": "fuelgen_heavyoil",
+  "inputs": [],
+  "outputs": [],
+  "time": 40,
+  "fluidInput": {
+   "fluid": "heavy_oil",
+   "amount": 100
+  }
+ },
+ {
+  "name": "fuelgen_naptha",
+  "inputs": [],
+  "outputs": [],
+  "time": 40,
+  "fluidInput": {
+   "fluid": "naphtha",
+   "amount": 100
+  }
+ }
+]

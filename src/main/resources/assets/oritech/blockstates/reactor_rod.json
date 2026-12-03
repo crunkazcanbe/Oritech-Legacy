@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "lit=true": {
+   "model": "oritech:reactor_rod_on"
+  },
+  "lit=false": {
+   "model": "oritech:reactor_rod"
+  }
+ }
+}

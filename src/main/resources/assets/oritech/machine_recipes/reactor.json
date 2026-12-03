@@ -1,0 +1,46 @@
+[
+ {
+  "name": "reactorgen_pellet",
+  "inputs": [
+   {
+    "item": "oritech:uranium_pellet",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 4000
+ },
+ {
+  "name": "reactorgen_plutoniumpellet",
+  "inputs": [
+   {
+    "item": "oritech:plutonium_pellet",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 40000
+ },
+ {
+  "name": "reactorgen_smallpellet",
+  "inputs": [
+   {
+    "item": "oritech:small_uranium_pellet",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 400
+ },
+ {
+  "name": "reactorgen_smallplutoniumpellet",
+  "inputs": [
+   {
+    "item": "oritech:small_plutonium_pellet",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 4000
+ }
+]

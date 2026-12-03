@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " s ",
+  "wcw",
+  "wcw"
+ ],
+ "key": {
+  "c": {
+   "item": "oritech:energite_ingot",
+   "data": 0
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "ingotElectrum"
+  },
+  "w": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  }
+ },
+ "result": {
+  "item": "oritech:advanced_battery",
+  "data": 0,
+  "count": 1
+ }
+}

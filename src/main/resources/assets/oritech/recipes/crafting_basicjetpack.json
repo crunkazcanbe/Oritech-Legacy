@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " t ",
+  "rrr",
+  "oio"
+ ],
+ "key": {
+  "i": {
+   "item": "oritech:advanced_battery",
+   "data": 0
+  },
+  "o": {
+   "item": "minecraft:gunpowder",
+   "data": 0
+  },
+  "r": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  },
+  "t": {
+   "type": "forge:ore_dict",
+   "ore": "leather"
+  }
+ },
+ "result": {
+  "item": "oritech:jetpack",
+  "data": 0,
+  "count": 1
+ }
+}

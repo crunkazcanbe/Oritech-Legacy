@@ -1,0 +1,41 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "eae",
+  "aca",
+  "eae"
+ ],
+ "key": {
+  "a": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  },
+  "c": [
+   {
+    "item": "oritech:machine_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:iron_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:carbon_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:nickel_plating_block",
+    "data": 0
+   }
+  ],
+  "e": {
+   "type": "forge:ore_dict",
+   "ore": "blockGlass"
+  }
+ },
+ "result": {
+  "item": "oritech:industrial_glass_block",
+  "data": 0,
+  "count": 4
+ }
+}

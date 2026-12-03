@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " s ",
+  "wcw",
+  "wcw"
+ ],
+ "key": {
+  "c": {
+   "item": "oritech:adamant_ingot",
+   "data": 0
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "platePlastic"
+  },
+  "w": {
+   "item": "oritech:enderic_compound",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:dubios_container",
+  "data": 0,
+  "count": 1
+ }
+}

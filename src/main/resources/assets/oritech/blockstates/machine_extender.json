@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "addon_used=true": {
+   "model": "oritech:machine_extender"
+  },
+  "addon_used=false": {
+   "model": "oritech:machine_extender_off"
+  }
+ }
+}

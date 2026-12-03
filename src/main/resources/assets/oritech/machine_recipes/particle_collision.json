@@ -1,0 +1,160 @@
+[
+ {
+  "name": "particle_diamond",
+  "inputs": [
+   {
+    "ore": "dustCoal"
+   },
+   {
+    "ore": "dustCoal"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:diamond",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 500
+ },
+ {
+  "name": "particle_elytra",
+  "inputs": [
+   {
+    "ore": "feather"
+   },
+   {
+    "item": "minecraft:saddle",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:elytra",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 10000
+ },
+ {
+  "name": "particle_enderic_compound",
+  "inputs": [
+   {
+    "ore": "dustRedstone"
+   },
+   {
+    "item": "minecraft:rotten_flesh",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:enderic_compound",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 500
+ },
+ {
+  "name": "particle_fluxite",
+  "inputs": [
+   {
+    "ore": "dustElectrum"
+   },
+   {
+    "ore": "dustRedstone"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:fluxite",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 1000
+ },
+ {
+  "name": "particle_nether_star",
+  "inputs": [
+   {
+    "item": "oritech:overcharged_crystal",
+    "data": 0
+   },
+   {
+    "ore": "ingotNetherite"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:nether_star",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 15000
+ },
+ {
+  "name": "particle_overcharged_crystal",
+  "inputs": [
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   },
+   {
+    "item": "oritech:energite_dust",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:overcharged_crystal",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 5000
+ },
+ {
+  "name": "particle_platinum_dust",
+  "inputs": [
+   {
+    "ore": "dustGold"
+   },
+   {
+    "ore": "dustGold"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:platinum_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 500
+ },
+ {
+  "name": "particle_plutonium",
+  "inputs": [
+   {
+    "ore": "dustUranium"
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:plutonium_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 2500
+ }
+]

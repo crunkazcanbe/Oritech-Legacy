@@ -1,0 +1,14 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "oritech:nickel_ingot",
+   "data": 0
+  }
+ ],
+ "result": {
+  "item": "oritech:nickel_nugget",
+  "data": 0,
+  "count": 9
+ }
+}

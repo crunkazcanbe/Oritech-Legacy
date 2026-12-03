@@ -1,0 +1,19 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "type": "forge:ore_dict",
+   "ore": "ingotEnergite"
+  }
+ },
+ "result": {
+  "item": "oritech:energite_block",
+  "data": 0,
+  "count": 1
+ }
+}

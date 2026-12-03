@@ -1,0 +1,45 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fff",
+  "fcf",
+  "sbs"
+ ],
+ "key": {
+  "b": {
+   "item": "minecraft:ender_eye",
+   "data": 0
+  },
+  "c": {
+   "item": "oritech:enderic_lens",
+   "data": 0
+  },
+  "f": {
+   "item": "oritech:overcharged_crystal",
+   "data": 0
+  },
+  "s": [
+   {
+    "item": "oritech:machine_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:iron_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:carbon_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:nickel_plating_block",
+    "data": 0
+   }
+  ]
+ },
+ "result": {
+  "item": "oritech:arcane_augment_station",
+  "data": 0,
+  "count": 1
+ }
+}

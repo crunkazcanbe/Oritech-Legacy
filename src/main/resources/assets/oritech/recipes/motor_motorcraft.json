@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " s ",
+  "wcw",
+  "wcw"
+ ],
+ "key": {
+  "c": {
+   "item": "oritech:magnetic_coil",
+   "data": 0
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "ingotNickel"
+  },
+  "w": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  }
+ },
+ "result": {
+  "item": "oritech:motor",
+  "data": 0,
+  "count": 1
+ }
+}

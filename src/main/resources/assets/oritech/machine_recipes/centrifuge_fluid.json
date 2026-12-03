@@ -1,0 +1,705 @@
+[
+ {
+  "name": "centrifuge_fluid_advbatteryacid",
+  "inputs": [
+   {
+    "item": "oritech:dubios_container",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:advanced_battery",
+    "data": 0,
+    "count": 8
+   }
+  ],
+  "time": 200,
+  "fluidInput": {
+   "fluid": "sulfuric_acid",
+   "amount": 1000
+  }
+ },
+ {
+  "name": "centrifuge_fluid_batteryacid",
+  "inputs": [
+   {
+    "ore": "ingotSteel"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:basic_battery",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 100,
+  "fluidInput": {
+   "fluid": "sulfuric_acid",
+   "amount": 1000
+  }
+ },
+ {
+  "name": "centrifuge_fluid_biofuel",
+  "inputs": [
+   {
+    "ore": "fuelBio"
+   }
+  ],
+  "outputs": [],
+  "time": 20,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 250
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "biofuel",
+    "amount": 100
+   }
+  ]
+ },
+ {
+  "name": "centrifuge_fluid_biopolymer",
+  "inputs": [
+   {
+    "item": "oritech:packed_wheat",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:raw_biopolymer",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 100,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 250
+  }
+ },
+ {
+  "name": "centrifuge_fluid_biopolymer_bioblock",
+  "inputs": [
+   {
+    "ore": "blockFuelBio"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:raw_biopolymer",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 100,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 250
+  }
+ },
+ {
+  "name": "centrifuge_fluid_biopolymer_biomass",
+  "inputs": [
+   {
+    "item": "oritech:solid_biofuel",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:raw_biopolymer",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 100,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 250
+  }
+ },
+ {
+  "name": "centrifuge_fluid_clay",
+  "inputs": [
+   {
+    "ore": "dirt"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:clay",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 100,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 250
+  }
+ },
+ {
+  "name": "centrifuge_fluid_clump_copper",
+  "inputs": [
+   {
+    "ore": "clumpCopper"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:copper_gem",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 150,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 1000
+  }
+ },
+ {
+  "name": "centrifuge_fluid_clump_gold",
+  "inputs": [
+   {
+    "ore": "clumpGold"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:gold_gem",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 150,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 1000
+  }
+ },
+ {
+  "name": "centrifuge_fluid_clump_iron",
+  "inputs": [
+   {
+    "ore": "clumpIron"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:iron_gem",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 150,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 1000
+  }
+ },
+ {
+  "name": "centrifuge_fluid_clump_nickel",
+  "inputs": [
+   {
+    "ore": "clumpNickel"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:nickel_gem",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 150,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 1000
+  }
+ },
+ {
+  "name": "centrifuge_fluid_clump_platinum",
+  "inputs": [
+   {
+    "ore": "clumpPlatinum"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:platinum_gem",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 225,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 1000
+  }
+ },
+ {
+  "name": "centrifuge_fluid_clumpacid_copper",
+  "inputs": [
+   {
+    "ore": "clumpCopper"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:copper_gem",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 150,
+  "fluidInput": {
+   "fluid": "sulfuric_acid",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "mineral_slurry",
+    "amount": 250
+   }
+  ]
+ },
+ {
+  "name": "centrifuge_fluid_clumpacid_gold",
+  "inputs": [
+   {
+    "ore": "clumpGold"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:gold_gem",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 150,
+  "fluidInput": {
+   "fluid": "sulfuric_acid",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "mineral_slurry",
+    "amount": 250
+   }
+  ]
+ },
+ {
+  "name": "centrifuge_fluid_clumpacid_iron",
+  "inputs": [
+   {
+    "ore": "clumpIron"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:iron_gem",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 150,
+  "fluidInput": {
+   "fluid": "sulfuric_acid",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "mineral_slurry",
+    "amount": 250
+   }
+  ]
+ },
+ {
+  "name": "centrifuge_fluid_clumpacid_nickel",
+  "inputs": [
+   {
+    "ore": "clumpNickel"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:nickel_gem",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 150,
+  "fluidInput": {
+   "fluid": "sulfuric_acid",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "mineral_slurry",
+    "amount": 250
+   }
+  ]
+ },
+ {
+  "name": "centrifuge_fluid_clumpacid_platinum",
+  "inputs": [
+   {
+    "ore": "clumpPlatinum"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:platinum_gem",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 225,
+  "fluidInput": {
+   "fluid": "sulfuric_acid",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "mineral_slurry",
+    "amount": 250
+   }
+  ]
+ },
+ {
+  "name": "centrifuge_fluid_compat_clumpwet_crushed_uranium",
+  "inputs": [
+   {
+    "ore": "clumpUranium"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:uranium_dust",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 50,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 1000
+  }
+ },
+ {
+  "name": "centrifuge_fluid_compat_evilcraft_stainedsand",
+  "inputs": [
+   {
+    "ore": "sand"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:sand",
+    "data": 1,
+    "count": 1
+   }
+  ],
+  "time": 100,
+  "fluidInput": {
+   "fluid": "blood",
+   "amount": 10
+  }
+ },
+ {
+  "name": "centrifuge_fluid_compat_industrialforegoing_turbofuel",
+  "inputs": [
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 100,
+  "fluidInput": {
+   "fluid": "biofuel",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "turbofuel",
+    "amount": 1000
+   }
+  ]
+ },
+ {
+  "name": "centrifuge_fluid_compat_pneumaticcraft_fuel",
+  "inputs": [
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 100,
+  "fluidInput": {
+   "fluid": "oil",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "turbofuel",
+    "amount": 1000
+   }
+  ]
+ },
+ {
+  "name": "centrifuge_fluid_compat_pneumaticcraft_yeast",
+  "inputs": [
+   {
+    "ore": "listAllmushroom"
+   }
+  ],
+  "outputs": [],
+  "time": 100,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "yeast_culture",
+    "amount": 250
+   }
+  ]
+ },
+ {
+  "name": "centrifuge_fluid_fuel",
+  "inputs": [
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 100,
+  "fluidInput": {
+   "fluid": "diesel",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "turbofuel",
+    "amount": 1000
+   }
+  ]
+ },
+ {
+  "name": "centrifuge_fluid_naptharesin",
+  "inputs": [
+   {
+    "ore": "sand"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:polymer_resin",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 100,
+  "fluidInput": {
+   "fluid": "naphtha",
+   "amount": 100
+  }
+ },
+ {
+  "name": "centrifuge_fluid_plasticbio",
+  "inputs": [
+   {
+    "item": "oritech:polymer_resin",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:plastic_sheet",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 40,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 500
+  }
+ },
+ {
+  "name": "centrifuge_fluid_plasticbiobetter",
+  "inputs": [
+   {
+    "item": "oritech:polymer_resin",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:plastic_sheet",
+    "data": 0,
+    "count": 4
+   }
+  ],
+  "time": 40,
+  "fluidInput": {
+   "fluid": "mineral_slurry",
+   "amount": 250
+  }
+ },
+ {
+  "name": "centrifuge_fluid_plasticoil",
+  "inputs": [
+   {
+    "item": "oritech:raw_biopolymer",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:plastic_sheet",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 120,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 500
+  }
+ },
+ {
+  "name": "centrifuge_fluid_plasticoilbetter",
+  "inputs": [
+   {
+    "item": "oritech:raw_biopolymer",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:plastic_sheet",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 120,
+  "fluidInput": {
+   "fluid": "mineral_slurry",
+   "amount": 250
+  }
+ },
+ {
+  "name": "centrifuge_fluid_polymerresin",
+  "inputs": [
+   {
+    "ore": "sand"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:polymer_resin",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 100,
+  "fluidInput": {
+   "fluid": "biofuel",
+   "amount": 100
+  }
+ },
+ {
+  "name": "centrifuge_fluid_siliconwafers",
+  "inputs": [
+   {
+    "item": "oritech:carbon_fibre_strands",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:silicon_wafer",
+    "data": 0,
+    "count": 4
+   }
+  ],
+  "time": 200,
+  "fluidInput": {
+   "fluid": "silicon_wash",
+   "amount": 1000
+  }
+ },
+ {
+  "name": "centrifuge_fluid_siliconwash",
+  "inputs": [
+   {
+    "ore": "dustQuartz"
+   }
+  ],
+  "outputs": [],
+  "time": 100,
+  "fluidInput": {
+   "fluid": "naphtha",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "silicon_wash",
+    "amount": 1000
+   }
+  ]
+ },
+ {
+  "name": "centrifuge_fluid_siliconwashbad",
+  "inputs": [
+   {
+    "item": "minecraft:gravel",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 160,
+  "fluidInput": {
+   "fluid": "naphtha",
+   "amount": 1000
+  },
+  "fluidOutputs": [
+   {
+    "fluid": "silicon_wash",
+    "amount": 50
+   }
+  ]
+ },
+ {
+  "name": "centrifuge_fluid_unholyai",
+  "inputs": [
+   {
+    "item": "oritech:dubios_container",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:unholy_intelligence",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 800,
+  "fluidInput": {
+   "fluid": "strange_matter",
+   "amount": 1000
+  }
+ }
+]

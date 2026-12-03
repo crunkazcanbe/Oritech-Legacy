@@ -1,0 +1,25 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "orePlatinum"
+   },
+   {
+    "item": "oritech:raw_platinum",
+    "data": 0
+   }
+  ]
+ },
+ "result": {
+  "item": "oritech:raw_platinum_block",
+  "data": 0,
+  "count": 1
+ }
+}

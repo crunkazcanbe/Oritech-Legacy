@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " s ",
+  "pbp",
+  " s "
+ ],
+ "key": {
+  "b": {
+   "type": "forge:ore_dict",
+   "ore": "dustQuartz"
+  },
+  "p": {
+   "type": "forge:ore_dict",
+   "ore": "platePlastic"
+  },
+  "s": {
+   "item": "minecraft:dye",
+   "data": 15
+  }
+ },
+ "result": {
+  "item": "oritech:white_paint",
+  "data": 0,
+  "count": 4
+ }
+}

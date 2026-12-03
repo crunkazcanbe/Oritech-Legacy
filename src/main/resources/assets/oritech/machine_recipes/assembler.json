@@ -1,0 +1,753 @@
+[
+ {
+  "name": "assembler_battery",
+  "inputs": [
+   {
+    "ore": "platePlastic"
+   },
+   {
+    "ore": "ingotElectrum"
+   },
+   {
+    "ore": "ingotElectrum"
+   },
+   {
+    "ore": "ingotSteel"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:basic_battery",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 48
+ },
+ {
+  "name": "assembler_batterybetter",
+  "inputs": [
+   {
+    "ore": "platePlastic"
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   },
+   {
+    "ore": "ingotSteel"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:basic_battery",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_blazerod",
+  "inputs": [
+   {
+    "item": "minecraft:blaze_powder",
+    "data": 0
+   },
+   {
+    "item": "minecraft:blaze_powder",
+    "data": 0
+   },
+   {
+    "item": "minecraft:blaze_powder",
+    "data": 0
+   },
+   {
+    "item": "minecraft:blaze_powder",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:blaze_rod",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_book",
+  "inputs": [
+   {
+    "item": "minecraft:paper",
+    "data": 0
+   },
+   {
+    "item": "minecraft:paper",
+    "data": 0
+   },
+   {
+    "item": "minecraft:paper",
+    "data": 0
+   },
+   {
+    "ore": "leather"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:book",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_claybeads",
+  "inputs": [
+   {
+    "item": "minecraft:clay_ball",
+    "data": 0
+   },
+   {
+    "item": "minecraft:clay_ball",
+    "data": 0
+   },
+   {
+    "ore": "sand"
+   },
+   {
+    "item": "minecraft:redstone",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:clay_catalyst_beads",
+    "data": 0,
+    "count": 32
+   }
+  ],
+  "time": 120
+ },
+ {
+  "name": "assembler_enderlens",
+  "inputs": [
+   {
+    "item": "oritech:adamant_ingot",
+    "data": 0
+   },
+   {
+    "ore": "fiberCarbon"
+   },
+   {
+    "item": "oritech:enderic_compound",
+    "data": 0
+   },
+   {
+    "item": "oritech:enderic_compound",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:enderic_lens",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 144
+ },
+ {
+  "name": "assembler_fireball",
+  "inputs": [
+   {
+    "item": "minecraft:gunpowder",
+    "data": 0
+   },
+   {
+    "item": "minecraft:blaze_powder",
+    "data": 0
+   },
+   {
+    "any": [
+     {
+      "item": "minecraft:coal",
+      "data": 0
+     },
+     {
+      "item": "minecraft:coal",
+      "data": 1
+     }
+    ]
+   },
+   {
+    "any": [
+     {
+      "item": "minecraft:coal",
+      "data": 0
+     },
+     {
+      "item": "minecraft:coal",
+      "data": 1
+     }
+    ]
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:fire_charge",
+    "data": 0,
+    "count": 4
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_fluxgate",
+  "inputs": [
+   {
+    "item": "oritech:processing_unit",
+    "data": 0
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0
+   },
+   {
+    "ore": "ingotPlatinum"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:flux_gate",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 144
+ },
+ {
+  "name": "assembler_ionthruster",
+  "inputs": [
+   {
+    "item": "oritech:reinforced_carbon_sheet",
+    "data": 0
+   },
+   {
+    "item": "oritech:reinforced_carbon_sheet",
+    "data": 0
+   },
+   {
+    "item": "oritech:advanced_battery",
+    "data": 0
+   },
+   {
+    "item": "oritech:flux_gate",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:ion_thruster",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 240
+ },
+ {
+  "name": "assembler_magnet",
+  "inputs": [
+   {
+    "ore": "ingotSteel"
+   },
+   {
+    "ore": "ingotNickel"
+   },
+   {
+    "ore": "ingotNickel"
+   },
+   {
+    "ore": "ingotCopper"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:magnetic_coil",
+    "data": 0,
+    "count": 6
+   }
+  ],
+  "time": 48
+ },
+ {
+  "name": "assembler_motor",
+  "inputs": [
+   {
+    "ore": "ingotNickel"
+   },
+   {
+    "ore": "ingotSteel"
+   },
+   {
+    "item": "oritech:magnetic_coil",
+    "data": 0
+   },
+   {
+    "item": "oritech:magnetic_coil",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:motor",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 48
+ },
+ {
+  "name": "assembler_plating",
+  "inputs": [
+   {
+    "ore": "ingotSteel"
+   },
+   {
+    "ore": "ingotSteel"
+   },
+   {
+    "ore": "ingotCopper"
+   },
+   {
+    "ore": "platePlastic"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:machine_plating_block",
+    "data": 0,
+    "count": 8
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_platingcarbon",
+  "inputs": [
+   {
+    "ore": "ingotSteel"
+   },
+   {
+    "ore": "ingotSteel"
+   },
+   {
+    "item": "oritech:reinforced_carbon_sheet",
+    "data": 0
+   },
+   {
+    "ore": "platePlastic"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:carbon_plating_block",
+    "data": 0,
+    "count": 8
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_platingiron",
+  "inputs": [
+   {
+    "ore": "ingotSteel"
+   },
+   {
+    "ore": "ingotSteel"
+   },
+   {
+    "ore": "ingotIron"
+   },
+   {
+    "ore": "platePlastic"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:iron_plating_block",
+    "data": 0,
+    "count": 8
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_platingnickel",
+  "inputs": [
+   {
+    "ore": "ingotSteel"
+   },
+   {
+    "ore": "ingotSteel"
+   },
+   {
+    "ore": "ingotNickel"
+   },
+   {
+    "ore": "platePlastic"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:nickel_plating_block",
+    "data": 0,
+    "count": 8
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_plutoniumpelletbasic",
+  "inputs": [
+   {
+    "item": "oritech:plutonium_dust",
+    "data": 0
+   },
+   {
+    "item": "oritech:plutonium_dust",
+    "data": 0
+   },
+   {
+    "ore": "platePlastic"
+   },
+   {
+    "ore": "ingotNickel"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:plutonium_pellet",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_plutoniumpelletbetter",
+  "inputs": [
+   {
+    "item": "oritech:plutonium_dust",
+    "data": 0
+   },
+   {
+    "item": "oritech:plutonium_dust",
+    "data": 0
+   },
+   {
+    "ore": "platePlastic"
+   },
+   {
+    "item": "oritech:adamant_ingot",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:plutonium_pellet",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_plutoniumpelletult",
+  "inputs": [
+   {
+    "item": "oritech:plutonium_dust",
+    "data": 0
+   },
+   {
+    "item": "oritech:plutonium_dust",
+    "data": 0
+   },
+   {
+    "ore": "platePlastic"
+   },
+   {
+    "item": "oritech:duratium_ingot",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:plutonium_pellet",
+    "data": 0,
+    "count": 4
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_processingunit",
+  "inputs": [
+   {
+    "ore": "platePlastic"
+   },
+   {
+    "ore": "fiberCarbon"
+   },
+   {
+    "ore": "ingotElectrum"
+   },
+   {
+    "ore": "dustRedstone"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:processing_unit",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_reactorplatingalt",
+  "inputs": [
+   {
+    "any": [
+     {
+      "item": "oritech:machine_plating_block",
+      "data": 0
+     },
+     {
+      "item": "oritech:iron_plating_block",
+      "data": 0
+     },
+     {
+      "item": "oritech:carbon_plating_block",
+      "data": 0
+     },
+     {
+      "item": "oritech:nickel_plating_block",
+      "data": 0
+     }
+    ]
+   },
+   {
+    "any": [
+     {
+      "item": "oritech:machine_plating_block",
+      "data": 0
+     },
+     {
+      "item": "oritech:iron_plating_block",
+      "data": 0
+     },
+     {
+      "item": "oritech:carbon_plating_block",
+      "data": 0
+     },
+     {
+      "item": "oritech:nickel_plating_block",
+      "data": 0
+     }
+    ]
+   },
+   {
+    "ore": "ingotSteel"
+   },
+   {
+    "ore": "ingotNickel"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:reactor_wall",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_shroomlight",
+  "inputs": [
+   {
+    "ore": "logWood"
+   },
+   {
+    "item": "minecraft:glowstone",
+    "data": 0
+   },
+   {
+    "item": "minecraft:glowstone",
+    "data": 0
+   },
+   {
+    "item": "minecraft:glowstone",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:glowstone",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_solidbiofuel",
+  "inputs": [
+   {
+    "ore": "fuelBio"
+   },
+   {
+    "ore": "fuelBio"
+   },
+   {
+    "ore": "fuelBio"
+   },
+   {
+    "ore": "plankWood"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:solid_biofuel",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_superconductor",
+  "inputs": [
+   {
+    "item": "oritech:flux_gate",
+    "data": 0
+   },
+   {
+    "ore": "ingotElectrum"
+   },
+   {
+    "item": "oritech:dubios_container",
+    "data": 0
+   },
+   {
+    "item": "oritech:energite_ingot",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:superconductor",
+    "data": 0,
+    "count": 4
+   }
+  ],
+  "time": 192
+ },
+ {
+  "name": "assembler_uranpelletbasic",
+  "inputs": [
+   {
+    "item": "oritech:uranium_gem",
+    "data": 0
+   },
+   {
+    "item": "oritech:uranium_gem",
+    "data": 0
+   },
+   {
+    "ore": "platePlastic"
+   },
+   {
+    "ore": "ingotNickel"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:uranium_pellet",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_uranpelletbetter",
+  "inputs": [
+   {
+    "item": "oritech:uranium_gem",
+    "data": 0
+   },
+   {
+    "item": "oritech:uranium_gem",
+    "data": 0
+   },
+   {
+    "ore": "platePlastic"
+   },
+   {
+    "item": "oritech:adamant_ingot",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:uranium_pellet",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 96
+ },
+ {
+  "name": "assembler_uranpelletult",
+  "inputs": [
+   {
+    "item": "oritech:uranium_gem",
+    "data": 0
+   },
+   {
+    "item": "oritech:uranium_gem",
+    "data": 0
+   },
+   {
+    "ore": "platePlastic"
+   },
+   {
+    "item": "oritech:duratium_ingot",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:uranium_pellet",
+    "data": 0,
+    "count": 4
+   }
+  ],
+  "time": 96
+ }
+]

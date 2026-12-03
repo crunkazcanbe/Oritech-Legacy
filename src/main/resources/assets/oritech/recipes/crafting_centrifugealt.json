@@ -1,0 +1,35 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fff",
+  "mcm",
+  "sbs"
+ ],
+ "key": {
+  "b": {
+   "item": "oritech:motor",
+   "data": 0
+  },
+  "c": {
+   "item": "oritech:motor",
+   "data": 0
+  },
+  "f": {
+   "item": "minecraft:glass_bottle",
+   "data": 0
+  },
+  "m": {
+   "type": "forge:ore_dict",
+   "ore": "ingotCopper"
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "blockIron"
+  }
+ },
+ "result": {
+  "item": "oritech:centrifuge_block",
+  "data": 0,
+  "count": 1
+ }
+}

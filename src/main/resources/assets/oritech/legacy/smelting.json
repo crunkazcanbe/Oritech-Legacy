@@ -1,0 +1,302 @@
+[
+ {
+  "input": {
+   "item": "oritech:adamant_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:adamant_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:biosteel_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:biosteel_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:copper_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:copper_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:copper_gem",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:copper_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:small_copper_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:copper_nugget",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 0.5
+ },
+ {
+  "input": {
+   "item": "oritech:duratium_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:duratium_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:electrum_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:electrum_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:energite_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:energite_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:gold_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "minecraft:gold_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:gold_gem",
+   "data": 0
+  },
+  "output": {
+   "item": "minecraft:gold_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:small_gold_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "minecraft:gold_nugget",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 0.5
+ },
+ {
+  "input": {
+   "item": "oritech:iron_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "minecraft:iron_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:iron_gem",
+   "data": 0
+  },
+  "output": {
+   "item": "minecraft:iron_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:small_iron_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "minecraft:iron_nugget",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 0.5
+ },
+ {
+  "input": {
+   "item": "oritech:nickel_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:nickel_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:nickel_gem",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:nickel_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:raw_nickel",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:nickel_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:small_nickel_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:nickel_nugget",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 0.5
+ },
+ {
+  "input": {
+   "item": "oritech:polymer_resin",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:plastic_sheet",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 0.5
+ },
+ {
+  "input": {
+   "item": "oritech:platinum_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:platinum_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:platinum_gem",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:platinum_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:raw_platinum",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:platinum_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ },
+ {
+  "input": {
+   "item": "oritech:small_platinum_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:platinum_nugget",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 0.5
+ },
+ {
+  "input": {
+   "item": "oritech:raw_silicon",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:silicon",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 0.5
+ },
+ {
+  "input": {
+   "item": "oritech:steel_dust",
+   "data": 0
+  },
+  "output": {
+   "item": "oritech:steel_ingot",
+   "data": 0,
+   "count": 1
+  },
+  "xp": 1.0
+ }
+]

@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "c c",
+  "sis",
+  "bbb"
+ ],
+ "key": {
+  "b": {
+   "item": "oritech:carbon_fibre_strands",
+   "data": 0
+  },
+  "c": {
+   "item": "oritech:magnetic_coil",
+   "data": 0
+  },
+  "i": {
+   "item": "oritech:small_storage_block",
+   "data": 0
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "ingotElectrum"
+  }
+ },
+ "result": {
+  "item": "oritech:power_pole_block",
+  "data": 0,
+  "count": 1
+ }
+}

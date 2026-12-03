@@ -1,0 +1,49 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fsf",
+  "mcm",
+  "bbb"
+ ],
+ "key": {
+  "b": [
+   {
+    "item": "oritech:machine_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:iron_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:carbon_plating_block",
+    "data": 0
+   },
+   {
+    "item": "oritech:nickel_plating_block",
+    "data": 0
+   }
+  ],
+  "c": {
+   "item": "minecraft:chest",
+   "data": 0
+  },
+  "f": {
+   "item": "oritech:dubios_container",
+   "data": 0
+  },
+  "m": {
+   "item": "oritech:motor",
+   "data": 0
+  },
+  "s": {
+   "type": "forge:ore_dict",
+   "ore": "fiberCarbon"
+  }
+ },
+ "result": {
+  "item": "oritech:augment_application_block",
+  "data": 0,
+  "count": 1
+ }
+}

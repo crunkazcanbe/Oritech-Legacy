@@ -1,0 +1,24 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "bb ",
+  "bf ",
+  "   "
+ ],
+ "key": {
+  "b": {
+   "type": "forge:ore_dict",
+   "ore": "sand"
+  },
+  "f": {
+   "type": "minecraft:item_nbt",
+   "item": "forge:bucketfilled",
+   "nbt": "{FluidName:\"naphtha\",Amount:1000}"
+  }
+ },
+ "result": {
+  "item": "oritech:polymer_resin",
+  "data": 0,
+  "count": 1
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  " t ",
+  "rrr",
+  "oio"
+ ],
+ "key": {
+  "i": {
+   "item": "oritech:reactor_wall",
+   "data": 0
+  },
+  "o": {
+   "type": "forge:ore_dict",
+   "ore": "ingotIron"
+  },
+  "r": {
+   "type": "forge:ore_dict",
+   "ore": "ingotElectrum"
+  },
+  "t": {
+   "item": "oritech:energy_pipe",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:reactor_energy_port",
+  "data": 0,
+  "count": 1
+ }
+}

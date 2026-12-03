@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "   ",
+  "rcr",
+  "   "
+ ],
+ "key": {
+  "c": {
+   "item": "oritech:reactor_wall",
+   "data": 0
+  },
+  "r": {
+   "item": "oritech:processing_unit",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:reactor_controller",
+  "data": 0,
+  "count": 1
+ }
+}

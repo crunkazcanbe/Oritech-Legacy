@@ -1,0 +1,31 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "fff",
+  "fcf",
+  "sbs"
+ ],
+ "key": {
+  "b": {
+   "item": "oritech:exo_jetpack",
+   "data": 0
+  },
+  "c": {
+   "item": "minecraft:elytra",
+   "data": 0
+  },
+  "f": {
+   "item": "minecraft:gunpowder",
+   "data": 0
+  },
+  "s": {
+   "item": "oritech:processing_unit",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:jetpack_exo_elytra",
+  "data": 0,
+  "count": 1
+ }
+}

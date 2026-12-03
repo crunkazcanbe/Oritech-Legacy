@@ -1,0 +1,137 @@
+[
+ {
+  "name": "biogen_biomass",
+  "inputs": [
+   {
+    "ore": "fuelBio"
+   }
+  ],
+  "outputs": [],
+  "time": 500
+ },
+ {
+  "name": "biogen_biomassblock",
+  "inputs": [
+   {
+    "ore": "blockFuelBio"
+   }
+  ],
+  "outputs": [],
+  "time": 5400
+ },
+ {
+  "name": "biogen_packedwheat",
+  "inputs": [
+   {
+    "item": "oritech:packed_wheat",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 4000
+ },
+ {
+  "name": "biogen_polymer",
+  "inputs": [
+   {
+    "item": "oritech:raw_biopolymer",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 6000
+ },
+ {
+  "name": "biogen_rawbio",
+  "inputs": [
+   {
+    "any": [
+     {
+      "item": "oritech:banana",
+      "data": 0
+     },
+     {
+      "item": "minecraft:wheat",
+      "data": 0
+     },
+     {
+      "item": "minecraft:tallgrass",
+      "data": 1
+     },
+     {
+      "item": "minecraft:double_plant",
+      "data": 2
+     },
+     {
+      "item": "minecraft:vine",
+      "data": 0
+     },
+     {
+      "item": "minecraft:waterlily",
+      "data": 0
+     },
+     {
+      "item": "minecraft:brown_mushroom",
+      "data": 0
+     },
+     {
+      "item": "minecraft:red_mushroom",
+      "data": 0
+     },
+     {
+      "item": "minecraft:nether_wart",
+      "data": 0
+     },
+     {
+      "item": "minecraft:glowstone",
+      "data": 0
+     },
+     {
+      "item": "minecraft:tallgrass",
+      "data": 2
+     },
+     {
+      "item": "minecraft:double_plant",
+      "data": 3
+     },
+     {
+      "item": "minecraft:brown_mushroom_block",
+      "data": 0
+     },
+     {
+      "item": "minecraft:red_mushroom_block",
+      "data": 0
+     },
+     {
+      "item": "minecraft:nether_wart_block",
+      "data": 0
+     }
+    ]
+   }
+  ],
+  "outputs": [],
+  "time": 300
+ },
+ {
+  "name": "biogen_solidbiomass",
+  "inputs": [
+   {
+    "item": "oritech:solid_biofuel",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 3200
+ },
+ {
+  "name": "biogen_vex",
+  "inputs": [
+   {
+    "item": "oritech:unholy_intelligence",
+    "data": 0
+   }
+  ],
+  "outputs": [],
+  "time": 60000
+ }
+]

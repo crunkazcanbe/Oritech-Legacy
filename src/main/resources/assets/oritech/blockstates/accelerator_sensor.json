@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=east": {
+   "model": "oritech:accelerator_sensor",
+   "y": 90
+  },
+  "facing=north": {
+   "model": "oritech:accelerator_sensor"
+  },
+  "facing=south": {
+   "model": "oritech:accelerator_sensor",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "oritech:accelerator_sensor",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "addon_used=true": {
+   "model": "oritech:capacitor_addon_extender"
+  },
+  "addon_used=false": {
+   "model": "oritech:capacitor_addon_extender"
+  }
+ }
+}

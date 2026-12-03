@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "oritech:carbon_plating_slab"
+  },
+  "type=double": {
+   "model": "oritech:carbon_plating_block"
+  },
+  "type=top": {
+   "model": "oritech:carbon_plating_slab_top"
+  }
+ }
+}

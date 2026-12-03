@@ -1,0 +1,160 @@
+[
+ {
+  "name": "centrifuge_carbon",
+  "inputs": [
+   {
+    "ore": "dustCoal"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:carbon_fibre_strands",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 50
+ },
+ {
+  "name": "centrifuge_clump_copper",
+  "inputs": [
+   {
+    "ore": "clumpCopper"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:copper_gem",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "oritech:small_gold_dust",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 100
+ },
+ {
+  "name": "centrifuge_clump_gold",
+  "inputs": [
+   {
+    "ore": "clumpGold"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:gold_gem",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "oritech:small_copper_dust",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 100
+ },
+ {
+  "name": "centrifuge_clump_iron",
+  "inputs": [
+   {
+    "ore": "clumpIron"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:iron_gem",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "oritech:small_nickel_dust",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 100
+ },
+ {
+  "name": "centrifuge_clump_nickel",
+  "inputs": [
+   {
+    "ore": "clumpNickel"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:nickel_gem",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "oritech:small_platinum_dust",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 100
+ },
+ {
+  "name": "centrifuge_clump_platinum",
+  "inputs": [
+   {
+    "ore": "clumpPlatinum"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:platinum_gem",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "oritech:fluxite",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 150
+ },
+ {
+  "name": "centrifuge_compat_clump_crushed_uranium",
+  "inputs": [
+   {
+    "ore": "clumpUranium"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:uranium_dust",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "oritech:small_plutonium_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 50
+ },
+ {
+  "name": "centrifuge_redstoneuran",
+  "inputs": [
+   {
+    "ore": "dustRedstone"
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:small_uranium_dust",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 100
+ }
+]

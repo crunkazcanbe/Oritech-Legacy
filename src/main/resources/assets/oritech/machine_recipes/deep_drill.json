@@ -1,0 +1,189 @@
+[
+ {
+  "name": "deepdrill_coal",
+  "inputs": [
+   {
+    "item": "oritech:resource_node_coal",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:coal",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 1
+ },
+ {
+  "name": "deepdrill_copper",
+  "inputs": [
+   {
+    "item": "oritech:resource_node_copper",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:copper_ore",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 1
+ },
+ {
+  "name": "deepdrill_diamond",
+  "inputs": [
+   {
+    "item": "oritech:resource_node_diamond",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:diamond",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 1
+ },
+ {
+  "name": "deepdrill_emerald",
+  "inputs": [
+   {
+    "item": "oritech:resource_node_emerald",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:emerald",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 1
+ },
+ {
+  "name": "deepdrill_gold",
+  "inputs": [
+   {
+    "item": "oritech:resource_node_gold",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:gold_ore",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 1
+ },
+ {
+  "name": "deepdrill_iron",
+  "inputs": [
+   {
+    "item": "oritech:resource_node_iron",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:iron_ore",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 1
+ },
+ {
+  "name": "deepdrill_lapis",
+  "inputs": [
+   {
+    "item": "oritech:resource_node_lapis",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:dye",
+    "data": 4,
+    "count": 1
+   }
+  ],
+  "time": 1
+ },
+ {
+  "name": "deepdrill_nickel",
+  "inputs": [
+   {
+    "item": "oritech:resource_node_nickel",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:raw_nickel",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 1
+ },
+ {
+  "name": "deepdrill_platinum",
+  "inputs": [
+   {
+    "item": "oritech:resource_node_platinum",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:raw_platinum",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 1
+ },
+ {
+  "name": "deepdrill_redstone",
+  "inputs": [
+   {
+    "item": "oritech:resource_node_redstone",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "minecraft:redstone",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 1
+ },
+ {
+  "name": "deepdrill_uranium",
+  "inputs": [
+   {
+    "item": "oritech:resource_node_uranium",
+    "data": 0
+   }
+  ],
+  "outputs": [
+   {
+    "item": "oritech:raw_uranium",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 1
+ }
+]

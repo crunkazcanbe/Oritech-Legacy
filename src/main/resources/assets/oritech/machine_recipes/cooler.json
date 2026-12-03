@@ -1,0 +1,66 @@
+[
+ {
+  "name": "cooler_compat_pneumaticcraft_plastic",
+  "inputs": [],
+  "outputs": [
+   {
+    "item": "oritech:plastic_sheet",
+    "data": 0,
+    "count": 1
+   }
+  ],
+  "time": 200,
+  "fluidInput": {
+   "fluid": "plastic",
+   "amount": 1000
+  }
+ },
+ {
+  "name": "cooler_ice",
+  "inputs": [],
+  "outputs": [
+   {
+    "item": "minecraft:ice",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 200,
+  "fluidInput": {
+   "fluid": "water",
+   "amount": 1000
+  }
+ },
+ {
+  "name": "cooler_obsidian",
+  "inputs": [],
+  "outputs": [
+   {
+    "item": "minecraft:obsidian",
+    "data": 0,
+    "count": 2
+   }
+  ],
+  "time": 200,
+  "fluidInput": {
+   "fluid": "lava",
+   "amount": 1000
+  }
+ },
+ {
+  "name": "cooler_snow",
+  "inputs": [],
+  "outputs": [
+   {
+    "item": "minecraft:snow",
+    "data": 0,
+    "count": 3
+   }
+  ],
+  "time": 200,
+  "fluidInput": {
+   "fluid": "steam",
+   "amount": 1000
+  }
+ }
+]

@@ -1,0 +1,46 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "oritech:small_iron_dust",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_iron_dust",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_iron_dust",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_iron_dust",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_iron_dust",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_iron_dust",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_iron_dust",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_iron_dust",
+   "data": 0
+  },
+  {
+   "item": "oritech:small_iron_dust",
+   "data": 0
+  }
+ ],
+ "result": {
+  "item": "oritech:iron_dust",
+  "data": 0,
+  "count": 1
+ }
+}

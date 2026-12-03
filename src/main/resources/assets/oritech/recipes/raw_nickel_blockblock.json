@@ -1,0 +1,25 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "oreNickel"
+   },
+   {
+    "item": "oritech:raw_nickel",
+    "data": 0
+   }
+  ]
+ },
+ "result": {
+  "item": "oritech:raw_nickel_block",
+  "data": 0,
+  "count": 1
+ }
+}

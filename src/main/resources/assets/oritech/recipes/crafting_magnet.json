@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "iii",
+  "ccc",
+  "iii"
+ ],
+ "key": {
+  "c": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  },
+  "i": {
+   "type": "forge:ore_dict",
+   "ore": "ingotNickel"
+  }
+ },
+ "result": {
+  "item": "oritech:magnetic_coil",
+  "data": 0,
+  "count": 4
+ }
+}
