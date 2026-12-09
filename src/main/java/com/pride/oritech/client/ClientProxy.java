@@ -67,6 +67,7 @@ public class ClientProxy extends CommonProxy {
                 new com.pride.oritech.armor.ArmorRenderer("exo_armor_jetpack", "exo_armor"));
         MinecraftForge.EVENT_BUS.register(this);
         MinecraftForge.EVENT_BUS.register(new ToolRenderers());
+        MinecraftForge.EVENT_BUS.register(new com.pride.oritech.zipline.ZiplineClient());
         ClientRegistry.bindTileEntitySpecialRenderer(TileMachine.class, MachineRenderer.INSTANCE);
         ClientRegistry.bindTileEntitySpecialRenderer(com.pride.oritech.tile.TileTank.class, new TankRenderer());
         ClientRegistry.bindTileEntitySpecialRenderer(com.pride.oritech.tile.TileAccelerator.class, new AccelRenderer.Controller());
@@ -100,5 +101,36 @@ public class ClientProxy extends CommonProxy {
             if (b instanceof com.pride.oritech.block.BlockAddon && ((com.pride.oritech.block.BlockAddon) b).addon.extender)
                 ModelLoader.setCustomStateMapper(b, new net.minecraft.client.renderer.block.statemap.StateMap.Builder()
                         .ignore(com.pride.oritech.block.BlockAddon.FACE, com.pride.oritech.block.BlockAddon.FACING).build());
+            else if (b.getRegistryName().getResourcePath().equals("machine_inventory_proxy_addon"))
+                ModelLoader.setCustomStateMapper(b, new net.minecraft.client.renderer.block.statemap.StateMap.Builder().ignore(com.pride.oritech.block.BlockAddon.USED).build());
+            else if (b instanceof com.pride.oritech.block.BlockPipe.Duct) {
+                final ModelResourceLocation duct = new ModelResourceLocation(b.getRegistryName(), "normal");
+                ModelLoader.setCustomStateMapper(b, new net.minecraft.client.renderer.block.statemap.StateMapperBase() {
+                    @Override protected ModelResourceLocation getModelResourceLocation(net.minecraft.block.state.IBlockState s) { return duct; }
+                });
+            }
+    }
+
+    @Override
+    public boolean zipline(net.minecraft.entity.player.EntityPlayer p) {
+        return p == net.minecraft.client.Minecraft.getMinecraft().player && com.pride.oritech.zipline.ZiplineClient.tryStart((net.minecraft.client.entity.EntityPlayerSP) p);
+    }
+
+    /** dwarf / giant augments: draw the local player scaled (the hitbox is scaled in Augments.movementTick) */
+    @SubscribeEvent
+    public void renderPlayerPre(net.minecraftforge.client.event.RenderPlayerEvent.Pre e) {
+        float sc = e.getEntityPlayer() == net.minecraft.client.Minecraft.getMinecraft().player
+                ? com.pride.oritech.augment.Augments.scale(com.pride.oritech.augment.AugmentMessage.clientEnabled()) : 1f;
+        scaled = sc != 1f;
+        if (!scaled) return;
+        net.minecraft.client.renderer.GlStateManager.pushMatrix();
+        net.minecraft.client.renderer.GlStateManager.translate(e.getX(), e.getY(), e.getZ());
+        net.minecraft.client.renderer.GlStateManager.scale(sc, sc, sc);
+        net.minecraft.client.renderer.GlStateManager.translate(-e.getX(), -e.getY(), -e.getZ());
+    }
+    boolean scaled;
+    @SubscribeEvent
+    public void renderPlayerPost(net.minecraftforge.client.event.RenderPlayerEvent.Post e) {
+        if (scaled) { net.minecraft.client.renderer.GlStateManager.popMatrix(); scaled = false; }
     }
 }

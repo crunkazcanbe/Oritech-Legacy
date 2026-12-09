@@ -80,6 +80,11 @@ public class LaserLogic {
         else if (crop && st.getBlock() instanceof net.minecraft.block.BlockCrops && !((net.minecraft.block.BlockCrops) st.getBlock()).isMaxAge(st)) ok = false;
         else if (store != null) ok = transfer(store, te);
         else if (passThrough(st)) ok = false;
+        else if (st.getBlock() instanceof BlockCore || te instanceof TileMachine) {
+            // a machine core / laser machine that is not assembled yet (or not powered by lasers): wait, never mine it
+            // (showcase bug 12-05: lasers ate the deep drill's cores before it was assembled)
+            return;
+        }
         else {
             progress += perTick();
             if (progress >= needed) finishBreak(st);

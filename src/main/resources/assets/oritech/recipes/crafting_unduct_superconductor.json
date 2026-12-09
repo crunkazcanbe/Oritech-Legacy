@@ -1,0 +1,14 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "oritech:superconductor_duct_block",
+   "data": 0
+  }
+ ],
+ "result": {
+  "item": "oritech:superconductor",
+  "data": 0,
+  "count": 1
+ }
+}

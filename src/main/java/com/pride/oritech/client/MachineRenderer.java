@@ -20,6 +20,9 @@ import java.util.Map;
 
 /** GeckoLib renderer for every Oritech machine, using Oritech's own geo/animation/texture files. */
 public class MachineRenderer extends GeoBlockRenderer<TileMachine> {
+    /** pole cables, laser beams and frame gantries reach outside their own chunk: draw them even when that chunk is off screen */
+    @Override public boolean isGlobalRenderer(TileMachine te) { return te.pole != null || te.laser != null || te.frame != null; }
+
     public static final MachineRenderer INSTANCE = new MachineRenderer();
 
     public static class Model extends AnimatedGeoModel<TileMachine> {

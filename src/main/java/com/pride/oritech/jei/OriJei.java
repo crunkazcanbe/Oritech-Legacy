@@ -48,6 +48,7 @@ public class OriJei implements IModPlugin {
 
     @Override
     public void register(IModRegistry r) {
+        r.addAdvancedGuiHandlers(new OriJeiAreas());
         for (Object[] o : SHOWN) {
             MachineDef d = (MachineDef) o[0];
             String type = (String) o[1];

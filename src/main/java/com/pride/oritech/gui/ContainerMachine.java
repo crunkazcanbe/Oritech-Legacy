@@ -79,7 +79,11 @@ public class ContainerMachine extends ContainerBase {
     /** enchanter selection arrives through the vanilla CPacketEnchantItem (id = enchantment registry id) */
     @Override
     public boolean enchantItem(EntityPlayer p, int id) {
-        if (tile.augment != null) { tile.augment.operate(p, id / 4, id % 4); return true; }
+        if (tile.augment != null) {
+            if (id < 0) p.sendMessage(new net.minecraft.util.text.TextComponentTranslation("text.oritech.loaded_augments", tile.augment.load(p)));
+            else tile.augment.operate(p, id / 4, id % 4);
+            return true;
+        }
         if (tile.arcane == null || tile.def != com.pride.oritech.MachineDef.ENCHANTER) return false;
         tile.arcane.select(id);
         return true;

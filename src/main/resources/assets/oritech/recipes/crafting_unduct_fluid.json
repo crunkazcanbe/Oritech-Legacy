@@ -1,0 +1,14 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "oritech:fluid_pipe_duct_block",
+   "data": 0
+  }
+ ],
+ "result": {
+  "item": "oritech:fluid_pipe",
+  "data": 0,
+  "count": 1
+ }
+}

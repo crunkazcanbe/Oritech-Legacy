@@ -64,7 +64,7 @@ public class Oritech {
     /** Oritech machine addons this port implements (others need machines that are not ported yet) */
     public static final String[] ADDONS = {"machine_speed_addon", "machine_efficiency_addon", "machine_ultimate_addon", "machine_processing_addon",
             "machine_capacitor_addon", "machine_acceptor_addon", "machine_fluid_addon", "machine_extender", "capacitor_addon_extender", "steam_boiler_addon",
-            "quarry_addon", "machine_yield_addon", "machine_silk_touch_addon", "machine_hunter_addon", "crop_filter_addon", "machine_combi_addon"};
+            "quarry_addon", "machine_yield_addon", "machine_silk_touch_addon", "machine_hunter_addon", "crop_filter_addon", "machine_combi_addon", "machine_redstone_addon", "machine_inventory_proxy_addon"};
 
     public static final CreativeTabs TAB = new CreativeTabs("oritech") {
         @Override public ItemStack getTabIconItem() { return new ItemStack(Item.getByNameOrId(MODID + ":pulverizer_block")); }
@@ -128,7 +128,7 @@ public class Oritech {
         OriFluids.init();
         OriFluids.registerBlocks();
         for (MachineDef d : MachineDef.ALL.values()) MACHINES.put(d.name, block(d.name, new BlockMachine(d)));
-        for (String a : ADDONS) block(a, new com.pride.oritech.block.BlockAddon(a));
+        for (String a : ADDONS) block(a, a.equals("machine_redstone_addon") ? new com.pride.oritech.block.BlockAddon.Control(a) : new com.pride.oritech.block.BlockAddon(a));
         block("small_tank_block", new com.pride.oritech.block.BlockTank());
         block("metal_beam_block", new com.pride.oritech.block.BlockBeam());
         block("pump_trunk_block", new com.pride.oritech.block.BlockTrunk());
@@ -136,7 +136,7 @@ public class Oritech {
         block("small_storage_block", new BlockStorage());
         // frame machines
         block("machine_frame_block", new com.pride.oritech.block.BlockFrame());
-        for (String h : new String[]{"block_destroyer_head", "block_placer_head", "block_fertilizer_head", "frame_gantry_arm", "quarry_beam_ring"})
+        for (String h : new String[]{"block_destroyer_head", "block_placer_head", "block_fertilizer_head", "frame_gantry_arm", "quarry_beam_ring", "black_hole_inner", "black_hole_middle", "black_hole_outer"})
             block(h, new com.pride.oritech.block.BlockFrame.ModelOnly()).setCreativeTab(null);
         // arcane
         block("spawner_cage_block", new com.pride.oritech.block.BlockFrame(true)).setHardness(2f);
@@ -200,12 +200,23 @@ public class Oritech {
             @Override public net.minecraft.tileentity.TileEntity createTileEntity(net.minecraft.world.World w, IBlockState s) { return new com.pride.oritech.tile.TileBlackHole(); }
             @Override public boolean isOpaqueCube(IBlockState s) { return false; }
             @Override public boolean isFullCube(IBlockState s) { return false; }
+            @Override public net.minecraft.util.EnumBlockRenderType getRenderType(IBlockState s) { return net.minecraft.util.EnumBlockRenderType.ENTITYBLOCK_ANIMATED; }
             @Override public net.minecraft.util.math.AxisAlignedBB getBoundingBox(IBlockState s, net.minecraft.world.IBlockAccess w, net.minecraft.util.math.BlockPos p) { return box; }
         }.setBlockUnbreakable().setResistance(6_000_000f).setLightLevel(12 / 15f));
         block("item_pipe", new BlockPipe(BlockPipe.Kind.ITEM));
         block("fluid_pipe", new BlockPipe(BlockPipe.Kind.FLUID));
         block("energy_pipe", new BlockPipe(BlockPipe.Kind.ENERGY));
         block("superconductor", new BlockPipe(BlockPipe.Kind.ENERGY));
+        block("item_pipe_duct_block", new BlockPipe.Duct(BlockPipe.Kind.ITEM));
+        block("fluid_pipe_duct_block", new BlockPipe.Duct(BlockPipe.Kind.FLUID));
+        block("energy_pipe_duct_block", new BlockPipe.Duct(BlockPipe.Kind.ENERGY));
+        block("superconductor_duct_block", new BlockPipe.Duct(BlockPipe.Kind.ENERGY));
+        block("ceiling_light", new com.pride.oritech.block.BlockMisc.Light());
+        block("ceiling_light_hanging", new com.pride.oritech.block.BlockMisc.Light());
+        block("low_yield_nuke", new com.pride.oritech.block.BlockMisc.Nuke(true));
+        block("nuke", new com.pride.oritech.block.BlockMisc.Nuke(false));
+        block("creative_storage_block", new com.pride.oritech.block.BlockMisc.CreativeStorage());
+        block("creative_tank_block", new com.pride.oritech.block.BlockMisc.CreativeTank());
         block("industrial_glass_block", new net.minecraft.block.BlockGlass(Material.GLASS, false) {
             @Override public int quantityDropped(Random r) { return 1; }
             @Override protected boolean canSilkHarvest() { return true; }
@@ -228,6 +239,9 @@ public class Oritech {
         GameRegistry.registerTileEntity(com.pride.oritech.tile.TileReactorPort.Redstone.class, new ResourceLocation(MODID, "reactor_redstone_port"));
         GameRegistry.registerTileEntity(com.pride.oritech.tile.TileSpawner.class, new ResourceLocation(MODID, "spawner_controller"));
         GameRegistry.registerTileEntity(com.pride.oritech.tile.TileBlackHole.class, new ResourceLocation(MODID, "black_hole"));
+        GameRegistry.registerTileEntity(com.pride.oritech.tile.TileAddon.Control.class, new ResourceLocation(MODID, "redstone_addon"));
+        GameRegistry.registerTileEntity(com.pride.oritech.block.BlockMisc.CreativeStorageTile.class, new ResourceLocation(MODID, "creative_storage"));
+        GameRegistry.registerTileEntity(com.pride.oritech.block.BlockMisc.CreativeTankTile.class, new ResourceLocation(MODID, "creative_tank"));
     }
 
     @SubscribeEvent
@@ -326,6 +340,8 @@ public class Oritech {
         NET.registerMessage(AccelMessage.Handler.class, AccelMessage.class, 1, net.minecraftforge.fml.relauncher.Side.CLIENT);
         NET.registerMessage(com.pride.oritech.augment.AugmentMessage.Handler.class, com.pride.oritech.augment.AugmentMessage.class, 3, net.minecraftforge.fml.relauncher.Side.CLIENT);
         NET.registerMessage(com.pride.oritech.tools.LaserUseMessage.Handler.class, com.pride.oritech.tools.LaserUseMessage.class, 2, net.minecraftforge.fml.relauncher.Side.SERVER);
+        NET.registerMessage(com.pride.oritech.zipline.ZiplineMessage.Handler.class, com.pride.oritech.zipline.ZiplineMessage.class, 4, net.minecraftforge.fml.relauncher.Side.SERVER);
+        NET.registerMessage(com.pride.oritech.gui.ButtonMessage.Handler.class, com.pride.oritech.gui.ButtonMessage.class, 5, net.minecraftforge.fml.relauncher.Side.SERVER);
         PROXY.preInit();
     }
 

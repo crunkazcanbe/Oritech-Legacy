@@ -129,6 +129,6 @@ public class WorldGen implements IWorldGenerator {
         if (ore == null || veins <= 0) return;
         WorldGenMinable gen = new WorldGenMinable(ore.getDefaultState(), size, BlockMatcher.forBlock(in));
         for (int i = 0; i < veins; i++)
-            gen.generate(w, r, new BlockPos(cx * 16 + 8 + r.nextInt(16), minY + r.nextInt(maxY - minY), cz * 16 + 8 + r.nextInt(16)));
+            gen.generate(w, r, new BlockPos(cx * 16 + r.nextInt(16), minY + r.nextInt(maxY - minY), cz * 16 + r.nextInt(16))); // WorldGenMinable adds +8 itself
     }
 }

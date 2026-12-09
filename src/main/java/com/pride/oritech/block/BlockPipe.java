@@ -59,10 +59,26 @@ public class BlockPipe extends Block implements ITileEntityProvider {
     @Override public boolean isFullCube(IBlockState s) { return false; }
     @Override public BlockRenderLayer getBlockLayer() { return BlockRenderLayer.CUTOUT; }
 
+    /** pipes and their ducts form one network (Oritech GenericPipeDuctBlock); superconductors never join energy pipes */
+    public static String net(Block b) { return b.getRegistryName().getResourcePath().replace("_duct_block", ""); }
+    public boolean sameNet(Block b) { return b == this || b instanceof BlockPipe && net(b).equals(net(this)); }
+
+    /** Oritech pipe ducts: full solid blocks that carry the same network */
+    public static class Duct extends BlockPipe {
+        public Duct(Kind k) { super(k); setHardness(1.5f); }
+        @Override public boolean isOpaqueCube(IBlockState s) { return true; }
+        @Override public boolean isFullCube(IBlockState s) { return true; }
+        @Override public BlockRenderLayer getBlockLayer() { return BlockRenderLayer.SOLID; }
+        @Override public AxisAlignedBB getBoundingBox(IBlockState s, IBlockAccess w, BlockPos p) { return FULL_BLOCK_AABB; }
+        @Override public void addCollisionBoxToList(IBlockState s, World w, BlockPos p, AxisAlignedBB box, List<AxisAlignedBB> out, @Nullable Entity e, boolean actual) {
+            addCollisionBoxToList(p, box, out, FULL_BLOCK_AABB);
+        }
+    }
+
     public int side(IBlockAccess w, BlockPos p, EnumFacing f) {
         BlockPos n = p.offset(f);
         IBlockState o = w.getBlockState(n);
-        if (o.getBlock() == this) return 1;
+        if (sameNet(o.getBlock())) return 1;
         if (o.getBlock() instanceof BlockPipe) return 0;
         TileEntity t = w.getTileEntity(n);
         if (t == null || !TilePipe.has(t, kind, f.getOpposite())) return 0;

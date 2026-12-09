@@ -19,5 +19,14 @@ public class ContainerSimple extends ContainerBase {
     }
 
     @Override void read() {}
+
+    /** reactor warning threshold from the ReactorScreen slider (vanilla enchant packet, id = heat) */
+    @Override
+    public boolean enchantItem(net.minecraft.entity.player.EntityPlayer p, int id) {
+        if (!(tile instanceof com.pride.oritech.tile.TileReactor)) return false;
+        ((com.pride.oritech.tile.TileReactor) tile).warning = Math.max(0, Math.min(3000, id));
+        tile.markDirty();
+        return true;
+    }
     @Override public boolean canInteractWith(EntityPlayer p) { return !tile.isInvalid() && p.getDistanceSq(tile.getPos()) < 64; }
 }

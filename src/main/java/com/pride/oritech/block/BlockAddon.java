@@ -36,7 +36,7 @@ public class BlockAddon extends Block implements ITileEntityProvider {
         @Override public String getName() { return name().toLowerCase(); }
     }
 
-    public enum Special { NONE, FLUID, BOILER, QUARRY, YIELD, SILK, HUNTER, CROP, COMBI }
+    public enum Special { NONE, FLUID, BOILER, QUARRY, YIELD, SILK, HUNTER, CROP, COMBI, REDSTONE, PROXY }
 
     public static class Def {
         public float speed = 1, efficiency = 1;
@@ -66,6 +66,8 @@ public class BlockAddon extends Block implements ITileEntityProvider {
             case "machine_silk_touch_addon": d.special = Special.SILK; return d;
             case "machine_hunter_addon": d.special = Special.HUNTER; return d;
             case "crop_filter_addon": d.special = Special.CROP; return d;
+            case "machine_redstone_addon": d.special = Special.REDSTONE; return d;
+            case "machine_inventory_proxy_addon": d.special = Special.PROXY; return d;
             case "machine_combi_addon": d.special = Special.COMBI; return d; // stats come from the shrinker (item / tile NBT "combi")
             default: return d;
         }
@@ -157,7 +159,55 @@ public class BlockAddon extends Block implements ITileEntityProvider {
         super.breakBlock(w, p, s);
     }
 
-    @Override public TileEntity createNewTileEntity(World w, int meta) { return new TileAddon(); }
+    @Override public TileEntity createNewTileEntity(World w, int meta) { return addon.special == Special.REDSTONE ? new TileAddon.Control() : new TileAddon(); }
+
+    /** Oritech RedstoneAddon (Control Unit): right-click cycles the mode, sneak + right-click the watched slot.
+     *  Inventory Proxy Addon: right-click cycles the slot it exposes to pipes / hoppers. */
+    @Override
+    public boolean onBlockActivated(World w, BlockPos p, IBlockState s, net.minecraft.entity.player.EntityPlayer pl, net.minecraft.util.EnumHand hand, EnumFacing side, float hx, float hy, float hz) {
+        if (addon.special != Special.REDSTONE && addon.special != Special.PROXY) return false;
+        if (pl.getHeldItem(hand).getItem() == com.pride.oritech.Oritech.WRENCH) return false;
+        TileEntity t = w.getTileEntity(p);
+        if (w.isRemote || !(t instanceof TileAddon)) return true;
+        TileAddon a = (TileAddon) t;
+        TileMachine m = a.machine();
+        int slots = m == null ? 1 : Math.max(1, m.inv.size());
+        if (addon.special == Special.PROXY || pl.isSneaking()) {
+            a.slot = (a.slot + 1) % slots;
+            pl.sendStatusMessage(new net.minecraft.util.text.TextComponentString(net.minecraft.util.text.translation.I18n.translateToLocal("title.oritech.inventory_proxy") + ": slot " + (a.slot + 1) + " / " + slots), true);
+        } else {
+            a.mode = (a.mode + 1) % TileAddon.MODES.length;
+            pl.sendStatusMessage(new net.minecraft.util.text.TextComponentTranslation("title.oritech.redstone_" + TileAddon.MODES[a.mode]), true);
+            if (m != null) m.redstoneOff = false;
+        }
+        a.markDirty();
+        w.notifyBlockUpdate(p, s, s, 3);
+        return true;
+    }
+
+    @Override
+    public void neighborChanged(IBlockState s, World w, BlockPos p, Block b, BlockPos from) {
+        if (addon.special != Special.REDSTONE || w.isRemote) return;
+        TileEntity t = w.getTileEntity(p);
+        if (t instanceof TileAddon.Control) ((TileAddon.Control) t).powered(w.isBlockPowered(p));
+    }
+
+    @Override public boolean hasComparatorInputOverride(IBlockState s) { return addon.special == Special.REDSTONE; }
+    @Override public int getComparatorInputOverride(IBlockState s, World w, BlockPos p) {
+        TileEntity t = w.getTileEntity(p);
+        return t instanceof TileAddon.Control ? ((TileAddon.Control) t).output : 0;
+    }
+
+    /** the Control Unit's blockstate also has "powered" (Oritech's lit lamp) */
+    public static class Control extends BlockAddon {
+        public static final PropertyBool POWERED = PropertyBool.create("powered");
+        public Control(String name) { super(name); }
+        @Override protected BlockStateContainer createBlockState() { return new BlockStateContainer(this, USED, FACING, FACE, POWERED); }
+        @Override public IBlockState getActualState(IBlockState s, IBlockAccess w, BlockPos p) {
+            TileEntity t = w.getTileEntity(p);
+            return super.getActualState(s, w, p).withProperty(POWERED, t instanceof TileAddon.Control && ((TileAddon.Control) t).isPowered);
+        }
+    }
 
     /** the combi addon keeps its shrunk stats when broken */
     @Override
@@ -199,6 +249,8 @@ public class BlockAddon extends Block implements ITileEntityProvider {
         if (addon.special == Special.BOILER) tip.add(TextFormatting.GRAY + "Generators: make steam from water instead of RF");
         String laser = addon.special == Special.QUARRY ? "quarry" : addon.special == Special.YIELD ? "yield" : addon.special == Special.SILK ? "silk_touch"
                 : addon.special == Special.HUNTER ? "hunter" : addon.special == Special.CROP ? "crop" : null;
+        if (addon.special == Special.REDSTONE) { tip.add(TextFormatting.GRAY + net.minecraft.client.resources.I18n.format("tooltip.oritech.addon_redstone_desc")); tip.add(TextFormatting.DARK_GRAY + "Right-click: mode, sneak + right-click: slot"); }
+        if (addon.special == Special.PROXY) { tip.add(TextFormatting.GRAY + net.minecraft.client.resources.I18n.format("tooltip.oritech.addon_proxy_desc")); tip.add(TextFormatting.DARK_GRAY + "Right-click: slot"); }
         if (laser != null) tip.add(TextFormatting.GRAY + net.minecraft.client.resources.I18n.format("tooltip.oritech.addon_" + laser + "_desc"));
         tip.add(TextFormatting.DARK_GRAY + "Place on a machine's addon slot");
     }

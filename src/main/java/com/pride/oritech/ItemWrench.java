@@ -34,4 +34,12 @@ public class ItemWrench extends Item {
         w.playSound(null, pos, SoundEvents.BLOCK_IRON_TRAPDOOR_CLOSE, SoundCategory.BLOCKS, 0.6f, 1.4f);
         return EnumActionResult.SUCCESS;
     }
+
+    /** Oritech wrench in the air: ride a power pole cable (zipline) */
+    @Override
+    public net.minecraft.util.ActionResult<net.minecraft.item.ItemStack> onItemRightClick(World w, EntityPlayer p, EnumHand hand) {
+        if (w.isRemote && hand == EnumHand.MAIN_HAND && Oritech.PROXY.zipline(p))
+            return new net.minecraft.util.ActionResult<>(EnumActionResult.SUCCESS, p.getHeldItem(hand));
+        return super.onItemRightClick(w, p, hand);
+    }
 }

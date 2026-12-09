@@ -32,7 +32,8 @@ import java.util.*;
 /**
  * Oritech player augments (AugmentDataRecipe + PlayerAugments + Modifier/Effect/Custom augments) from machine_recipes/augment_data.json.
  * Installed / disabled augments live in the player's persisted NBT, so they survive death like Oritech's attachment.
- * Not possible in 1.12: generic.scale (dwarf / giant: no player scale) - those two research and install but do nothing.
+ * generic.scale (dwarf / giant): 1.12 has no scale attribute, so the player's hitbox, eye height and model are scaled here
+ * (base x (1 + sum of the amounts), Oritech's ADD_MULTIPLIED_BASE). Other players see you scaled only on your own client.
  */
 public final class Augments {
     private Augments() {}
@@ -50,6 +51,8 @@ public final class Augments {
         public String attribute, potion, custom;
         public double amount;
         public int op, index;
+        /** position in Oritech's augment tree (PlayerModifierScreen) */
+        public int uiX, uiY;
 
         public String key() { return "oritech.text.augment." + name; }
         public UUID uuid() { return UUID.nameUUIDFromBytes(("oritech:augment/" + name).getBytes(StandardCharsets.UTF_8)); }
@@ -71,6 +74,7 @@ public final class Augments {
             a.rf = o.get("rf").getAsLong();
             a.time = o.get("time").getAsInt();
             a.toggleable = o.get("toggleable").getAsBoolean();
+            if (o.has("uiX")) { a.uiX = o.get("uiX").getAsInt(); a.uiY = o.get("uiY").getAsInt(); }
             for (JsonElement r : o.getAsJsonArray("requirements")) a.requirements.add(r.getAsString());
             costs(o.getAsJsonArray("researchCost"), a.research);
             costs(o.getAsJsonArray("applyCost"), a.apply);
@@ -249,12 +253,29 @@ public final class Augments {
 
     /** both sides for the local player: step assist, reduced gravity (1.12 player movement is client-side) */
     public static void movementTick(EntityPlayer p, boolean[] enabledByIndex) {
+        applyScale(p, scale(enabledByIndex));
         for (Augment a : ALL) {
             if (a.index >= enabledByIndex.length || !enabledByIndex[a.index] || a.attribute == null) continue;
             if (a.attribute.equals("minecraft:generic.step_height")) p.stepHeight = Math.max(p.stepHeight, 0.6f + (float) a.amount);
             if (a.attribute.equals("minecraft:generic.gravity") && !p.onGround && !p.capabilities.isFlying && !p.isInWater() && p.motionY < 0)
                 p.motionY += 0.08 * -a.amount * 0.98; // gravity 0.08 / tick, -50 %
         }
+    }
+
+    /** dwarf (-0.5) / giant (+1.0) generic.scale, op 1 (x base) */
+    public static float scale(boolean[] on) {
+        float s = 1;
+        for (Augment a : ALL) if (a.scale() && a.index < on.length && on[a.index]) s += (float) a.amount;
+        return Math.max(0.25f, s);
+    }
+
+    static void applyScale(EntityPlayer p, float s) {
+        if (s == 1f) { if (p.eyeHeight != p.getDefaultEyeHeight()) p.eyeHeight = p.getDefaultEyeHeight(); return; }
+        float w = 0.6f * s, h = (p.isElytraFlying() ? 0.6f : p.isPlayerSleeping() ? 0.2f : 1.8f) * s;
+        p.width = w;
+        p.height = h;
+        p.setEntityBoundingBox(new AxisAlignedBB(p.posX - w / 2, p.posY, p.posZ - w / 2, p.posX + w / 2, p.posY + h, p.posZ + w / 2));
+        p.eyeHeight = p.getDefaultEyeHeight() * s;
     }
 
     /** mining speed augments: block_break_speed (op 2 = x(1 + amount)) */

@@ -1,0 +1,23 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "iii",
+  "ccc",
+  "iii"
+ ],
+ "key": {
+  "c": {
+   "item": "minecraft:glowstone_dust",
+   "data": 0
+  },
+  "i": {
+   "type": "forge:ore_dict",
+   "ore": "ingotSteel"
+  }
+ },
+ "result": {
+  "item": "oritech:ceiling_light",
+  "data": 0,
+  "count": 6
+ }
+}

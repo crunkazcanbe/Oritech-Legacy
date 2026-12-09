@@ -112,8 +112,10 @@ public class BlockReactor extends Block {
             pl.sendStatusMessage(new net.minecraft.util.text.TextComponentTranslation("tooltip.oritech.reactor_port_mode." + r.mode), true);
             return true;
         }
-        @Override public boolean canProvidePower(IBlockState s) { return true; }
-        @Override public int getWeakPower(IBlockState s, IBlockAccess w, BlockPos p, EnumFacing side) {
+        // Oritech ReactorRedstonePortBlock only has an analog (comparator) output. It used to be a weak power source here, so dust
+        // next to it bent into the port and powered it back = reactor paused by its own gauge (showcase bug 12-05).
+        @Override public boolean hasComparatorInputOverride(IBlockState s) { return true; }
+        @Override public int getComparatorInputOverride(IBlockState s, World w, BlockPos p) {
             TileEntity t = w.getTileEntity(p);
             return t instanceof TileReactorPort.Redstone ? ((TileReactorPort.Redstone) t).power : 0;
         }

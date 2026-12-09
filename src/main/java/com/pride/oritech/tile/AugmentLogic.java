@@ -96,10 +96,16 @@ public class AugmentLogic {
             case 3: Augments.toggle(p, a); break;
             default:
         }
-        // Oritech loadResearchesFromPlayer: augments the player already has count as researched here
-        for (Augments.Augment o : Augments.ALL) if (Augments.installed(p, o)) researched.add(o.name);
+        load(p);
+    }
+
+    /** Oritech loadResearchesFromPlayer: augments the player already has count as researched here */
+    public int load(EntityPlayer p) {
+        int n = 0;
+        for (Augments.Augment o : Augments.ALL) if (Augments.installed(p, o) && researched.add(o.name)) n++;
         m.markDirty();
         m.sync();
+        return n;
     }
 
     void write(NBTTagCompound t) {

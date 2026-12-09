@@ -55,7 +55,7 @@ public class TileReactor extends TileEntity implements ITickable {
     public int warning = (int) (MAX_HEAT * 0.8f);
     /** client copy for the GUI: x, z, part, heat, pulses, changed, fuel, capacity per component */
     public int[] view = new int[0];
-    public int viewW, viewD, hottest, activeRods;
+    public int viewW, viewD, hottest, activeRods, viewH = 1;
 
     static long key(int x, int z) { return ((long) x << 32) | (z & 0xffffffffL); }
 
@@ -277,7 +277,7 @@ public class TileReactor extends TileEntity implements ITickable {
             else if (r.mode == 1) out = Math.min(rods, 15);
             else if (r.mode == 2 && energy > 0) out = (int) (1 + energy / (float) MAX_ENERGY * 14);
             out = Math.min(out, 15);
-            if (out != r.power) { r.power = out; r.markDirty(); world.notifyNeighborsOfStateChange(p, world.getBlockState(p).getBlock(), true); }
+            if (out != r.power) { r.power = out; r.markDirty(); world.updateComparatorOutputLevel(p, world.getBlockState(p).getBlock()); }
             if (world.isBlockPowered(p)) redstoneOff = true;
         }
     }
@@ -295,6 +295,7 @@ public class TileReactor extends TileEntity implements ITickable {
         super.writeToNBT(t);
         t.setLong("energy", energy);
         t.setBoolean("active", active);
+        t.setBoolean("redstoneOff", redstoneOff);
         t.setInteger("warning", warning);
         return t;
     }
@@ -305,7 +306,7 @@ public class TileReactor extends TileEntity implements ITickable {
         if (t.hasKey("warning")) warning = t.getInteger("warning");
         if (t.hasKey("view")) {
             view = t.getIntArray("view");
-            viewW = t.getInteger("vw"); viewD = t.getInteger("vd"); hottest = t.getInteger("hot"); activeRods = t.getInteger("rods");
+            viewW = t.getInteger("vw"); viewD = t.getInteger("vd"); viewH = Math.max(1, t.getInteger("vh")); hottest = t.getInteger("hot"); activeRods = t.getInteger("rods");
             active = t.getBoolean("active");
         }
     }
@@ -319,7 +320,7 @@ public class TileReactor extends TileEntity implements ITickable {
         int[] a = new int[v.size()];
         for (int i = 0; i < a.length; i++) a[i] = v.get(i);
         t.setTag("view", new NBTTagIntArray(a));
-        t.setInteger("vw", viewW); t.setInteger("vd", viewD); t.setInteger("hot", hottest); t.setInteger("rods", activeRods);
+        t.setInteger("vw", viewW); t.setInteger("vd", viewD); if (areaMin != null && areaMax != null) t.setInteger("vh", areaMax.getY() - areaMin.getY() - 1); t.setInteger("hot", hottest); t.setInteger("rods", activeRods);
         return t;
     }
     @Override public net.minecraft.network.play.server.SPacketUpdateTileEntity getUpdatePacket() { return new net.minecraft.network.play.server.SPacketUpdateTileEntity(pos, 0, getUpdateTag()); }

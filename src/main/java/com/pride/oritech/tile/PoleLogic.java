@@ -16,7 +16,8 @@ import java.util.*;
 /**
  * Oritech PowerPoleEntity: poles 50-1000 blocks apart are linked (and unlinked) with a target designator; linked poles form a network.
  * Energy goes in on any side (Oritech: the green marker) and leaves on the red side (counter-clockwise of the facing) of any pole
- * in the network, up to 1M RF/t. This port keeps one 1M buffer per pole and draws from the whole (loaded) network.
+ * in the network. Like Oritech the whole network shares ONE 1M buffer (PoleNets, saved per dimension), so it works across unloaded chunks.
+ * Holding a wrench, right-click near a cable to ride it (zipline, ZiplineClient).
  */
 public class PoleLogic {
     public static final int CAPACITY = 1_000_000, MIN = 50, MAX = 1000;
@@ -24,6 +25,38 @@ public class PoleLogic {
     public final Set<BlockPos> links = new HashSet<>();
 
     PoleLogic(TileMachine m) { this.m = m; }
+
+    PoleNets nets() { return m.getWorld() != null && !m.getWorld().isRemote ? PoleNets.get(m.getWorld()) : null; }
+
+    /** the pole's energy view: the shared network buffer on the server (empty while not linked), the synced value on the client */
+    public class NetEnergy extends com.pride.oritech.util.Energy {
+        NetEnergy() { super(CAPACITY, CAPACITY, CAPACITY, m::markDirty); }
+        boolean live() { PoleNets n = nets(); return n != null && n.has(m.getPos()); }
+        public int shown; // client: last synced network energy
+        @Override public int getEnergyStored() { return live() ? (int) nets().energyOf(m.getPos()) : nets() != null ? 0 : shown; }
+        @Override public void set(int e) {
+            if (live()) nets().setEnergy(m.getPos(), Math.max(0, Math.min(CAPACITY, e)));
+            else if (nets() == null) shown = e;
+        }
+        /** old 0.4 per-pole buffer from NBT (moved into the network on the next tick) */
+        int superStored() { return energy; }
+        void clearLocal() { energy = 0; m.markDirty(); }
+        public void load(int local) { energy = local; }
+        @Override public int space() { return CAPACITY - getEnergyStored(); }
+        @Override public int receiveEnergy(int max, boolean sim) {
+            if (!live()) return 0;
+            int r = Math.min(max, space());
+            if (!sim && r > 0) set(getEnergyStored() + r);
+            return r;
+        }
+        @Override public int extractEnergy(int max, boolean sim) {
+            if (!live()) return 0;
+            int r = Math.min(max, getEnergyStored());
+            if (!sim && r > 0) set(getEnergyStored() - r);
+            return r;
+        }
+        @Override public boolean canReceive() { return true; }
+    }
 
     public EnumFacing outputSide() { return m.facing().getOpposite().rotateYCCW(); }
 
@@ -35,43 +68,30 @@ public class PoleLogic {
         return t instanceof TileMachine && ((TileMachine) t).pole != null ? (TileMachine) t : null;
     }
 
-    /** all loaded poles of this network (BFS over links) */
-    List<TileMachine> network() {
-        List<TileMachine> l = new ArrayList<>();
-        Set<BlockPos> seen = new HashSet<>();
-        ArrayDeque<BlockPos> q = new ArrayDeque<>();
-        q.add(m.getPos());
-        while (!q.isEmpty() && l.size() < 256) {
-            BlockPos p = q.poll();
-            if (!seen.add(p)) continue;
-            TileMachine t = pole(p);
-            if (t == null) continue;
-            l.add(t);
-            q.addAll(t.pole.links);
-        }
-        return l;
-    }
-
     void tick() {
+        PoleNets n = nets();
+        if (n == null) return;
+        // poles linked before 0.5.0 (per-pole buffers): put the link graph + old buffer into the saved network once
+        if (!links.isEmpty() && !n.has(m.getPos())) for (BlockPos l : links) n.link(m.getPos(), l);
+        if (m.energy instanceof NetEnergy && ((NetEnergy) m.energy).superStored() > 0 && n.has(m.getPos())) {
+            n.setEnergy(m.getPos(), Math.min(CAPACITY, n.energyOf(m.getPos()) + ((NetEnergy) m.energy).superStored()));
+            ((NetEnergy) m.energy).clearLocal();
+        }
         if (!connected() || !m.assembled) return;
         EnumFacing out = outputSide();
         TileEntity te = m.getWorld().getTileEntity(m.getPos().offset(out));
         if (te == null || te instanceof TileMachine && ((TileMachine) te).pole != null || !te.hasCapability(CapabilityEnergy.ENERGY, out.getOpposite())) return;
         IEnergyStorage dst = te.getCapability(CapabilityEnergy.ENERGY, out.getOpposite());
         if (dst == null || !dst.canReceive()) return;
-        int want = dst.receiveEnergy(CAPACITY, true);
-        for (TileMachine p : network()) {
-            if (want <= 0) break;
-            int take = Math.min(want, p.energy.getEnergyStored());
-            if (take <= 0) continue;
-            int got = dst.receiveEnergy(take, false);
-            p.energy.set(p.energy.getEnergyStored() - got);
-            p.markDirty();
-            want -= got;
+        int have = m.energy.getEnergyStored();
+        if (have <= 0) return;
+        int got = dst.receiveEnergy(have, false);
+        if (got > 0) {
+            m.energy.set(have - got);
+            if (m.getWorld().rand.nextFloat() > 0.95f)
+                ((net.minecraft.world.WorldServer) m.getWorld()).spawnParticle(net.minecraft.util.EnumParticleTypes.FIREWORKS_SPARK,
+                        m.getPos().getX() + 0.5, m.getPos().getY() + 2.5, m.getPos().getZ() + 0.5, 2, 0.3, 0.3, 0.3, 0.05);
         }
-        if (want < dst.receiveEnergy(CAPACITY, true) && m.getWorld().rand.nextFloat() > 0.95f)
-            ((net.minecraft.world.WorldServer) m.getWorld()).spawnParticle(net.minecraft.util.EnumParticleTypes.FIREWORKS_SPARK,
-                    m.getPos().getX() + 0.5, m.getPos().getY() + 2.5, m.getPos().getZ() + 0.5, 2, 0.3, 0.3, 0.3, 0.05);
     }
 
     /** designator used on this pole while holding another pole's position: link / unlink (Oritech assignNewTarget) */
@@ -90,10 +110,12 @@ public class PoleLogic {
         if (links.contains(target)) {
             links.remove(target);
             o.pole.links.remove(m.getPos());
+            nets().unlink(m.getPos(), target);
             p.sendMessage(new TextComponentTranslation("message.oritech.target_designator.removing_pole_connection"));
         } else {
             links.add(target);
             o.pole.links.add(m.getPos());
+            nets().link(m.getPos(), target);
             p.sendMessage(new TextComponentTranslation("message.oritech.target_designator.connected_poles"));
         }
         m.markDirty(); m.sync();
@@ -101,6 +123,7 @@ public class PoleLogic {
     }
 
     public void removed() {
+        if (nets() != null) nets().remove(m.getPos());
         for (BlockPos l : links) {
             TileMachine o = pole(l);
             if (o != null) { o.pole.links.remove(m.getPos()); o.markDirty(); o.sync(); }

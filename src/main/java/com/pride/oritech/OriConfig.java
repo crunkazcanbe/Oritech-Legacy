@@ -17,8 +17,9 @@ public class OriConfig {
 
     public static class Client {
         @Config.Comment({"Play the unfold/assembly ('deploy') animation when a machine is placed or a multiblock is assembled.",
-                "Off = machines go straight to their idle pose (more realistic). Working animations (arms, presses, fans) always play."})
-        public boolean deployAnimations = true;
+                "Off = machines go straight to their idle pose (more realistic). Working animations (arms, presses, fans) always play.",
+                "Default OFF in the Pride pack (Oritech's own default is on)."})
+        public boolean deployAnimations = false;
         @Config.Comment("Machines play the sounds baked into their animations (servos, presses, welding).")
         public boolean machineSounds = true;
     }

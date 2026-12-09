@@ -1,1314 +1,1372 @@
 [
- {
-  "name": "armor",
-  "researchCost": [
-   {
-    "ore": "ingotSteel",
-    "count": 64
-   },
-   {
-    "item": "oritech:duratium_ingot",
-    "data": 0,
-    "count": 8
-   },
-   {
-    "item": "minecraft:diamond",
-    "data": 0,
-    "count": 16
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:duratium_ingot",
-    "data": 0,
-    "count": 4
-   },
-   {
-    "ore": "ingotIron",
-    "count": 32
-   }
-  ],
-  "effect": {
-   "amount": 4.0,
-   "attributeOperationType": 0,
-   "entityAttributeId": "minecraft:generic.armor"
-  },
-  "station": "simple_augment_station",
-  "requirements": [],
-  "rf": 80000000,
-  "time": 800,
-  "toggleable": false,
-  "x": 30,
-  "y": 50
- },
- {
-  "name": "attackdamage",
-  "researchCost": [
-   {
-    "ore": "ingotSteel",
-    "count": 32
-   },
-   {
-    "item": "minecraft:diamond",
-    "data": 0,
-    "count": 8
-   },
-   {
-    "item": "oritech:fluxite",
-    "data": 0,
-    "count": 64
-   }
-  ],
-  "applyCost": [
-   {
-    "ore": "ingotSteel",
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": 4.0,
-   "attributeOperationType": 0,
-   "entityAttributeId": "minecraft:generic.attack_damage"
-  },
-  "station": "simple_augment_station",
-  "requirements": [],
-  "rf": 150000000,
-  "time": 1600,
-  "toggleable": false,
-  "x": 5,
-  "y": 10
- },
- {
-  "name": "autofeeder",
-  "researchCost": [
-   {
-    "item": "oritech:processing_unit",
-    "data": 0,
-    "count": 16
-   },
-   {
-    "any": [
-     {
-      "item": "oritech:banana",
-      "data": 0
-     },
-     {
-      "item": "minecraft:wheat",
-      "data": 0
-     },
-     {
-      "item": "minecraft:tallgrass",
-      "data": 1
-     },
-     {
-      "item": "minecraft:double_plant",
-      "data": 2
-     },
-     {
-      "item": "minecraft:vine",
-      "data": 0
-     },
-     {
-      "item": "minecraft:waterlily",
-      "data": 0
-     },
-     {
-      "item": "minecraft:brown_mushroom",
-      "data": 0
-     },
-     {
-      "item": "minecraft:red_mushroom",
-      "data": 0
-     },
-     {
-      "item": "minecraft:nether_wart",
-      "data": 0
-     },
-     {
-      "item": "minecraft:glowstone",
-      "data": 0
-     },
-     {
-      "item": "minecraft:tallgrass",
-      "data": 2
-     },
-     {
-      "item": "minecraft:double_plant",
-      "data": 3
-     },
-     {
-      "item": "minecraft:brown_mushroom_block",
-      "data": 0
-     },
-     {
-      "item": "minecraft:red_mushroom_block",
-      "data": 0
-     },
-     {
-      "item": "minecraft:nether_wart_block",
-      "data": 0
-     }
+  {
+    "name": "armor",
+    "researchCost": [
+      {
+        "ore": "ingotSteel",
+        "count": 64
+      },
+      {
+        "item": "oritech:duratium_ingot",
+        "data": 0,
+        "count": 8
+      },
+      {
+        "item": "minecraft:diamond",
+        "data": 0,
+        "count": 16
+      }
     ],
-    "count": 64
-   },
-   {
-    "item": "minecraft:golden_carrot",
-    "data": 0,
-    "count": 64
-   }
-  ],
-  "applyCost": [
-   {
-    "any": [
-     {
-      "item": "oritech:banana",
-      "data": 0
-     },
-     {
-      "item": "minecraft:wheat",
-      "data": 0
-     },
-     {
-      "item": "minecraft:tallgrass",
-      "data": 1
-     },
-     {
-      "item": "minecraft:double_plant",
-      "data": 2
-     },
-     {
-      "item": "minecraft:vine",
-      "data": 0
-     },
-     {
-      "item": "minecraft:waterlily",
-      "data": 0
-     },
-     {
-      "item": "minecraft:brown_mushroom",
-      "data": 0
-     },
-     {
-      "item": "minecraft:red_mushroom",
-      "data": 0
-     },
-     {
-      "item": "minecraft:nether_wart",
-      "data": 0
-     },
-     {
-      "item": "minecraft:glowstone",
-      "data": 0
-     },
-     {
-      "item": "minecraft:tallgrass",
-      "data": 2
-     },
-     {
-      "item": "minecraft:double_plant",
-      "data": 3
-     },
-     {
-      "item": "minecraft:brown_mushroom_block",
-      "data": 0
-     },
-     {
-      "item": "minecraft:red_mushroom_block",
-      "data": 0
-     },
-     {
-      "item": "minecraft:nether_wart_block",
-      "data": 0
-     }
+    "applyCost": [
+      {
+        "item": "oritech:duratium_ingot",
+        "data": 0,
+        "count": 4
+      },
+      {
+        "ore": "ingotIron",
+        "count": 32
+      }
     ],
-    "count": 4
-   }
-  ],
-  "effect": {
-   "customAugmentId": "oritech:augment/autofeeder"
+    "effect": {
+      "amount": 4.0,
+      "attributeOperationType": 0,
+      "entityAttributeId": "minecraft:generic.armor"
+    },
+    "station": "simple_augment_station",
+    "requirements": [],
+    "rf": 80000000,
+    "time": 800,
+    "toggleable": false,
+    "x": 30,
+    "y": 50,
+    "uiX": 30,
+    "uiY": 50
   },
-  "station": "simple_augment_station",
-  "requirements": [
-   "armor",
-   "hpboostmore"
-  ],
-  "rf": 30000000,
-  "time": 500,
-  "toggleable": true,
-  "x": 90,
-  "y": 90
- },
- {
-  "name": "betterarmor",
-  "researchCost": [
-   {
-    "item": "oritech:energite_ingot",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "item": "oritech:magnetic_coil",
-    "data": 0,
-    "count": 32
-   },
-   {
-    "item": "minecraft:diamond",
-    "data": 0,
-    "count": 8
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:magnetic_coil",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": 6.0,
-   "attributeOperationType": 0,
-   "entityAttributeId": "minecraft:generic.armor"
-  },
-  "station": "simple_augment_station",
-  "requirements": [
-   "autofeeder"
-  ],
-  "rf": 180000000,
-  "time": 1600,
-  "toggleable": false,
-  "x": 105,
-  "y": 50
- },
- {
-  "name": "blockreach",
-  "researchCost": [
-   {
-    "item": "oritech:motor",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "ore": "ingotSteel",
-    "count": 48
-   },
-   {
-    "item": "minecraft:ender_pearl",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:motor",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": 0.3,
-   "attributeOperationType": 1,
-   "entityAttributeId": "minecraft:player.block_interaction_range"
-  },
-  "station": "simple_augment_station",
-  "requirements": [],
-  "rf": 100000000,
-  "time": 900,
-  "toggleable": false,
-  "x": 115,
-  "y": 90
- },
- {
-  "name": "cloak",
-  "researchCost": [
-   {
-    "item": "minecraft:ender_eye",
-    "data": 0,
-    "count": 8
-   },
-   {
-    "item": "oritech:enderic_lens",
-    "data": 0,
-    "count": 16
-   },
-   {
-    "item": "minecraft:diamond",
-    "data": 0,
-    "count": 8
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:enderic_lens",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "effectStrength": 0,
-   "potionEffectId": "minecraft:invisibility"
-  },
-  "station": "arcane_augment_station",
-  "requirements": [
-   "orefinder"
-  ],
-  "rf": 100000000,
-  "time": 3200,
-  "toggleable": true,
-  "x": 155,
-  "y": 10
- },
- {
-  "name": "dwarf",
-  "researchCost": [
-   {
-    "item": "oritech:copper_ingot",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "item": "oritech:processing_unit",
-    "data": 0,
-    "count": 8
-   },
-   {
-    "item": "minecraft:gold_ingot",
-    "data": 0,
-    "count": 32
-   }
-  ],
-  "applyCost": [
-   {
-    "ore": "itemSilicon",
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": -0.5,
-   "attributeOperationType": 1,
-   "entityAttributeId": "minecraft:generic.scale"
-  },
-  "station": "simple_augment_station",
-  "requirements": [
-   "hpboost"
-  ],
-  "rf": 20000000,
-  "time": 400,
-  "toggleable": true,
-  "x": 30,
-  "y": 90
- },
- {
-  "name": "farblockreach",
-  "researchCost": [
-   {
-    "item": "oritech:enderic_lens",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "item": "minecraft:ender_pearl",
-    "data": 0,
-    "count": 16
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:enderic_lens",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": 1.0,
-   "attributeOperationType": 2,
-   "entityAttributeId": "minecraft:player.block_interaction_range"
-  },
-  "station": "advanced_augment_station",
-  "requirements": [
-   "blockreach"
-  ],
-  "rf": 200000000,
-  "time": 800,
-  "toggleable": true,
-  "x": 140,
-  "y": 90
- },
- {
-  "name": "flight",
-  "researchCost": [
-   {
-    "item": "oritech:ion_thruster",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "item": "minecraft:fire_charge",
-    "data": 0,
-    "count": 16
-   },
-   {
-    "item": "oritech:prometheum_ingot",
-    "data": 0,
-    "count": 16
-   },
-   {
-    "item": "oritech:plutonium_pellet",
-    "data": 0,
-    "count": 32
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:ion_thruster",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "customAugmentId": "oritech:augment/flight"
-  },
-  "station": "arcane_augment_station",
-  "requirements": [
-   "betterarmor",
-   "portal"
-  ],
-  "rf": 500000000,
-  "time": 3600,
-  "toggleable": true,
-  "x": 155,
-  "y": 30
- },
- {
-  "name": "giant",
-  "researchCost": [
-   {
-    "item": "oritech:raw_biopolymer",
-    "data": 0,
-    "count": 32
-   },
-   {
-    "ore": "dustUranium",
-    "count": 4
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:raw_biopolymer",
-    "data": 0,
-    "count": 8
-   }
-  ],
-  "effect": {
-   "amount": 1.0,
-   "attributeOperationType": 1,
-   "entityAttributeId": "minecraft:generic.scale"
-  },
-  "station": "simple_augment_station",
-  "requirements": [
-   "dwarf",
-   "armor"
-  ],
-  "rf": 40000000,
-  "time": 1600,
-  "toggleable": true,
-  "x": 55,
-  "y": 90
- },
- {
-  "name": "gravity",
-  "researchCost": [
-   {
-    "item": "oritech:magnetic_coil",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "item": "oritech:fluxite",
-    "data": 0,
-    "count": 48
-   },
-   {
-    "item": "minecraft:feather",
-    "data": 0,
-    "count": 8
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:magnetic_coil",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": -0.5,
-   "attributeOperationType": 1,
-   "entityAttributeId": "minecraft:generic.gravity"
-  },
-  "station": "arcane_augment_station",
-  "requirements": [
-   "flight"
-  ],
-  "rf": 300000000,
-  "time": 2200,
-  "toggleable": true,
-  "x": 180,
-  "y": 10
- },
- {
-  "name": "hpboost",
-  "researchCost": [
-   {
-    "any": [
-     {
-      "item": "oritech:machine_plating_block",
-      "data": 0
-     },
-     {
-      "item": "oritech:iron_plating_block",
-      "data": 0
-     },
-     {
-      "item": "oritech:carbon_plating_block",
-      "data": 0
-     },
-     {
-      "item": "oritech:nickel_plating_block",
-      "data": 0
-     }
+  {
+    "name": "attackdamage",
+    "researchCost": [
+      {
+        "ore": "ingotSteel",
+        "count": 32
+      },
+      {
+        "item": "minecraft:diamond",
+        "data": 0,
+        "count": 8
+      },
+      {
+        "item": "oritech:fluxite",
+        "data": 0,
+        "count": 64
+      }
     ],
-    "count": 64
-   },
-   {
-    "ore": "dustCoal",
-    "count": 32
-   },
-   {
-    "item": "oritech:biosteel_ingot",
-    "data": 0,
-    "count": 8
-   }
-  ],
-  "applyCost": [
-   {
-    "any": [
-     {
-      "item": "oritech:machine_plating_block",
-      "data": 0
-     },
-     {
-      "item": "oritech:iron_plating_block",
-      "data": 0
-     },
-     {
-      "item": "oritech:carbon_plating_block",
-      "data": 0
-     },
-     {
-      "item": "oritech:nickel_plating_block",
-      "data": 0
-     }
+    "applyCost": [
+      {
+        "ore": "ingotSteel",
+        "count": 4
+      }
     ],
-    "count": 8
-   }
-  ],
-  "effect": {
-   "amount": 6.0,
-   "attributeOperationType": 0,
-   "entityAttributeId": "minecraft:generic.max_health"
+    "effect": {
+      "amount": 4.0,
+      "attributeOperationType": 0,
+      "entityAttributeId": "minecraft:generic.attack_damage"
+    },
+    "station": "simple_augment_station",
+    "requirements": [],
+    "rf": 150000000,
+    "time": 1600,
+    "toggleable": false,
+    "x": 5,
+    "y": 10,
+    "uiX": 5,
+    "uiY": 10
   },
-  "station": "simple_augment_station",
-  "requirements": [],
-  "rf": 10000000,
-  "time": 400,
-  "toggleable": false,
-  "x": 5,
-  "y": 70
- },
- {
-  "name": "hpboostmore",
-  "researchCost": [
-   {
-    "ore": "fiberCarbon",
-    "count": 32
-   },
-   {
-    "item": "oritech:biosteel_ingot",
-    "data": 0,
-    "count": 16
-   },
-   {
-    "item": "minecraft:diamond",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "applyCost": [
-   {
-    "ore": "fiberCarbon",
-    "count": 8
-   }
-  ],
-  "effect": {
-   "amount": 4.0,
-   "attributeOperationType": 0,
-   "entityAttributeId": "minecraft:generic.max_health"
+  {
+    "name": "autofeeder",
+    "researchCost": [
+      {
+        "item": "oritech:processing_unit",
+        "data": 0,
+        "count": 16
+      },
+      {
+        "any": [
+          {
+            "item": "oritech:banana",
+            "data": 0
+          },
+          {
+            "item": "minecraft:wheat",
+            "data": 0
+          },
+          {
+            "item": "minecraft:tallgrass",
+            "data": 1
+          },
+          {
+            "item": "minecraft:double_plant",
+            "data": 2
+          },
+          {
+            "item": "minecraft:vine",
+            "data": 0
+          },
+          {
+            "item": "minecraft:waterlily",
+            "data": 0
+          },
+          {
+            "item": "minecraft:brown_mushroom",
+            "data": 0
+          },
+          {
+            "item": "minecraft:red_mushroom",
+            "data": 0
+          },
+          {
+            "item": "minecraft:nether_wart",
+            "data": 0
+          },
+          {
+            "item": "minecraft:glowstone",
+            "data": 0
+          },
+          {
+            "item": "minecraft:tallgrass",
+            "data": 2
+          },
+          {
+            "item": "minecraft:double_plant",
+            "data": 3
+          },
+          {
+            "item": "minecraft:brown_mushroom_block",
+            "data": 0
+          },
+          {
+            "item": "minecraft:red_mushroom_block",
+            "data": 0
+          },
+          {
+            "item": "minecraft:nether_wart_block",
+            "data": 0
+          }
+        ],
+        "count": 64
+      },
+      {
+        "item": "minecraft:golden_carrot",
+        "data": 0,
+        "count": 64
+      }
+    ],
+    "applyCost": [
+      {
+        "any": [
+          {
+            "item": "oritech:banana",
+            "data": 0
+          },
+          {
+            "item": "minecraft:wheat",
+            "data": 0
+          },
+          {
+            "item": "minecraft:tallgrass",
+            "data": 1
+          },
+          {
+            "item": "minecraft:double_plant",
+            "data": 2
+          },
+          {
+            "item": "minecraft:vine",
+            "data": 0
+          },
+          {
+            "item": "minecraft:waterlily",
+            "data": 0
+          },
+          {
+            "item": "minecraft:brown_mushroom",
+            "data": 0
+          },
+          {
+            "item": "minecraft:red_mushroom",
+            "data": 0
+          },
+          {
+            "item": "minecraft:nether_wart",
+            "data": 0
+          },
+          {
+            "item": "minecraft:glowstone",
+            "data": 0
+          },
+          {
+            "item": "minecraft:tallgrass",
+            "data": 2
+          },
+          {
+            "item": "minecraft:double_plant",
+            "data": 3
+          },
+          {
+            "item": "minecraft:brown_mushroom_block",
+            "data": 0
+          },
+          {
+            "item": "minecraft:red_mushroom_block",
+            "data": 0
+          },
+          {
+            "item": "minecraft:nether_wart_block",
+            "data": 0
+          }
+        ],
+        "count": 4
+      }
+    ],
+    "effect": {
+      "customAugmentId": "oritech:augment/autofeeder"
+    },
+    "station": "simple_augment_station",
+    "requirements": [
+      "armor",
+      "hpboostmore"
+    ],
+    "rf": 30000000,
+    "time": 500,
+    "toggleable": true,
+    "x": 90,
+    "y": 90,
+    "uiX": 90,
+    "uiY": 90
   },
-  "station": "simple_augment_station",
-  "requirements": [
-   "armor"
-  ],
-  "rf": 50000000,
-  "time": 800,
-  "toggleable": false,
-  "x": 80,
-  "y": 70
- },
- {
-  "name": "hpboostultimate",
-  "researchCost": [
-   {
-    "item": "oritech:adamant_ingot",
-    "data": 0,
-    "count": 32
-   },
-   {
-    "item": "minecraft:nether_star",
-    "data": 0,
-    "count": 4
-   },
-   {
-    "item": "oritech:uranium_pellet",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "item": "oritech:fluxite_block",
-    "data": 0,
-    "count": 64
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:adamant_ingot",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": 10.0,
-   "attributeOperationType": 0,
-   "entityAttributeId": "minecraft:generic.max_health"
+  {
+    "name": "betterarmor",
+    "researchCost": [
+      {
+        "item": "oritech:energite_ingot",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "item": "oritech:magnetic_coil",
+        "data": 0,
+        "count": 32
+      },
+      {
+        "item": "minecraft:diamond",
+        "data": 0,
+        "count": 8
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:magnetic_coil",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "amount": 6.0,
+      "attributeOperationType": 0,
+      "entityAttributeId": "minecraft:generic.armor"
+    },
+    "station": "simple_augment_station",
+    "requirements": [
+      "autofeeder"
+    ],
+    "rf": 180000000,
+    "time": 1600,
+    "toggleable": false,
+    "x": 105,
+    "y": 50,
+    "uiX": 105,
+    "uiY": 50
   },
-  "station": "advanced_augment_station",
-  "requirements": [
-   "hpboostultra",
-   "gravity"
-  ],
-  "rf": 500000000,
-  "time": 2400,
-  "toggleable": false,
-  "x": 205,
-  "y": 40
- },
- {
-  "name": "hpboostultra",
-  "researchCost": [
-   {
-    "item": "oritech:energite_ingot",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "item": "oritech:reinforced_carbon_sheet",
-    "data": 0,
-    "count": 32
-   },
-   {
-    "item": "minecraft:nether_star",
-    "data": 0,
-    "count": 1
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:energite_ingot",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": 10.0,
-   "attributeOperationType": 0,
-   "entityAttributeId": "minecraft:generic.max_health"
+  {
+    "name": "blockreach",
+    "researchCost": [
+      {
+        "item": "oritech:motor",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "ore": "ingotSteel",
+        "count": 48
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:motor",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "amount": 0.3,
+      "attributeOperationType": 1,
+      "entityAttributeId": "minecraft:player.block_interaction_range"
+    },
+    "station": "simple_augment_station",
+    "requirements": [],
+    "rf": 100000000,
+    "time": 900,
+    "toggleable": false,
+    "x": 115,
+    "y": 90,
+    "uiX": 115,
+    "uiY": 90
   },
-  "station": "advanced_augment_station",
-  "requirements": [
-   "ultimatearmor"
-  ],
-  "rf": 200000000,
-  "time": 1600,
-  "toggleable": false,
-  "x": 165,
-  "y": 70
- },
- {
-  "name": "luck",
-  "researchCost": [
-   {
-    "ore": "ingotElectrum",
-    "count": 64
-   },
-   {
-    "ore": "blockLapis",
-    "count": 32
-   },
-   {
-    "ore": "blockGold",
-    "count": 24
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "minecraft:dye",
-    "data": 4,
-    "count": 16
-   }
-  ],
-  "effect": {
-   "amount": 5.0,
-   "attributeOperationType": 0,
-   "entityAttributeId": "minecraft:generic.luck"
+  {
+    "name": "cloak",
+    "researchCost": [
+      {
+        "item": "minecraft:ender_eye",
+        "data": 0,
+        "count": 8
+      },
+      {
+        "item": "oritech:enderic_lens",
+        "data": 0,
+        "count": 16
+      },
+      {
+        "item": "minecraft:diamond",
+        "data": 0,
+        "count": 8
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:enderic_lens",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "effectStrength": 0,
+      "potionEffectId": "minecraft:invisibility"
+    },
+    "station": "arcane_augment_station",
+    "requirements": [
+      "orefinder"
+    ],
+    "rf": 100000000,
+    "time": 3200,
+    "toggleable": true,
+    "x": 155,
+    "y": 10,
+    "uiX": 155,
+    "uiY": 10
   },
-  "station": "arcane_augment_station",
-  "requirements": [],
-  "rf": 200000000,
-  "time": 1800,
-  "toggleable": false,
-  "x": 55,
-  "y": 30
- },
- {
-  "name": "magnet",
-  "researchCost": [
-   {
-    "item": "oritech:magnetic_coil",
-    "data": 0,
-    "count": 32
-   },
-   {
-    "item": "oritech:energite_ingot",
-    "data": 0,
-    "count": 32
-   },
-   {
-    "item": "minecraft:compass",
-    "data": 0,
-    "count": 2
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:magnetic_coil",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "customAugmentId": "oritech:augment/magnet"
+  {
+    "name": "dwarf",
+    "researchCost": [
+      {
+        "item": "oritech:copper_ingot",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "item": "oritech:processing_unit",
+        "data": 0,
+        "count": 8
+      },
+      {
+        "item": "minecraft:gold_ingot",
+        "data": 0,
+        "count": 32
+      }
+    ],
+    "applyCost": [
+      {
+        "ore": "itemSilicon",
+        "count": 4
+      }
+    ],
+    "effect": {
+      "amount": -0.5,
+      "attributeOperationType": 1,
+      "entityAttributeId": "minecraft:generic.scale"
+    },
+    "station": "simple_augment_station",
+    "requirements": [
+      "hpboost"
+    ],
+    "rf": 20000000,
+    "time": 400,
+    "toggleable": true,
+    "x": 30,
+    "y": 90,
+    "uiX": 30,
+    "uiY": 90
   },
-  "station": "simple_augment_station",
-  "requirements": [
-   "superminingspeed"
-  ],
-  "rf": 300000000,
-  "time": 2400,
-  "toggleable": true,
-  "x": 105,
-  "y": 10
- },
- {
-  "name": "miningspeed",
-  "researchCost": [
-   {
-    "item": "oritech:magnetic_coil",
-    "data": 0,
-    "count": 48
-   },
-   {
-    "item": "minecraft:quartz",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "item": "oritech:basic_battery",
-    "data": 0,
-    "count": 32
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:magnetic_coil",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": 1.0,
-   "attributeOperationType": 2,
-   "entityAttributeId": "minecraft:player.block_break_speed"
+  {
+    "name": "farblockreach",
+    "researchCost": [
+      {
+        "item": "oritech:enderic_lens",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "data": 0,
+        "count": 16
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:enderic_lens",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "amount": 1.0,
+      "attributeOperationType": 2,
+      "entityAttributeId": "minecraft:player.block_interaction_range"
+    },
+    "station": "advanced_augment_station",
+    "requirements": [
+      "blockreach"
+    ],
+    "rf": 200000000,
+    "time": 800,
+    "toggleable": true,
+    "x": 140,
+    "y": 90,
+    "uiX": 140,
+    "uiY": 90
   },
-  "station": "simple_augment_station",
-  "requirements": [
-   "attackdamage",
-   "speedboost"
-  ],
-  "rf": 50000000,
-  "time": 1200,
-  "toggleable": false,
-  "x": 30,
-  "y": 10
- },
- {
-  "name": "nightvision",
-  "researchCost": [
-   {
-    "item": "minecraft:gold_ingot",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "item": "oritech:enderic_lens",
-    "data": 0,
-    "count": 48
-   },
-   {
-    "item": "minecraft:glowstone_dust",
-    "data": 0,
-    "count": 64
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "minecraft:glowstone_dust",
-    "data": 0,
-    "count": 8
-   }
-  ],
-  "effect": {
-   "effectStrength": 0,
-   "potionEffectId": "minecraft:night_vision"
+  {
+    "name": "flight",
+    "researchCost": [
+      {
+        "item": "oritech:ion_thruster",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "item": "minecraft:fire_charge",
+        "data": 0,
+        "count": 16
+      },
+      {
+        "item": "oritech:prometheum_ingot",
+        "data": 0,
+        "count": 16
+      },
+      {
+        "item": "oritech:plutonium_pellet",
+        "data": 0,
+        "count": 32
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:ion_thruster",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "customAugmentId": "oritech:augment/flight"
+    },
+    "station": "arcane_augment_station",
+    "requirements": [
+      "betterarmor",
+      "portal"
+    ],
+    "rf": 500000000,
+    "time": 3600,
+    "toggleable": true,
+    "x": 155,
+    "y": 30,
+    "uiX": 155,
+    "uiY": 30
   },
-  "station": "advanced_augment_station",
-  "requirements": [],
-  "rf": 50000000,
-  "time": 2400,
-  "toggleable": true,
-  "x": 105,
-  "y": 30
- },
- {
-  "name": "orefinder",
-  "researchCost": [
-   {
-    "item": "oritech:enderic_lens",
-    "data": 0,
-    "count": 32
-   },
-   {
-    "item": "minecraft:ender_eye",
-    "data": 0,
-    "count": 1
-   },
-   {
-    "item": "oritech:prometheum_ingot",
-    "data": 0,
-    "count": 1
-   },
-   {
-    "item": "minecraft:observer",
-    "data": 0,
-    "count": 1
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:enderic_lens",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "customAugmentId": "oritech:augment/orefinder"
+  {
+    "name": "giant",
+    "researchCost": [
+      {
+        "item": "oritech:raw_biopolymer",
+        "data": 0,
+        "count": 32
+      },
+      {
+        "ore": "dustUranium",
+        "count": 4
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:raw_biopolymer",
+        "data": 0,
+        "count": 8
+      }
+    ],
+    "effect": {
+      "amount": 1.0,
+      "attributeOperationType": 1,
+      "entityAttributeId": "minecraft:generic.scale"
+    },
+    "station": "simple_augment_station",
+    "requirements": [
+      "dwarf",
+      "armor"
+    ],
+    "rf": 40000000,
+    "time": 1600,
+    "toggleable": true,
+    "x": 55,
+    "y": 90,
+    "uiX": 55,
+    "uiY": 90
   },
-  "station": "arcane_augment_station",
-  "requirements": [
-   "nightvision",
-   "magnet"
-  ],
-  "rf": 200000000,
-  "time": 3200,
-  "toggleable": true,
-  "x": 130,
-  "y": 10
- },
- {
-  "name": "portal",
-  "researchCost": [
-   {
-    "ore": "enderpearl",
-    "count": 16
-   },
-   {
-    "item": "minecraft:obsidian",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "item": "oritech:unholy_intelligence",
-    "data": 0,
-    "count": 1
-   },
-   {
-    "item": "oritech:adamant_ingot",
-    "data": 0,
-    "count": 32
-   }
-  ],
-  "applyCost": [
-   {
-    "ore": "enderpearl",
-    "count": 4
-   }
-  ],
-  "effect": {
-   "customAugmentId": "oritech:augment/portal"
+  {
+    "name": "gravity",
+    "researchCost": [
+      {
+        "item": "oritech:magnetic_coil",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "item": "oritech:fluxite",
+        "data": 0,
+        "count": 48
+      },
+      {
+        "item": "minecraft:feather",
+        "data": 0,
+        "count": 8
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:magnetic_coil",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "amount": -0.5,
+      "attributeOperationType": 1,
+      "entityAttributeId": "minecraft:generic.gravity"
+    },
+    "station": "arcane_augment_station",
+    "requirements": [
+      "flight"
+    ],
+    "rf": 300000000,
+    "time": 2200,
+    "toggleable": true,
+    "x": 180,
+    "y": 10,
+    "uiX": 180,
+    "uiY": 10
   },
-  "station": "arcane_augment_station",
-  "requirements": [],
-  "rf": 250000000,
-  "time": 3000,
-  "toggleable": true,
-  "x": 130,
-  "y": 30
- },
- {
-  "name": "speedboost",
-  "researchCost": [
-   {
-    "item": "oritech:motor",
-    "data": 0,
-    "count": 16
-   },
-   {
-    "item": "oritech:biosteel_ingot",
-    "data": 0,
-    "count": 32
-   },
-   {
-    "item": "minecraft:redstone",
-    "data": 0,
-    "count": 64
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:motor",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": 0.25,
-   "attributeOperationType": 1,
-   "entityAttributeId": "minecraft:generic.movement_speed"
+  {
+    "name": "hpboost",
+    "researchCost": [
+      {
+        "any": [
+          {
+            "item": "oritech:machine_plating_block",
+            "data": 0
+          },
+          {
+            "item": "oritech:iron_plating_block",
+            "data": 0
+          },
+          {
+            "item": "oritech:carbon_plating_block",
+            "data": 0
+          },
+          {
+            "item": "oritech:nickel_plating_block",
+            "data": 0
+          }
+        ],
+        "count": 64
+      },
+      {
+        "ore": "dustCoal",
+        "count": 32
+      },
+      {
+        "item": "oritech:biosteel_ingot",
+        "data": 0,
+        "count": 8
+      }
+    ],
+    "applyCost": [
+      {
+        "any": [
+          {
+            "item": "oritech:machine_plating_block",
+            "data": 0
+          },
+          {
+            "item": "oritech:iron_plating_block",
+            "data": 0
+          },
+          {
+            "item": "oritech:carbon_plating_block",
+            "data": 0
+          },
+          {
+            "item": "oritech:nickel_plating_block",
+            "data": 0
+          }
+        ],
+        "count": 8
+      }
+    ],
+    "effect": {
+      "amount": 6.0,
+      "attributeOperationType": 0,
+      "entityAttributeId": "minecraft:generic.max_health"
+    },
+    "station": "simple_augment_station",
+    "requirements": [],
+    "rf": 10000000,
+    "time": 400,
+    "toggleable": false,
+    "x": 5,
+    "y": 70,
+    "uiX": 5,
+    "uiY": 70
   },
-  "station": "simple_augment_station",
-  "requirements": [],
-  "rf": 30000000,
-  "time": 600,
-  "toggleable": false,
-  "x": 5,
-  "y": 30
- },
- {
-  "name": "stepassist",
-  "researchCost": [
-   {
-    "item": "oritech:motor",
-    "data": 0,
-    "count": 32
-   },
-   {
-    "ore": "ingotSteel",
-    "count": 64
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:motor",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": 0.6,
-   "attributeOperationType": 0,
-   "entityAttributeId": "minecraft:generic.step_height"
+  {
+    "name": "hpboostmore",
+    "researchCost": [
+      {
+        "ore": "fiberCarbon",
+        "count": 32
+      },
+      {
+        "item": "oritech:biosteel_ingot",
+        "data": 0,
+        "count": 16
+      },
+      {
+        "item": "minecraft:diamond",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "applyCost": [
+      {
+        "ore": "fiberCarbon",
+        "count": 8
+      }
+    ],
+    "effect": {
+      "amount": 4.0,
+      "attributeOperationType": 0,
+      "entityAttributeId": "minecraft:generic.max_health"
+    },
+    "station": "simple_augment_station",
+    "requirements": [
+      "armor"
+    ],
+    "rf": 50000000,
+    "time": 800,
+    "toggleable": false,
+    "x": 80,
+    "y": 70,
+    "uiX": 80,
+    "uiY": 70
   },
-  "station": "simple_augment_station",
-  "requirements": [
-   "superspeedboost"
-  ],
-  "rf": 75000000,
-  "time": 800,
-  "toggleable": true,
-  "x": 80,
-  "y": 50
- },
- {
-  "name": "superattackdamage",
-  "researchCost": [
-   {
-    "item": "oritech:enderic_compound",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "item": "oritech:fluxite",
-    "data": 0,
-    "count": 64
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:enderic_compound",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": 6.0,
-   "attributeOperationType": 0,
-   "entityAttributeId": "minecraft:generic.attack_damage"
+  {
+    "name": "hpboostultimate",
+    "researchCost": [
+      {
+        "item": "oritech:adamant_ingot",
+        "data": 0,
+        "count": 32
+      },
+      {
+        "item": "minecraft:nether_star",
+        "data": 0,
+        "count": 4
+      },
+      {
+        "item": "oritech:uranium_pellet",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "item": "oritech:fluxite_block",
+        "data": 0,
+        "count": 64
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:adamant_ingot",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "amount": 10.0,
+      "attributeOperationType": 0,
+      "entityAttributeId": "minecraft:generic.max_health"
+    },
+    "station": "advanced_augment_station",
+    "requirements": [
+      "hpboostultra",
+      "gravity"
+    ],
+    "rf": 500000000,
+    "time": 2400,
+    "toggleable": false,
+    "x": 205,
+    "y": 40,
+    "uiX": 205,
+    "uiY": 40
   },
-  "station": "arcane_augment_station",
-  "requirements": [
-   "hpboostultra",
-   "ultimatearmor"
-  ],
-  "rf": 500000000,
-  "time": 2800,
-  "toggleable": false,
-  "x": 180,
-  "y": 50
- },
- {
-  "name": "superminingspeed",
-  "researchCost": [
-   {
-    "item": "oritech:energite_ingot",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "item": "oritech:flux_gate",
-    "data": 0,
-    "count": 48
-   },
-   {
-    "item": "oritech:duratium_ingot",
-    "data": 0,
-    "count": 8
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:energite_ingot",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": 1.0,
-   "attributeOperationType": 2,
-   "entityAttributeId": "minecraft:player.block_break_speed"
+  {
+    "name": "hpboostultra",
+    "researchCost": [
+      {
+        "item": "oritech:energite_ingot",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "item": "oritech:reinforced_carbon_sheet",
+        "data": 0,
+        "count": 32
+      },
+      {
+        "item": "minecraft:nether_star",
+        "data": 0,
+        "count": 1
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:energite_ingot",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "amount": 10.0,
+      "attributeOperationType": 0,
+      "entityAttributeId": "minecraft:generic.max_health"
+    },
+    "station": "advanced_augment_station",
+    "requirements": [
+      "ultimatearmor"
+    ],
+    "rf": 200000000,
+    "time": 1600,
+    "toggleable": false,
+    "x": 165,
+    "y": 70,
+    "uiX": 165,
+    "uiY": 70
   },
-  "station": "advanced_augment_station",
-  "requirements": [
-   "miningspeed",
-   "superspeedboost"
-  ],
-  "rf": 250000000,
-  "time": 2400,
-  "toggleable": true,
-  "x": 80,
-  "y": 10
- },
- {
-  "name": "superspeedboost",
-  "researchCost": [
-   {
-    "item": "oritech:energite_ingot",
-    "data": 0,
-    "count": 32
-   },
-   {
-    "item": "oritech:ion_thruster",
-    "data": 0,
-    "count": 16
-   },
-   {
-    "item": "oritech:flux_gate",
-    "data": 0,
-    "count": 16
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:energite_ingot",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": 0.25,
-   "attributeOperationType": 0,
-   "entityAttributeId": "minecraft:generic.movement_speed"
+  {
+    "name": "luck",
+    "researchCost": [
+      {
+        "ore": "ingotElectrum",
+        "count": 64
+      },
+      {
+        "ore": "blockLapis",
+        "count": 32
+      },
+      {
+        "ore": "blockGold",
+        "count": 24
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "minecraft:dye",
+        "data": 4,
+        "count": 16
+      }
+    ],
+    "effect": {
+      "amount": 5.0,
+      "attributeOperationType": 0,
+      "entityAttributeId": "minecraft:generic.luck"
+    },
+    "station": "arcane_augment_station",
+    "requirements": [],
+    "rf": 200000000,
+    "time": 1800,
+    "toggleable": false,
+    "x": 55,
+    "y": 30,
+    "uiX": 55,
+    "uiY": 30
   },
-  "station": "advanced_augment_station",
-  "requirements": [
-   "speedboost",
-   "armor"
-  ],
-  "rf": 150000000,
-  "time": 1800,
-  "toggleable": true,
-  "x": 55,
-  "y": 50
- },
- {
-  "name": "ultimatearmor",
-  "researchCost": [
-   {
-    "item": "oritech:fluxite",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "item": "oritech:heisenberg_compensator",
-    "data": 0,
-    "count": 32
-   },
-   {
-    "item": "oritech:plutonium_pellet",
-    "data": 0,
-    "count": 64
-   },
-   {
-    "item": "minecraft:nether_star",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:heisenberg_compensator",
-    "data": 0,
-    "count": 1
-   }
-  ],
-  "effect": {
-   "amount": 8.0,
-   "attributeOperationType": 0,
-   "entityAttributeId": "minecraft:generic.armor"
+  {
+    "name": "magnet",
+    "researchCost": [
+      {
+        "item": "oritech:magnetic_coil",
+        "data": 0,
+        "count": 32
+      },
+      {
+        "item": "oritech:energite_ingot",
+        "data": 0,
+        "count": 32
+      },
+      {
+        "item": "minecraft:compass",
+        "data": 0,
+        "count": 2
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:magnetic_coil",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "customAugmentId": "oritech:augment/magnet"
+    },
+    "station": "simple_augment_station",
+    "requirements": [
+      "superminingspeed"
+    ],
+    "rf": 300000000,
+    "time": 2400,
+    "toggleable": true,
+    "x": 105,
+    "y": 10,
+    "uiX": 105,
+    "uiY": 10
   },
-  "station": "advanced_augment_station",
-  "requirements": [
-   "betterarmor"
-  ],
-  "rf": 500000000,
-  "time": 2400,
-  "toggleable": false,
-  "x": 155,
-  "y": 50
- },
- {
-  "name": "waterbreath",
-  "researchCost": [
-   {
-    "item": "minecraft:prismarine_crystals",
-    "data": 0,
-    "count": 8
-   },
-   {
-    "item": "oritech:biosteel_ingot",
-    "data": 0,
-    "count": 32
-   },
-   {
-    "item": "minecraft:prismarine_crystals",
-    "data": 0,
-    "count": 1
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:biosteel_ingot",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "effectStrength": 0,
-   "potionEffectId": "minecraft:water_breathing"
+  {
+    "name": "miningspeed",
+    "researchCost": [
+      {
+        "item": "oritech:magnetic_coil",
+        "data": 0,
+        "count": 48
+      },
+      {
+        "item": "minecraft:quartz",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "item": "oritech:basic_battery",
+        "data": 0,
+        "count": 32
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:magnetic_coil",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "amount": 1.0,
+      "attributeOperationType": 2,
+      "entityAttributeId": "minecraft:player.block_break_speed"
+    },
+    "station": "simple_augment_station",
+    "requirements": [
+      "attackdamage",
+      "speedboost"
+    ],
+    "rf": 50000000,
+    "time": 1200,
+    "toggleable": false,
+    "x": 30,
+    "y": 10,
+    "uiX": 30,
+    "uiY": 10
   },
-  "station": "simple_augment_station",
-  "requirements": [],
-  "rf": 50000000,
-  "time": 800,
-  "toggleable": false,
-  "x": 5,
-  "y": 90
- },
- {
-  "name": "weaponreach",
-  "researchCost": [
-   {
-    "item": "oritech:magnetic_coil",
-    "data": 0,
-    "count": 32
-   },
-   {
-    "ore": "ingotElectrum",
-    "count": 48
-   },
-   {
-    "item": "minecraft:ender_pearl",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "applyCost": [
-   {
-    "item": "oritech:magnetic_coil",
-    "data": 0,
-    "count": 4
-   }
-  ],
-  "effect": {
-   "amount": 0.3,
-   "attributeOperationType": 1,
-   "entityAttributeId": "minecraft:player.entity_interaction_range"
+  {
+    "name": "nightvision",
+    "researchCost": [
+      {
+        "item": "minecraft:gold_ingot",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "item": "oritech:enderic_lens",
+        "data": 0,
+        "count": 48
+      },
+      {
+        "item": "minecraft:glowstone_dust",
+        "data": 0,
+        "count": 64
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "minecraft:glowstone_dust",
+        "data": 0,
+        "count": 8
+      }
+    ],
+    "effect": {
+      "effectStrength": 0,
+      "potionEffectId": "minecraft:night_vision"
+    },
+    "station": "advanced_augment_station",
+    "requirements": [],
+    "rf": 50000000,
+    "time": 2400,
+    "toggleable": true,
+    "x": 105,
+    "y": 30,
+    "uiX": 105,
+    "uiY": 30
   },
-  "station": "advanced_augment_station",
-  "requirements": [
-   "blockreach"
-  ],
-  "rf": 150000000,
-  "time": 1600,
-  "toggleable": false,
-  "x": 140,
-  "y": 70
- }
+  {
+    "name": "orefinder",
+    "researchCost": [
+      {
+        "item": "oritech:enderic_lens",
+        "data": 0,
+        "count": 32
+      },
+      {
+        "item": "minecraft:ender_eye",
+        "data": 0,
+        "count": 1
+      },
+      {
+        "item": "oritech:prometheum_ingot",
+        "data": 0,
+        "count": 1
+      },
+      {
+        "item": "minecraft:observer",
+        "data": 0,
+        "count": 1
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:enderic_lens",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "customAugmentId": "oritech:augment/orefinder"
+    },
+    "station": "arcane_augment_station",
+    "requirements": [
+      "nightvision",
+      "magnet"
+    ],
+    "rf": 200000000,
+    "time": 3200,
+    "toggleable": true,
+    "x": 130,
+    "y": 10,
+    "uiX": 130,
+    "uiY": 10
+  },
+  {
+    "name": "portal",
+    "researchCost": [
+      {
+        "ore": "enderpearl",
+        "count": 16
+      },
+      {
+        "item": "minecraft:obsidian",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "item": "oritech:unholy_intelligence",
+        "data": 0,
+        "count": 1
+      },
+      {
+        "item": "oritech:adamant_ingot",
+        "data": 0,
+        "count": 32
+      }
+    ],
+    "applyCost": [
+      {
+        "ore": "enderpearl",
+        "count": 4
+      }
+    ],
+    "effect": {
+      "customAugmentId": "oritech:augment/portal"
+    },
+    "station": "arcane_augment_station",
+    "requirements": [],
+    "rf": 250000000,
+    "time": 3000,
+    "toggleable": true,
+    "x": 130,
+    "y": 30,
+    "uiX": 130,
+    "uiY": 30
+  },
+  {
+    "name": "speedboost",
+    "researchCost": [
+      {
+        "item": "oritech:motor",
+        "data": 0,
+        "count": 16
+      },
+      {
+        "item": "oritech:biosteel_ingot",
+        "data": 0,
+        "count": 32
+      },
+      {
+        "item": "minecraft:redstone",
+        "data": 0,
+        "count": 64
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:motor",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "amount": 0.25,
+      "attributeOperationType": 1,
+      "entityAttributeId": "minecraft:generic.movement_speed"
+    },
+    "station": "simple_augment_station",
+    "requirements": [],
+    "rf": 30000000,
+    "time": 600,
+    "toggleable": false,
+    "x": 5,
+    "y": 30,
+    "uiX": 5,
+    "uiY": 30
+  },
+  {
+    "name": "stepassist",
+    "researchCost": [
+      {
+        "item": "oritech:motor",
+        "data": 0,
+        "count": 32
+      },
+      {
+        "ore": "ingotSteel",
+        "count": 64
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:motor",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "amount": 0.6,
+      "attributeOperationType": 0,
+      "entityAttributeId": "minecraft:generic.step_height"
+    },
+    "station": "simple_augment_station",
+    "requirements": [
+      "superspeedboost"
+    ],
+    "rf": 75000000,
+    "time": 800,
+    "toggleable": true,
+    "x": 80,
+    "y": 50,
+    "uiX": 80,
+    "uiY": 50
+  },
+  {
+    "name": "superattackdamage",
+    "researchCost": [
+      {
+        "item": "oritech:enderic_compound",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "item": "oritech:fluxite",
+        "data": 0,
+        "count": 64
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:enderic_compound",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "amount": 6.0,
+      "attributeOperationType": 0,
+      "entityAttributeId": "minecraft:generic.attack_damage"
+    },
+    "station": "arcane_augment_station",
+    "requirements": [
+      "hpboostultra",
+      "ultimatearmor"
+    ],
+    "rf": 500000000,
+    "time": 2800,
+    "toggleable": false,
+    "x": 180,
+    "y": 50,
+    "uiX": 180,
+    "uiY": 50
+  },
+  {
+    "name": "superminingspeed",
+    "researchCost": [
+      {
+        "item": "oritech:energite_ingot",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "item": "oritech:flux_gate",
+        "data": 0,
+        "count": 48
+      },
+      {
+        "item": "oritech:duratium_ingot",
+        "data": 0,
+        "count": 8
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:energite_ingot",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "amount": 1.0,
+      "attributeOperationType": 2,
+      "entityAttributeId": "minecraft:player.block_break_speed"
+    },
+    "station": "advanced_augment_station",
+    "requirements": [
+      "miningspeed",
+      "superspeedboost"
+    ],
+    "rf": 250000000,
+    "time": 2400,
+    "toggleable": true,
+    "x": 80,
+    "y": 10,
+    "uiX": 80,
+    "uiY": 10
+  },
+  {
+    "name": "superspeedboost",
+    "researchCost": [
+      {
+        "item": "oritech:energite_ingot",
+        "data": 0,
+        "count": 32
+      },
+      {
+        "item": "oritech:ion_thruster",
+        "data": 0,
+        "count": 16
+      },
+      {
+        "item": "oritech:flux_gate",
+        "data": 0,
+        "count": 16
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:energite_ingot",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "amount": 0.25,
+      "attributeOperationType": 0,
+      "entityAttributeId": "minecraft:generic.movement_speed"
+    },
+    "station": "advanced_augment_station",
+    "requirements": [
+      "speedboost",
+      "armor"
+    ],
+    "rf": 150000000,
+    "time": 1800,
+    "toggleable": true,
+    "x": 55,
+    "y": 50,
+    "uiX": 55,
+    "uiY": 50
+  },
+  {
+    "name": "ultimatearmor",
+    "researchCost": [
+      {
+        "item": "oritech:fluxite",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "item": "oritech:heisenberg_compensator",
+        "data": 0,
+        "count": 32
+      },
+      {
+        "item": "oritech:plutonium_pellet",
+        "data": 0,
+        "count": 64
+      },
+      {
+        "item": "minecraft:nether_star",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:heisenberg_compensator",
+        "data": 0,
+        "count": 1
+      }
+    ],
+    "effect": {
+      "amount": 8.0,
+      "attributeOperationType": 0,
+      "entityAttributeId": "minecraft:generic.armor"
+    },
+    "station": "advanced_augment_station",
+    "requirements": [
+      "betterarmor"
+    ],
+    "rf": 500000000,
+    "time": 2400,
+    "toggleable": false,
+    "x": 155,
+    "y": 50,
+    "uiX": 155,
+    "uiY": 50
+  },
+  {
+    "name": "waterbreath",
+    "researchCost": [
+      {
+        "item": "minecraft:prismarine_crystals",
+        "data": 0,
+        "count": 8
+      },
+      {
+        "item": "oritech:biosteel_ingot",
+        "data": 0,
+        "count": 32
+      },
+      {
+        "item": "minecraft:prismarine_crystals",
+        "data": 0,
+        "count": 1
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:biosteel_ingot",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "effectStrength": 0,
+      "potionEffectId": "minecraft:water_breathing"
+    },
+    "station": "simple_augment_station",
+    "requirements": [],
+    "rf": 50000000,
+    "time": 800,
+    "toggleable": false,
+    "x": 5,
+    "y": 90,
+    "uiX": 5,
+    "uiY": 90
+  },
+  {
+    "name": "weaponreach",
+    "researchCost": [
+      {
+        "item": "oritech:magnetic_coil",
+        "data": 0,
+        "count": 32
+      },
+      {
+        "ore": "ingotElectrum",
+        "count": 48
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "applyCost": [
+      {
+        "item": "oritech:magnetic_coil",
+        "data": 0,
+        "count": 4
+      }
+    ],
+    "effect": {
+      "amount": 0.3,
+      "attributeOperationType": 1,
+      "entityAttributeId": "minecraft:player.entity_interaction_range"
+    },
+    "station": "advanced_augment_station",
+    "requirements": [
+      "blockreach"
+    ],
+    "rf": 150000000,
+    "time": 1600,
+    "toggleable": false,
+    "x": 140,
+    "y": 70,
+    "uiX": 140,
+    "uiY": 70
+  }
 ]

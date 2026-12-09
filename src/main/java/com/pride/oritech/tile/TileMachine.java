@@ -80,6 +80,8 @@ public class TileMachine extends TileEntity implements ITickable, IAnimatable {
     private final List<TileMachine> slaves = new ArrayList<>();
     public long lastWorked = -100, deployAt = -10000;
     public boolean assembled, working;
+    /** Control Unit addon in input mode with a redstone signal: the machine pauses (Oritech onRedstoneEvent) */
+    public boolean redstoneOff;
     public final List<BlockPos> cores = new ArrayList<>();
     private final AnimationFactory factory = new AnimationFactory(this);
     private String recipeName = "";
@@ -117,6 +119,7 @@ public class TileMachine extends TileEntity implements ITickable, IAnimatable {
         frame = d.kind == MachineDef.Kind.FRAME ? new FrameLogic(this) : null;
         drone = d.kind == MachineDef.Kind.DRONE ? new DroneLogic(this) : null;
         pole = d.kind == MachineDef.Kind.POLE ? new PoleLogic(this) : null;
+        if (pole != null) energy = pole.new NetEnergy();
         augment = d.kind == MachineDef.Kind.AUGMENTER ? new AugmentLogic(this) : null;
         arcane = d.kind == MachineDef.Kind.ENCHANTER || d.kind == MachineDef.Kind.CATALYST ? new ArcaneLogic(this) : null;
         if (d.kind == MachineDef.Kind.GEN_BURN || d.kind == MachineDef.Kind.GEN_RECIPE || d.kind == MachineDef.Kind.GEN_FLUID) { boilerIn = newTank(8000); boilerOut = newTank(8000); }
@@ -208,6 +211,7 @@ public class TileMachine extends TileEntity implements ITickable, IAnimatable {
             queue = next;
         }
         // stats, additive like Oritech's default (additiveAddons = true)
+        redstoneOff = false;
         float sp = 1, ef = 1;
         int cap = 0, ins = 0, ch = 0;
         boolean fl = false, bo = false;
@@ -427,6 +431,7 @@ public class TileMachine extends TileEntity implements ITickable, IAnimatable {
         if (world.isRemote || def == null) return;
         if (!active()) return;
         boolean wasWorking = working;
+        if (redstoneOff) { working = false; if (wasWorking) sync(); return; }
         switch (def.kind) {
             case PROCESS: tickProcess(); break;
             case SMELT: tickSmelt(); break;
@@ -1096,7 +1101,8 @@ public class TileMachine extends TileEntity implements ITickable, IAnimatable {
             l.appendTag(s);
         }
         t.setTag("Items", l);
-        t.setInteger("energy", energy.getEnergyStored());
+        if (energy instanceof PoleLogic.NetEnergy) { t.setInteger("energy", ((PoleLogic.NetEnergy) energy).superStored()); t.setInteger("shownEnergy", energy.getEnergyStored()); }
+        else t.setInteger("energy", energy.getEnergyStored());
         t.setInteger("cap", energy.getMaxEnergyStored());
         t.setInteger("progress", progress);
         t.setInteger("maxProgress", maxProgress);
@@ -1146,7 +1152,8 @@ public class TileMachine extends TileEntity implements ITickable, IAnimatable {
     public void readFromNBT(NBTTagCompound t) {
         super.readFromNBT(t);
         MachineDef d = MachineDef.ALL.get(t.getString("def"));
-        if (d == null) d = MachineDef.PULVERIZER;
+        // /setblock ... {Items:[..]} (and structure tools) hand over NBT without "def": keep the block's own machine type
+        if (d == null) d = def != null ? def : MachineDef.PULVERIZER;
         setDef(d);
         mount = t.hasKey("mount") ? EnumFacing.getFront(t.getByte("mount")) : EnumFacing.UP;
         if (frame != null) frame.read(t, world != null && world.isRemote);
@@ -1182,7 +1189,8 @@ public class TileMachine extends TileEntity implements ITickable, IAnimatable {
         }
         updateEnergyLimits();
         if (def.kind == MachineDef.Kind.ATOMIC && t.hasKey("cap")) energy.setLimits(t.getInteger("cap"), 0, 0);
-        energy.set(t.getInteger("energy"));
+        if (energy instanceof PoleLogic.NetEnergy) { ((PoleLogic.NetEnergy) energy).load(t.getInteger("energy")); ((PoleLogic.NetEnergy) energy).shown = t.getInteger("shownEnergy"); }
+        else energy.set(t.getInteger("energy"));
         addonPos.clear();
         NBTTagList a = t.getTagList("addons", Constants.NBT.TAG_COMPOUND);
         for (int i = 0; i < a.tagCount(); i++) addonPos.add(BlockPos.fromLong(a.getCompoundTagAt(i).getLong("p")).add(pos));
@@ -1230,7 +1238,7 @@ public class TileMachine extends TileEntity implements ITickable, IAnimatable {
 
     @Override
     @SideOnly(Side.CLIENT)
-    public double getMaxRenderDistanceSquared() { return laser != null ? 160 * 160 : 96 * 96; }
+    public double getMaxRenderDistanceSquared() { return pole != null ? 512 * 512 : laser != null ? 160 * 160 : 96 * 96; }
 
     // ---------------------------------------------------------------- capabilities
     public final IItemHandlerModifiable items = new IItemHandlerModifiable() {
@@ -1243,6 +1251,10 @@ public class TileMachine extends TileEntity implements ITickable, IAnimatable {
             if (s >= def.in || st.isEmpty() || !isItemValid(s, st)) return st;
             ItemStack cur = inv.get(s);
             if (!cur.isEmpty() && !ItemHandlerHelper.canItemStacksStack(cur, st)) return st;
+            // Recipe machines with several input slots: one slot per ingredient, so a pipe full of coal dust can't fill
+            // every slot of the foundry and starve the iron (bigcheck 12-06). Recipes.take draws duplicates from one stack.
+            if (cur.isEmpty() && def.in > 1 && isRecipeKind())
+                for (int o = 0; o < def.in; o++) if (o != s && ItemHandlerHelper.canItemStacksStack(inv.get(o), st)) return st;
             int room = Math.min(st.getMaxStackSize(), 64) - cur.getCount();
             if (room <= 0) return st;
             int n = Math.min(room, st.getCount());
@@ -1269,6 +1281,8 @@ public class TileMachine extends TileEntity implements ITickable, IAnimatable {
         if (!sim) { cur.shrink(n); markDirty(); }
         return out;
     }
+
+    private boolean isRecipeKind() { return def.kind == MachineDef.Kind.PROCESS || def.kind == MachineDef.Kind.ATOMIC; }
 
     public boolean isItemValid(int slot, ItemStack s) {
         if (slot >= def.in) return false;

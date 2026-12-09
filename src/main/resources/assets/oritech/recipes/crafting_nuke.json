@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "eae",
+  "aca",
+  "eae"
+ ],
+ "key": {
+  "a": {
+   "item": "oritech:dubios_container",
+   "data": 0
+  },
+  "c": {
+   "item": "minecraft:tnt",
+   "data": 0
+  },
+  "e": {
+   "item": "oritech:uranium_pellet",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:low_yield_nuke",
+  "data": 0,
+  "count": 1
+ }
+}

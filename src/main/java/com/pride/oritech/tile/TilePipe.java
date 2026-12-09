@@ -54,7 +54,7 @@ public class TilePipe extends TileEntity implements ITickable {
     }
 
     /** Oritech superConductorTransferRate 4,194,304 RF/t, energy pipes 10,000 */
-    int rf() { return world.getBlockState(pos).getBlock().getRegistryName().getResourcePath().equals("superconductor") ? 4_194_304 : RF; }
+    int rf() { return world.getBlockState(pos).getBlock().getRegistryName().getResourcePath().startsWith("superconductor") ? 4_194_304 : RF; }
 
     public BlockPipe.Kind kind() {
         Block b = world.getBlockState(pos).getBlock();
@@ -86,7 +86,7 @@ public class TilePipe extends TileEntity implements ITickable {
             TileEntity pt = world.getTileEntity(p);
             for (EnumFacing f : EnumFacing.VALUES) {
                 BlockPos n = p.offset(f);
-                if (world.getBlockState(n).getBlock() == me) {
+                if (bp.sameNet(world.getBlockState(n).getBlock())) {
                     if (seen.add(n)) q.add(n);
                 } else if (bp.side(world, p, f) == 2 && !(pt instanceof TilePipe && ((TilePipe) pt).extracting(f))) {
                     out.add(new Target(n, f.getOpposite()));

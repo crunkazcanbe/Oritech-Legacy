@@ -48,10 +48,13 @@ JSON_MACHINES = {'charger_block': ('charger_block', 'charger_block'), 'large_sto
 # MachineAddonBlock (face/facing/addon_used states come from Oritech's own blockstates); the extender has addon_used only
 ADDONS = ['machine_speed_addon', 'machine_efficiency_addon', 'machine_ultimate_addon', 'machine_processing_addon',
           'machine_capacitor_addon', 'machine_acceptor_addon', 'machine_fluid_addon', 'machine_extender', 'capacitor_addon_extender', 'steam_boiler_addon',
-          'quarry_addon', 'machine_yield_addon', 'machine_silk_touch_addon', 'machine_hunter_addon', 'crop_filter_addon', 'machine_combi_addon']
+          'quarry_addon', 'machine_yield_addon', 'machine_silk_touch_addon', 'machine_hunter_addon', 'crop_filter_addon', 'machine_combi_addon',
+          'machine_redstone_addon', 'machine_inventory_proxy_addon']
 # phase 4: own Block/Item classes registered in Java (recipes kept, not auto-registered as plain blocks/items)
 PHASE4 = ['simple_augment_station', 'advanced_augment_station', 'arcane_augment_station', 'reactor_wall', 'reactor_vent', 'reactor_reflector', 'reactor_heat_pipe', 'reactor_condenser', 'reactor_fuel_port', 'reactor_absorber_port',
-          'reactor_rod', 'reactor_double_rod', 'reactor_quad_rod', 'reactor_energy_port', 'reactor_redstone_port', 'reactor_controller', 'spawner_cage_block', 'spawner_controller_block', 'electric_mace', 'portable_laser', 'promethium_pickaxe', 'promethium_axe', 'machine_frame_block', 'block_destroyer_head', 'block_placer_head', 'block_fertilizer_head', 'frame_gantry_arm', 'quarry_beam_ring', 'industrial_glass_block', 'accelerator_controller', 'accelerator_ring', 'accelerator_motor', 'accelerator_sensor', 'particle_collector_block', 'black_hole_block']
+          'reactor_rod', 'reactor_double_rod', 'reactor_quad_rod', 'reactor_energy_port', 'reactor_redstone_port', 'reactor_controller', 'spawner_cage_block', 'spawner_controller_block', 'electric_mace', 'portable_laser', 'promethium_pickaxe', 'promethium_axe', 'machine_frame_block', 'block_destroyer_head', 'block_placer_head', 'block_fertilizer_head', 'frame_gantry_arm', 'quarry_beam_ring', 'industrial_glass_block', 'accelerator_controller', 'accelerator_ring', 'accelerator_motor', 'accelerator_sensor', 'particle_collector_block', 'black_hole_block',
+          'item_pipe_duct_block', 'fluid_pipe_duct_block', 'energy_pipe_duct_block', 'superconductor_duct_block', 'ceiling_light', 'ceiling_light_hanging',
+          'low_yield_nuke', 'nuke', 'creative_storage_block', 'creative_tank_block', 'black_hole_inner', 'black_hole_middle', 'black_hole_outer']
 OTHER_SPECIAL = ['small_tank_block', 'metal_beam_block', 'pump_trunk_block'] + list(JSON_MACHINES) + PHASE4
 # 1.21 fluid ids / c: fluid tags -> 1.12 Forge fluid names
 FLUIDS = {'oil': 'oil', 'heavy_oil': 'heavy_oil', 'diesel': 'diesel', 'naphtha': 'naphtha', 'fuel': 'turbofuel', 'turbofuel': 'turbofuel',
@@ -62,8 +65,7 @@ CORES = [f'machine_core_{i}' for i in range(1, 8)]
 PIPES = {'item_pipe': 'item', 'fluid_pipe': 'fluid', 'energy_pipe': 'energy', 'superconductor': 'energy'}
 SPECIAL_BLOCKS = set(MACHINES) | set(CORES) | set(PIPES) | {'small_storage_block'} | set(ADDONS) | set(OTHER_SPECIAL)
 EXTRA_BLOCKS = ['copper_ore', 'copper_block']
-BLOCK_SKIP = {'capacitor_addon_extender', 'energy_pipe_duct_block', 'fluid_pipe_duct_block', 'item_pipe_duct_block',
-              'superconductor_duct_block', 'low_yield_nuke', 'nuke'}
+BLOCK_SKIP = {'capacitor_addon_extender'}
 
 # ---------------------------------------------------------------- 1.21 -> 1.12 vanilla ids
 DYES = ['white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray', 'light_gray', 'cyan', 'purple', 'blue', 'brown', 'green', 'red', 'black']

@@ -1,0 +1,27 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "eae",
+  "aca",
+  "eae"
+ ],
+ "key": {
+  "a": {
+   "item": "oritech:heisenberg_compensator",
+   "data": 0
+  },
+  "c": {
+   "item": "minecraft:tnt",
+   "data": 0
+  },
+  "e": {
+   "item": "oritech:plutonium_pellet",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "oritech:nuke",
+  "data": 0,
+  "count": 1
+ }
+}
